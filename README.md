@@ -55,4 +55,4 @@ The official SuperTuxKart website can be found [here](https://supertuxkart.net).
 
 For information on how to use add-ons in SuperTuxKart-WASM, please refer to [this page](https://github.com/Yuichiro1307/Addon-Server).
 
-In this WASM version, all challenge conditions—except for those in the "Fort Magma" stage—have been disabled for testing/debugging purposes. Please be aware that this will be addressed in the U2 update.
+

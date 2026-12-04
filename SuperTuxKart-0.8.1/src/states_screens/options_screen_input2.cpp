@@ -358,6 +358,12 @@ void OptionsScreenInput2::gotSensedInput(const Input& sensed_input)
     }
     else if (gamepad)
     {
+        GamePadDevice* device =
+            input_manager->getDeviceList()->getGamePadFromIrrID(
+                sensed_input.m_device_id);
+        if (device == NULL || m_config->getName() != device->m_name)
+            return;
+
         if (UserConfigParams::logMisc())
         {
             std::cout << "% Binding " << KartActionStrings[binding_to_set]
@@ -382,18 +388,14 @@ void OptionsScreenInput2::gotSensedInput(const Input& sensed_input)
         }
 
 
-        std::string gamepad_name = input_manager->getDeviceList()->getGamePadFromIrrID(sensed_input.m_device_id)->m_name;
-        if (m_config->getName() == gamepad_name)
-        {
-            GamepadConfig* config =  (GamepadConfig*)m_config;
-            config->setBinding(binding_to_set, sensed_input.m_type,
-                               sensed_input.m_button_id,
-                              (Input::AxisDirection)sensed_input.m_axis_direction,
-                              (Input::AxisRange)sensed_input.m_axis_range);
+        GamepadConfig* config = (GamepadConfig*)m_config;
+        config->setBinding(binding_to_set, sensed_input.m_type,
+                           sensed_input.m_button_id,
+                           (Input::AxisDirection)sensed_input.m_axis_direction,
+                           (Input::AxisRange)sensed_input.m_axis_range);
 
-            // refresh display
-            updateInputButtons();
-        }
+        // refresh display
+        updateInputButtons();
     }
     else
     {

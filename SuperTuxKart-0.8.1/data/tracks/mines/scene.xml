@@ -386,7 +386,7 @@
       <p c="155.000 -4.595"/>
     </curve>
   </object>
-  <sun  fog="true" fog-color="0 0 0" fog-start="10.00" fog-end="80.00" xyz="0.00 58.23 0.00" sun-specular="40 40 40" sun-diffuse="40 40 40" ambient="40 40 40"/>
+  <sun  fog="true" fog-color="0 0 0" fog-start="10.00" fog-end="80.00" xyz="0.00 58.23 0.00" sun-specular="60 60 60" sun-diffuse="90 90 90" ambient="90 90 90"/>
   <sky-color rgb="0 0 0"/>
   <camera far="180.0"/>
   <checks>

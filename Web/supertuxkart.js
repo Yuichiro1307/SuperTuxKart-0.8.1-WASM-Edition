@@ -314,7 +314,7 @@ Module.expectedDataFileDownloads++;
    "end": 89999970
   } ],
   "remote_package_size": 89999970,
-  "package_uuid": "b889725e-b127-48a1-84ef-c4a149233b32"
+  "package_uuid": "5e693229-39ae-4c00-903d-694d3f637a00"
  });
 })();
 
@@ -884,7 +884,7 @@ Module.expectedDataFileDownloads++;
    "end": 89999992
   } ],
   "remote_package_size": 89999992,
-  "package_uuid": "7a1825ea-ab43-455a-a6c0-4505d9463e0c"
+  "package_uuid": "f7ecfd17-7605-4131-9b04-cfb48c8afe39"
  });
 })();
 
@@ -3393,7 +3393,7 @@ Module.expectedDataFileDownloads++;
    "end": 89999980
   } ],
   "remote_package_size": 89999980,
-  "package_uuid": "126f6ab6-91db-4b77-aeba-581042de7593"
+  "package_uuid": "b8fc5264-7608-4650-aef9-67c22041c58a"
  });
 })();
 
@@ -11457,7 +11457,7 @@ Module.expectedDataFileDownloads++;
    "end": 35649241
   } ],
   "remote_package_size": 35649241,
-  "package_uuid": "8b3d089c-3c9a-499d-9a3d-e970befc4e43"
+  "package_uuid": "ddc8f5d8-8efe-44b1-8910-c17813b7614e"
  });
 })();
 
@@ -12030,11 +12030,11 @@ var tempDouble;
 var tempI64;
 
 var ASM_CONSTS = {
- 406316: function() {
+ 406252: function() {
   var status = document.getElementById("status");
   if (status) status.textContent = "SuperTuxKart failed to start due to an unknown error.";
  },
- 406458: function($0) {
+ 406394: function($0) {
   var status = document.getElementById("status");
   if (status) status.textContent = "SuperTuxKart failed to start: " + UTF8ToString($0);
  }
@@ -28577,7 +28577,7 @@ function intArrayFromString(stringy, dontAddNull, length) {
 
 var asmLibraryArg = {
  "Ck": _SDL_CreateRGBSurfaceFrom,
- "db": _SDL_Delay,
+ "eb": _SDL_Delay,
  "Bk": _SDL_EnableKeyRepeat,
  "Ak": _SDL_EnableUNICODE,
  "zk": _SDL_Flip,
@@ -28675,7 +28675,7 @@ var asmLibraryArg = {
  "Fb": _emscripten_asm_const_int,
  "tj": _emscripten_cancel_main_loop,
  "sj": _emscripten_get_heap_max,
- "Eb": _emscripten_get_now,
+ "db": _emscripten_get_now,
  "rj": _emscripten_glActiveTexture,
  "qj": _emscripten_glAlphaFunc,
  "pj": _emscripten_glAttachShader,
@@ -29049,7 +29049,7 @@ var asmLibraryArg = {
  "ua": _glClear,
  "Sa": _glClearColor,
  "Lc": _glClearDepth,
- "Db": _glClipPlane,
+ "Eb": _glClipPlane,
  "Kc": _glColor4f,
  "M": _glColor4ub,
  "bb": _glColorMask,
@@ -29070,8 +29070,8 @@ var asmLibraryArg = {
  "Ic": _glFlush,
  "Pa": _glFogf,
  "Hc": _glFogfv,
- "Cb": _glFogi,
- "Bb": _glFrontFace,
+ "Db": _glFogi,
+ "Cb": _glFrontFace,
  "Oa": _glGenTextures,
  "Y": _glGetError,
  "Gc": _glGetFloatv,
@@ -29088,16 +29088,16 @@ var asmLibraryArg = {
  "Cc": _glMultMatrixf,
  "ra": _glNormalPointer,
  "ab": _glPixelStorei,
- "Ab": _glPointSize,
+ "Bb": _glPointSize,
  "$a": _glPolygonMode,
- "zb": _glPolygonOffset,
- "yb": _glPopMatrix,
- "xb": _glPushMatrix,
- "wb": _glReadBuffer,
+ "Ab": _glPolygonOffset,
+ "zb": _glPopMatrix,
+ "yb": _glPushMatrix,
+ "xb": _glReadBuffer,
  "Bc": _glReadPixels,
- "vb": _glScissor,
+ "wb": _glScissor,
  "Ac": _glShadeModel,
- "ub": _glStencilFunc,
+ "vb": _glStencilFunc,
  "zc": _glStencilMask,
  "Ea": _glStencilOp,
  "P": _glTexCoord2f,
@@ -29115,11 +29115,11 @@ var asmLibraryArg = {
  "W": _glVertexPointer,
  "Ca": _glViewport,
  "vc": invoke_dii,
- "tb": invoke_diii,
+ "ub": invoke_diii,
  "E": invoke_fi,
- "sb": invoke_fif,
+ "tb": invoke_fif,
  "uc": invoke_fiff,
- "rb": invoke_fii,
+ "sb": invoke_fii,
  "Ba": invoke_fiii,
  "tc": invoke_fiiifii,
  "sc": invoke_fiiiiiff,
@@ -29127,23 +29127,23 @@ var asmLibraryArg = {
  "rc": invoke_fiiiiiiiiiii,
  "q": invoke_i,
  "d": invoke_ii,
- "qb": invoke_iid,
+ "rb": invoke_iid,
  "Aa": invoke_iif,
  "za": invoke_iiff,
- "pb": invoke_iiffi,
- "ob": invoke_iifi,
- "nb": invoke_iifiii,
+ "qb": invoke_iiffi,
+ "pb": invoke_iifi,
+ "ob": invoke_iifiii,
  "e": invoke_iii,
  "qc": invoke_iiidd,
  "pc": invoke_iiif,
  "Ma": invoke_iiiff,
  "oc": invoke_iiifff,
- "mb": invoke_iiiffi,
+ "nb": invoke_iiiffi,
  "ja": invoke_iiifi,
  "f": invoke_iiii,
  "nc": invoke_iiiif,
  "Ya": invoke_iiiifff,
- "lb": invoke_iiiifi,
+ "mb": invoke_iiiifi,
  "r": invoke_iiiii,
  "mc": invoke_iiiiid,
  "lc": invoke_iiiiiff,
@@ -29152,7 +29152,7 @@ var asmLibraryArg = {
  "k": invoke_iiiiii,
  "La": invoke_iiiiiiff,
  "y": invoke_iiiiiii,
- "kb": invoke_iiiiiiif,
+ "lb": invoke_iiiiiiif,
  "L": invoke_iiiiiiii,
  "X": invoke_iiiiiiiii,
  "Xa": invoke_iiiiiiiiii,
@@ -29163,16 +29163,16 @@ var asmLibraryArg = {
  "_b": invoke_jiiii,
  "m": invoke_v,
  "j": invoke_vi,
- "jb": invoke_vidd,
+ "kb": invoke_vidd,
  "F": invoke_vif,
- "ib": invoke_viff,
- "hb": invoke_vifffif,
+ "jb": invoke_viff,
+ "ib": invoke_vifffif,
  "pa": invoke_vifiiffiii,
- "gb": invoke_vifiii,
+ "hb": invoke_vifiii,
  "c": invoke_vii,
  "oa": invoke_viif,
  "ic": invoke_viiff,
- "fb": invoke_viiffi,
+ "gb": invoke_viiffi,
  "hc": invoke_viifi,
  "gc": invoke_viifii,
  "i": invoke_viii,
@@ -29180,7 +29180,7 @@ var asmLibraryArg = {
  "Va": invoke_viiifffii,
  "J": invoke_viiifiii,
  "n": invoke_viiii,
- "eb": invoke_viiiiffi,
+ "fb": invoke_viiiiffi,
  "Ua": invoke_viiiifii,
  "t": invoke_viiiii,
  "fc": invoke_viiiiif,

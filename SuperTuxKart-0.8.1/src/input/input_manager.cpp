@@ -355,6 +355,17 @@ void InputManager::inputSensing(Input::InputType type, int deviceID,
         }
         break;
     case Input::IT_STICKBUTTON:
+        {
+        const std::pair<int, int> button_id(deviceID, button);
+        if (value == 0)
+        {
+            m_sensed_input_ignored_gamepad_buttons.erase(button_id);
+            break;
+        }
+        if (m_sensed_input_ignored_gamepad_buttons.find(button_id) !=
+            m_sensed_input_ignored_gamepad_buttons.end())
+            break;
+
         if (abs(value) > Input::MAX_VALUE/2.0f)
         {
             Input sensed_input;
@@ -366,22 +377,22 @@ void InputManager::inputSensing(Input::InputType type, int deviceID,
             return;
         }
         break;
+        }
     case Input::IT_STICKMOTION:
         {
-        std::cout << "%% storing new axis binding, value=" << value <<
-            " deviceID=" << deviceID << " button=" << button <<
-            " axisDirection=" <<
-            (axisDirection == Input::AD_NEGATIVE ? "-" : "+") << "\n";
         // We have to save the direction in which the axis was moved.
         // This is done by storing it as a sign (and since button can
         // be zero, we add one before changing the sign).
         int input_id = value>=0 ? 1+button : -(1+button);
 
-        bool id_was_high         = m_sensed_input_high_gamepad.find(input_id)
+        const std::pair<int, int> axis_id(deviceID, button);
+        const std::pair<int, int> signed_axis_id(deviceID, input_id);
+        const std::pair<int, int> inverse_axis_id(deviceID, -input_id);
+        bool id_was_high         = m_sensed_input_high_gamepad.find(signed_axis_id)
                                    != m_sensed_input_high_gamepad.end();
-        bool inverse_id_was_high = m_sensed_input_high_gamepad.find(-input_id)
+        bool inverse_id_was_high = m_sensed_input_high_gamepad.find(inverse_axis_id)
                                    != m_sensed_input_high_gamepad.end();
-        bool id_was_zero         = m_sensed_input_zero_gamepad.find(button)
+        bool id_was_zero         = m_sensed_input_zero_gamepad.find(axis_id)
                                    != m_sensed_input_zero_gamepad.end();
 
         // A stick was pushed far enough (for the first time) to count as
@@ -390,7 +401,8 @@ void InputManager::inputSensing(Input::InputType type, int deviceID,
         // released again.
         // This is mostly legacy behaviour, it is probably good enough
         // to register this as soon as the value is high enough.
-        if (!id_was_high && abs(value) > Input::MAX_VALUE*6.0f/7.0f)
+        if (!id_was_high && id_was_zero &&
+            abs(value) > Input::MAX_VALUE*6.0f/7.0f)
         {
             if(inverse_id_was_high && !id_was_zero) {
                 Input sensed_input;
@@ -404,7 +416,7 @@ void InputManager::inputSensing(Input::InputType type, int deviceID,
                 OptionsScreenInput2::getInstance()->gotSensedInput(sensed_input);
 
             }
-            else m_sensed_input_high_gamepad.insert(input_id);
+            else m_sensed_input_high_gamepad.insert(signed_axis_id);
         }
         else if ( abs(value) < Input::MAX_VALUE/8.0f )
         {
@@ -440,7 +452,7 @@ void InputManager::inputSensing(Input::InputType type, int deviceID,
             }
             else
             {
-                m_sensed_input_zero_gamepad.insert(button);
+                m_sensed_input_zero_gamepad.insert(axis_id);
             }
         }
         break;
@@ -999,6 +1011,7 @@ void InputManager::setMode(InputDriverMode new_mode)
                     //irr_driver->showPointer();
                     m_sensed_input_high_gamepad.clear();
                     m_sensed_input_zero_gamepad.clear();
+                    m_sensed_input_ignored_gamepad_buttons.clear();
                     m_sensed_input_high_kbd.clear();
 
                     // The order is deliberate just in case someone starts
@@ -1053,6 +1066,25 @@ void InputManager::setMode(InputDriverMode new_mode)
             // Reset the helper values for the relative mouse movement
             // supresses to the notification of them as an input.
             m_mouse_val_x = m_mouse_val_y = 0;
+            m_sensed_input_high_gamepad.clear();
+            m_sensed_input_zero_gamepad.clear();
+            m_sensed_input_ignored_gamepad_buttons.clear();
+            if (new_mode == INPUT_SENSE_GAMEPAD)
+            {
+                for (int i = 0; i < m_device_manager->getGamePadAmount(); i++)
+                {
+                    GamePadDevice* gamepad = m_device_manager->getGamePad(i);
+                    for (int button = 0; button < gamepad->m_button_count;
+                         button++)
+                    {
+                        if (gamepad->isButtonPressed(button))
+                        {
+                            m_sensed_input_ignored_gamepad_buttons.insert(
+                                std::make_pair(gamepad->m_index, button));
+                        }
+                    }
+                }
+            }
             m_mode        = new_mode;
 
             break;

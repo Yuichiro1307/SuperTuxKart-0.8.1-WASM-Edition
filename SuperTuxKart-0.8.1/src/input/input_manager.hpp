@@ -23,6 +23,7 @@
 #include <string>
 #include <vector>
 #include <set>
+#include <utility>
 
 #include "guiengine/event_handler.hpp"
 #include "input/input.hpp"
@@ -56,9 +57,10 @@ public:
 private:
 
     DeviceManager  *m_device_manager;
-    std::set<int>   m_sensed_input_high_gamepad;
+    std::set<std::pair<int, int> > m_sensed_input_high_gamepad;
     std::set<int>   m_sensed_input_high_kbd;
-    std::set<int>   m_sensed_input_zero_gamepad;
+    std::set<std::pair<int, int> > m_sensed_input_zero_gamepad;
+    std::set<std::pair<int, int> > m_sensed_input_ignored_gamepad_buttons;
 
     InputDriverMode  m_mode;
 

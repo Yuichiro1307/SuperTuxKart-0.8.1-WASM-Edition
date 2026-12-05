@@ -207,6 +207,12 @@ void KartProperties::load(const std::string &filename, const std::string &node)
     }
     if(root) delete root;
 
+    if(Addon::isAddon(filename))
+    {
+        m_groups.clear();
+        m_groups.push_back("Add-Ons");
+    }
+
     // Set a default group (that has to happen after init_default and load)
     if(m_groups.size()==0)
         m_groups.push_back(DEFAULT_GROUP_NAME);

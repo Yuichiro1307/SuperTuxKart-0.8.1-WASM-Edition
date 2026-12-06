@@ -41,3 +41,4 @@ else
     echo "Release creation failed."
     exit 1
 fi
+gh release view --json assets --jq '.assets[] | select(.name == "Offline.html") | .url'

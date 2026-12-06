@@ -314,7 +314,7 @@ Module.expectedDataFileDownloads++;
    "end": 89999970
   } ],
   "remote_package_size": 89999970,
-  "package_uuid": "4df16869-c09b-4c9d-b87c-caf03f90c487"
+  "package_uuid": "8d2ea65d-b313-4def-b8b1-02d33b7bfca7"
  });
 })();
 
@@ -884,7 +884,7 @@ Module.expectedDataFileDownloads++;
    "end": 89999992
   } ],
   "remote_package_size": 89999992,
-  "package_uuid": "f7d59bed-9485-460b-bb99-d145e7ae75cc"
+  "package_uuid": "f94ca2db-75ea-4ad1-835c-937634359640"
  });
 })();
 
@@ -3393,7 +3393,7 @@ Module.expectedDataFileDownloads++;
    "end": 89999980
   } ],
   "remote_package_size": 89999980,
-  "package_uuid": "43bd3cd7-32e7-4217-b790-fb202f5f49f9"
+  "package_uuid": "d36fc83e-f84b-40c4-8891-bf7d53681ff1"
  });
 })();
 
@@ -6943,4521 +6943,4521 @@ Module.expectedDataFileDownloads++;
    "end": 31349254,
    "audio": 1
   }, {
-   "filename": "/data/CREDITS",
-   "start": 31349254,
-   "end": 31362406
-  }, {
    "filename": "/data/gui/package-update.png",
-   "start": 31362406,
-   "end": 31375530
+   "start": 31349254,
+   "end": 31362378
+  }, {
+   "filename": "/data/CREDITS",
+   "start": 31362378,
+   "end": 31375496
   }, {
    "filename": "/data/tracks/snowtuxpeak/adScreen_LOD50.b3d",
-   "start": 31375530,
-   "end": 31388611
+   "start": 31375496,
+   "end": 31388577
   }, {
    "filename": "/data/tracks/mansion/Circle.028.b3d",
-   "start": 31388611,
-   "end": 31401679
+   "start": 31388577,
+   "end": 31401645
   }, {
    "filename": "/data/fonts/rasheeq0.png",
-   "start": 31401679,
-   "end": 31414746
+   "start": 31401645,
+   "end": 31414712
   }, {
    "filename": "/data/models/swatter-icon.png",
-   "start": 31414746,
-   "end": 31427776
+   "start": 31414712,
+   "end": 31427742
   }, {
    "filename": "/data/gui/mode_tt.png",
-   "start": 31427776,
-   "end": 31440778
+   "start": 31427742,
+   "end": 31440744
   }, {
    "filename": "/data/tracks/mansion/l_lampsglass0.png",
-   "start": 31440778,
-   "end": 31453753
+   "start": 31440744,
+   "end": 31453719
   }, {
    "filename": "/data/gui/difficulty_hard.png",
-   "start": 31453753,
-   "end": 31466685
+   "start": 31453719,
+   "end": 31466651
   }, {
    "filename": "/data/tracks/zengarden/wooden2.png",
-   "start": 31466685,
-   "end": 31479606
+   "start": 31466651,
+   "end": 31479572
   }, {
    "filename": "/data/tracks/subsea/Tortue-dessous-subsea.jpg",
-   "start": 31479606,
-   "end": 31492502
+   "start": 31479572,
+   "end": 31492468
   }, {
    "filename": "/data/karts/sara/leatherShoes.png",
-   "start": 31492502,
-   "end": 31505389
+   "start": 31492468,
+   "end": 31505355
   }, {
    "filename": "/data/karts/tux/zipper.ogg",
-   "start": 31505389,
-   "end": 31518246,
+   "start": 31505355,
+   "end": 31518212,
    "audio": 1
   }, {
    "filename": "/data/tracks/scotland/wooden2.png",
-   "start": 31518246,
-   "end": 31531092
+   "start": 31518212,
+   "end": 31531058
   }, {
    "filename": "/data/tracks/overworld/Mushroom 3 side.png",
-   "start": 31531092,
-   "end": 31543919
+   "start": 31531058,
+   "end": 31543885
   }, {
    "filename": "/data/sfx/engine_small.ogg",
-   "start": 31543919,
-   "end": 31556672,
+   "start": 31543885,
+   "end": 31556638,
    "audio": 1
   }, {
    "filename": "/data/tracks/soccer_field/soccer_ball.b3d",
-   "start": 31556672,
-   "end": 31569420
+   "start": 31556638,
+   "end": 31569386
   }, {
    "filename": "/data/karts/nolok/Private-sphere.png",
-   "start": 31569420,
-   "end": 31582139
+   "start": 31569386,
+   "end": 31582105
   }, {
    "filename": "/data/textures/water-splash.png",
-   "start": 31582139,
-   "end": 31594747
+   "start": 31582105,
+   "end": 31594713
   }, {
    "filename": "/data/gui/tutorial.png",
-   "start": 31594747,
-   "end": 31607349
+   "start": 31594713,
+   "end": 31607315
   }, {
    "filename": "/data/karts/tux/Terminal.png",
-   "start": 31607349,
-   "end": 31619934
+   "start": 31607315,
+   "end": 31619900
   }, {
    "filename": "/data/tracks/city/fern.b3d",
-   "start": 31619934,
-   "end": 31632507
+   "start": 31619900,
+   "end": 31632473
   }, {
    "filename": "/data/tracks/scotland/quads.xml",
-   "start": 31632507,
-   "end": 31645070
+   "start": 31632473,
+   "end": 31645036
   }, {
    "filename": "/data/karts/sara/wheel-rear-left.b3d",
-   "start": 31645070,
-   "end": 31657523
+   "start": 31645036,
+   "end": 31657489
   }, {
    "filename": "/data/gui/mode_ftl.png",
-   "start": 31657523,
-   "end": 31669890
+   "start": 31657489,
+   "end": 31669856
   }, {
    "filename": "/data/gui/screen53.png",
-   "start": 31669890,
-   "end": 31682240
+   "start": 31669856,
+   "end": 31682206
   }, {
    "filename": "/data/gui/no-package-featured.png",
-   "start": 31682240,
-   "end": 31694586
+   "start": 31682206,
+   "end": 31694552
   }, {
    "filename": "/data/gui/screen54.png",
-   "start": 31694586,
-   "end": 31706858
+   "start": 31694552,
+   "end": 31706824
   }, {
    "filename": "/data/tracks/overworld/track_screenshot_dummy.png",
-   "start": 31706858,
-   "end": 31719118
+   "start": 31706824,
+   "end": 31719084
   }, {
    "filename": "/data/gui/gauge_full.png",
-   "start": 31719118,
-   "end": 31731338
+   "start": 31719084,
+   "end": 31731304
   }, {
    "filename": "/data/gui/skins/ocean/rating_star.png",
-   "start": 31731338,
-   "end": 31743536
+   "start": 31731304,
+   "end": 31743502
   }, {
    "filename": "/data/gui/skins/peach/rating_star.png",
-   "start": 31743536,
-   "end": 31755734
+   "start": 31743502,
+   "end": 31755700
   }, {
    "filename": "/data/tracks/minigolf/stone.jpg",
-   "start": 31755734,
-   "end": 31767862
+   "start": 31755700,
+   "end": 31767828
   }, {
    "filename": "/data/tracks/mansion/roof.png",
-   "start": 31767862,
-   "end": 31779987
+   "start": 31767828,
+   "end": 31779953
   }, {
    "filename": "/data/tracks/xr591/welcome_to_XR591.jpg",
-   "start": 31779987,
-   "end": 31792075
+   "start": 31779953,
+   "end": 31792041
   }, {
    "filename": "/data/models/bomb-attach-icon.png",
-   "start": 31792075,
-   "end": 31804145
+   "start": 31792041,
+   "end": 31804111
   }, {
    "filename": "/data/tracks/zengarden/monumentWater.png",
-   "start": 31804145,
-   "end": 31816200
+   "start": 31804111,
+   "end": 31816166
   }, {
    "filename": "/data/tracks/introcutscene/Tori2.b3d",
-   "start": 31816200,
-   "end": 31828230
+   "start": 31816166,
+   "end": 31828196
   }, {
    "filename": "/data/tracks/zengarden/torii_LOD50.b3d",
-   "start": 31828230,
-   "end": 31840260
+   "start": 31828196,
+   "end": 31840226
   }, {
    "filename": "/data/tracks/fortmagma/backRoom.b3d",
-   "start": 31840260,
-   "end": 31852288
+   "start": 31840226,
+   "end": 31852254
   }, {
    "filename": "/data/tracks/introcutscene/Tori1.b3d",
-   "start": 31852288,
-   "end": 31864314
+   "start": 31852254,
+   "end": 31864280
   }, {
    "filename": "/data/karts/konqi/wheel-front-left.b3d",
-   "start": 31864314,
-   "end": 31876259
+   "start": 31864280,
+   "end": 31876225
   }, {
    "filename": "/data/karts/konqi/wheel-front-right.b3d",
-   "start": 31876259,
-   "end": 31888204
+   "start": 31876225,
+   "end": 31888170
   }, {
    "filename": "/data/karts/konqi/wheel-rear-left.b3d",
-   "start": 31888204,
-   "end": 31900148
+   "start": 31888170,
+   "end": 31900114
   }, {
    "filename": "/data/karts/konqi/wheel-rear-right.b3d",
-   "start": 31900148,
-   "end": 31912092
+   "start": 31900114,
+   "end": 31912058
   }, {
    "filename": "/data/models/zipper_collect.png",
-   "start": 31912092,
-   "end": 31923966
+   "start": 31912058,
+   "end": 31923932
   }, {
    "filename": "/data/tracks/islandtrack/seabed.jpg",
-   "start": 31923966,
-   "end": 31935837
+   "start": 31923932,
+   "end": 31935803
   }, {
    "filename": "/data/tracks/jungle/seabed.jpg",
-   "start": 31935837,
-   "end": 31947708
+   "start": 31935803,
+   "end": 31947674
   }, {
    "filename": "/data/tracks/sandtrack/seabed.jpg",
-   "start": 31947708,
-   "end": 31959579
+   "start": 31947674,
+   "end": 31959545
   }, {
    "filename": "/data/tracks/zengarden/sand.jpg",
-   "start": 31959579,
-   "end": 31971450
+   "start": 31959545,
+   "end": 31971416
   }, {
    "filename": "/data/tracks/olivermath/usaflag.png",
-   "start": 31971450,
-   "end": 31983241
+   "start": 31971416,
+   "end": 31983207
   }, {
    "filename": "/data/tracks/lighthouse/miniLampPost.b3d",
-   "start": 31983241,
-   "end": 31994994
+   "start": 31983207,
+   "end": 31994960
   }, {
    "filename": "/data/tracks/lighthouse/miniLampPost_low.b3d",
-   "start": 31994994,
-   "end": 32006747
+   "start": 31994960,
+   "end": 32006713
   }, {
    "filename": "/data/gui/package.png",
-   "start": 32006747,
-   "end": 32018499
+   "start": 32006713,
+   "end": 32018465
   }, {
    "filename": "/data/karts/beastie/wheel-front-left.b3d",
-   "start": 32018499,
-   "end": 32030251
+   "start": 32018465,
+   "end": 32030217
   }, {
    "filename": "/data/karts/beastie/wheel-front-right.b3d",
-   "start": 32030251,
-   "end": 32042003
+   "start": 32030217,
+   "end": 32041969
   }, {
    "filename": "/data/karts/beastie/wheel-rear-left.b3d",
-   "start": 32042003,
-   "end": 32053754
+   "start": 32041969,
+   "end": 32053720
   }, {
    "filename": "/data/karts/beastie/wheel-rear-right.b3d",
-   "start": 32053754,
-   "end": 32065505
+   "start": 32053720,
+   "end": 32065471
   }, {
    "filename": "/data/tracks/fortmagma/xx-61.jpg",
-   "start": 32065505,
-   "end": 32077245
+   "start": 32065471,
+   "end": 32077211
   }, {
    "filename": "/data/gui/screen_other.png",
-   "start": 32077245,
-   "end": 32088974
+   "start": 32077211,
+   "end": 32088940
   }, {
    "filename": "/data/gui/skins/ocean/glassbutton.png",
-   "start": 32088974,
-   "end": 32100692
+   "start": 32088940,
+   "end": 32100658
   }, {
    "filename": "/data/karts/beastie/beastie-icon.png",
-   "start": 32100692,
-   "end": 32112336
+   "start": 32100658,
+   "end": 32112302
   }, {
    "filename": "/data/models/bonusblock1.png",
-   "start": 32112336,
-   "end": 32123931
+   "start": 32112302,
+   "end": 32123897
   }, {
    "filename": "/data/tracks/subsea/coquillage-subsea.jpg",
-   "start": 32123931,
-   "end": 32135498
+   "start": 32123897,
+   "end": 32135464
   }, {
    "filename": "/data/karts/puffy/wheel-front-left.b3d",
-   "start": 32135498,
-   "end": 32147055
+   "start": 32135464,
+   "end": 32147021
   }, {
    "filename": "/data/karts/puffy/wheel-front-right.b3d",
-   "start": 32147055,
-   "end": 32158612
+   "start": 32147021,
+   "end": 32158578
   }, {
    "filename": "/data/karts/puffy/wheel-rear-left.b3d",
-   "start": 32158612,
-   "end": 32170168
+   "start": 32158578,
+   "end": 32170134
   }, {
    "filename": "/data/karts/puffy/wheel-rear-right.b3d",
-   "start": 32170168,
-   "end": 32181724
+   "start": 32170134,
+   "end": 32181690
   }, {
    "filename": "/data/models/banana-low.b3d",
-   "start": 32181724,
-   "end": 32193269
+   "start": 32181690,
+   "end": 32193235
   }, {
    "filename": "/data/models/bowling-icon.png",
-   "start": 32193269,
-   "end": 32204813
+   "start": 32193235,
+   "end": 32204779
   }, {
    "filename": "/data/sfx/hammer.ogg",
-   "start": 32204813,
-   "end": 32216341,
+   "start": 32204779,
+   "end": 32216307,
    "audio": 1
   }, {
    "filename": "/data/tracks/zengarden/pineTree1_LOD50.b3d",
-   "start": 32216341,
-   "end": 32227838
+   "start": 32216307,
+   "end": 32227804
   }, {
    "filename": "/data/tracks/subsea/egg.b3d",
-   "start": 32227838,
-   "end": 32239303
+   "start": 32227804,
+   "end": 32239269
   }, {
    "filename": "/data/gui/skins/ocean/glassspinner_focus.png",
-   "start": 32239303,
-   "end": 32250752
+   "start": 32239269,
+   "end": 32250718
   }, {
    "filename": "/data/tracks/fortmagma/backeffect.jpg",
-   "start": 32250752,
-   "end": 32262144
+   "start": 32250718,
+   "end": 32262110
   }, {
    "filename": "/data/sfx/appear.ogg",
-   "start": 32262144,
-   "end": 32273525,
+   "start": 32262110,
+   "end": 32273491,
    "audio": 1
   }, {
    "filename": "/data/textures/deprecated/fence.png",
-   "start": 32273525,
-   "end": 32284855
+   "start": 32273491,
+   "end": 32284821
   }, {
    "filename": "/data/gui/mode_3strikes.png",
-   "start": 32284855,
-   "end": 32296181
+   "start": 32284821,
+   "end": 32296147
   }, {
    "filename": "/data/tracks/xr591/galaxy1.jpg",
-   "start": 32296181,
-   "end": 32307472
+   "start": 32296147,
+   "end": 32307438
   }, {
    "filename": "/data/tracks/hacienda/Mesh.b3d",
-   "start": 32307472,
-   "end": 32318739
+   "start": 32307438,
+   "end": 32318705
   }, {
    "filename": "/data/tracks/tutorial/Mesh.b3d",
-   "start": 32318739,
-   "end": 32330006
+   "start": 32318705,
+   "end": 32329972
   }, {
    "filename": "/data/tracks/lighthouse/lightBeam.b3d",
-   "start": 32330006,
-   "end": 32341255
+   "start": 32329972,
+   "end": 32341221
   }, {
    "filename": "/data/tracks/mansion/Circle.024.b3d",
-   "start": 32341255,
-   "end": 32352488
+   "start": 32341221,
+   "end": 32352454
   }, {
    "filename": "/data/tracks/zengarden/road_Lighthalo.png",
-   "start": 32352488,
-   "end": 32363705
+   "start": 32352454,
+   "end": 32363671
   }, {
    "filename": "/data/tracks/minigolf/duck.b3d",
-   "start": 32363705,
-   "end": 32374862
+   "start": 32363671,
+   "end": 32374828
   }, {
    "filename": "/data/tracks/minigolf/duck2.b3d",
-   "start": 32374862,
-   "end": 32386019
+   "start": 32374828,
+   "end": 32385985
   }, {
    "filename": "/data/tracks/minigolf/duck3.b3d",
-   "start": 32386019,
-   "end": 32397176
+   "start": 32385985,
+   "end": 32397142
   }, {
    "filename": "/data/karts/sara/wheel-front-left.b3d",
-   "start": 32397176,
-   "end": 32408329
+   "start": 32397142,
+   "end": 32408295
   }, {
    "filename": "/data/karts/sara/wheel-front-right.b3d",
-   "start": 32408329,
-   "end": 32419482
+   "start": 32408295,
+   "end": 32419448
   }, {
    "filename": "/data/gui/weapons.png",
-   "start": 32419482,
-   "end": 32430614
+   "start": 32419448,
+   "end": 32430580
   }, {
    "filename": "/data/karts/pidgin/wheel-front-left.b3d",
-   "start": 32430614,
-   "end": 32441745
+   "start": 32430580,
+   "end": 32441711
   }, {
    "filename": "/data/karts/pidgin/wheel-front-right.b3d",
-   "start": 32441745,
-   "end": 32452876
+   "start": 32441711,
+   "end": 32452842
   }, {
    "filename": "/data/karts/nolok/wheel-front-left.b3d",
-   "start": 32452876,
-   "end": 32464006
+   "start": 32452842,
+   "end": 32463972
   }, {
    "filename": "/data/karts/nolok/wheel-front-right.b3d",
-   "start": 32464006,
-   "end": 32475136
+   "start": 32463972,
+   "end": 32475102
   }, {
    "filename": "/data/karts/pidgin/wheel-rear-left.b3d",
-   "start": 32475136,
-   "end": 32486266
+   "start": 32475102,
+   "end": 32486232
   }, {
    "filename": "/data/karts/pidgin/wheel-rear-right.b3d",
-   "start": 32486266,
-   "end": 32497396
+   "start": 32486232,
+   "end": 32497362
   }, {
    "filename": "/data/karts/nolok/wheel-rear-left.b3d",
-   "start": 32497396,
-   "end": 32508525
+   "start": 32497362,
+   "end": 32508491
   }, {
    "filename": "/data/karts/nolok/wheel-rear-right.b3d",
-   "start": 32508525,
-   "end": 32519654
+   "start": 32508491,
+   "end": 32519620
   }, {
    "filename": "/data/tracks/scotland/pub2.png",
-   "start": 32519654,
-   "end": 32530763
+   "start": 32519620,
+   "end": 32530729
   }, {
    "filename": "/data/tracks/zengarden/bridge_LOD500.b3d",
-   "start": 32530763,
-   "end": 32541824
+   "start": 32530729,
+   "end": 32541790
   }, {
    "filename": "/data/tracks/xr591/marsrobotsign.jpg",
-   "start": 32541824,
-   "end": 32552879
+   "start": 32541790,
+   "end": 32552845
   }, {
    "filename": "/data/tracks/overworld/pedestral_lo.b3d",
-   "start": 32552879,
-   "end": 32563930
+   "start": 32552845,
+   "end": 32563896
   }, {
    "filename": "/data/tracks/city/canyon_conveyor_belt.png",
-   "start": 32563930,
-   "end": 32574954
+   "start": 32563896,
+   "end": 32574920
   }, {
    "filename": "/data/gui/package-uninstall.png",
-   "start": 32574954,
-   "end": 32585973
+   "start": 32574920,
+   "end": 32585939
   }, {
    "filename": "/data/gui/skins/ocean/glassspinner_halo.png",
-   "start": 32585973,
-   "end": 32596970
+   "start": 32585939,
+   "end": 32596936
   }, {
    "filename": "/data/tracks/farm/cow.jpg",
-   "start": 32596970,
-   "end": 32607909
+   "start": 32596936,
+   "end": 32607875
   }, {
    "filename": "/data/tracks/tutorial/scene.xml",
-   "start": 32607909,
-   "end": 32618835
+   "start": 32607875,
+   "end": 32618801
   }, {
    "filename": "/data/gui/skins/Ocean.stkskin",
-   "start": 32618835,
-   "end": 32629760
+   "start": 32618801,
+   "end": 32629726
   }, {
    "filename": "/data/gui/skins/Peach.stkskin",
-   "start": 32629760,
-   "end": 32640680
+   "start": 32629726,
+   "end": 32640646
   }, {
    "filename": "/data/tracks/subsea/Tortue-tete-subsea.jpg",
-   "start": 32640680,
-   "end": 32651597
+   "start": 32640646,
+   "end": 32651563
   }, {
    "filename": "/data/tracks/subsea/pillar2_lo.b3d",
-   "start": 32651597,
-   "end": 32662409
+   "start": 32651563,
+   "end": 32662375
   }, {
    "filename": "/data/tracks/subsea/pillar_lo.b3d",
-   "start": 32662409,
-   "end": 32673221
+   "start": 32662375,
+   "end": 32673187
   }, {
    "filename": "/data/tracks/snowtuxpeak/icepic.png",
-   "start": 32673221,
-   "end": 32684032
+   "start": 32673187,
+   "end": 32683998
   }, {
    "filename": "/data/tracks/city/city_signs.png",
-   "start": 32684032,
-   "end": 32694804
+   "start": 32683998,
+   "end": 32694770
   }, {
    "filename": "/data/gui/race_giveup.png",
-   "start": 32694804,
-   "end": 32705448
+   "start": 32694770,
+   "end": 32705414
   }, {
    "filename": "/data/tracks/minigolf/windmill_arm1.b3d",
-   "start": 32705448,
-   "end": 32716007
+   "start": 32705414,
+   "end": 32715973
   }, {
    "filename": "/data/tracks/zengarden/directionLanLite_LOD80.b3d",
-   "start": 32716007,
-   "end": 32726516
+   "start": 32715973,
+   "end": 32726482
   }, {
    "filename": "/data/karts/puffy/puffy-icon.png",
-   "start": 32726516,
-   "end": 32736970
+   "start": 32726482,
+   "end": 32736936
   }, {
    "filename": "/data/fonts/LayneHansomBigDigits.png",
-   "start": 32736970,
-   "end": 32747405
+   "start": 32736936,
+   "end": 32747371
   }, {
    "filename": "/data/gui/no-package.png",
-   "start": 32747405,
-   "end": 32757840
+   "start": 32747371,
+   "end": 32757806
   }, {
    "filename": "/data/tracks/mines/lamp1.b3d",
-   "start": 32757840,
-   "end": 32768262
+   "start": 32757806,
+   "end": 32768228
   }, {
    "filename": "/data/sfx/wooden_bridge.ogg",
-   "start": 32768262,
-   "end": 32778642,
+   "start": 32768228,
+   "end": 32778608,
    "audio": 1
   }, {
    "filename": "/data/tracks/lighthouse/quads.xml",
-   "start": 32778642,
-   "end": 32788914
+   "start": 32778608,
+   "end": 32788880
   }, {
    "filename": "/data/tracks/startrack/marsrobot5.jpg",
-   "start": 32788914,
-   "end": 32799172
+   "start": 32788880,
+   "end": 32799138
   }, {
    "filename": "/data/tracks/overworld/Mushroom 1 side.png",
-   "start": 32799172,
-   "end": 32809425
+   "start": 32799138,
+   "end": 32809391
   }, {
    "filename": "/data/gui/options_ui.png",
-   "start": 32809425,
-   "end": 32819641
+   "start": 32809391,
+   "end": 32819607
   }, {
    "filename": "/data/tracks/overworld/splat.png",
-   "start": 32819641,
-   "end": 32829789
+   "start": 32819607,
+   "end": 32829755
   }, {
    "filename": "/data/tracks/overworld/splat2.png",
-   "start": 32829789,
-   "end": 32839937
+   "start": 32829755,
+   "end": 32839903
   }, {
    "filename": "/data/gui/screen43.png",
-   "start": 32839937,
-   "end": 32850060
+   "start": 32839903,
+   "end": 32850026
   }, {
    "filename": "/data/karts/tux/horn.ogg",
-   "start": 32850060,
-   "end": 32860117,
+   "start": 32850026,
+   "end": 32860083,
    "audio": 1
   }, {
    "filename": "/data/gui/main_network.png",
-   "start": 32860117,
-   "end": 32870144
+   "start": 32860083,
+   "end": 32870110
   }, {
    "filename": "/data/tracks/snowtuxpeak/adScreen_LOD160.b3d",
-   "start": 32870144,
-   "end": 32880145
+   "start": 32870110,
+   "end": 32880111
   }, {
    "filename": "/data/tracks/zengarden/Plane.002.b3d",
-   "start": 32880145,
-   "end": 32890094
+   "start": 32880111,
+   "end": 32890060
   }, {
    "filename": "/data/tracks/xr591/SomeModel.b3d",
-   "start": 32890094,
-   "end": 32900042
+   "start": 32890060,
+   "end": 32900008
   }, {
    "filename": "/data/tracks/xr591/generator.b3d",
-   "start": 32900042,
-   "end": 32909990
+   "start": 32900008,
+   "end": 32909956
   }, {
    "filename": "/data/tracks/xr591/water2.b3d",
-   "start": 32909990,
-   "end": 32919935
+   "start": 32909956,
+   "end": 32919901
   }, {
    "filename": "/data/tracks/lighthouse/seaAnimation.b3d",
-   "start": 32919935,
-   "end": 32929875
+   "start": 32919901,
+   "end": 32929841
   }, {
    "filename": "/data/tracks/lighthouse/waterTop.b3d",
-   "start": 32929875,
-   "end": 32939815
+   "start": 32929841,
+   "end": 32939781
   }, {
    "filename": "/data/tracks/overworld/lava.b3d",
-   "start": 32939815,
-   "end": 32949751
+   "start": 32939781,
+   "end": 32949717
   }, {
    "filename": "/data/tracks/mines/lantern_LOD20.b3d",
-   "start": 32949751,
-   "end": 32959652
+   "start": 32949717,
+   "end": 32959618
   }, {
    "filename": "/data/tracks/mines/lantern_LODx.b3d",
-   "start": 32959652,
-   "end": 32969553
+   "start": 32959618,
+   "end": 32969519
   }, {
    "filename": "/data/textures/wooden2.png",
-   "start": 32969553,
-   "end": 32979390
+   "start": 32969519,
+   "end": 32979356
   }, {
    "filename": "/data/gui/skins/ocean/glassspinner.png",
-   "start": 32979390,
-   "end": 32989214
+   "start": 32979356,
+   "end": 32989180
   }, {
    "filename": "/data/gui/skins/peach/glassspinner.png",
-   "start": 32989214,
-   "end": 32999038
+   "start": 32989180,
+   "end": 32999004
   }, {
    "filename": "/data/gui/banana.png",
-   "start": 32999038,
-   "end": 33008826
+   "start": 32999004,
+   "end": 33008792
   }, {
    "filename": "/data/gui/skins/ocean/glassbutton_focused.png",
-   "start": 33008826,
-   "end": 33018572
+   "start": 33008792,
+   "end": 33018538
   }, {
    "filename": "/data/tracks/fortmagma/winFrame.b3d",
-   "start": 33018572,
-   "end": 33028294
+   "start": 33018538,
+   "end": 33028260
   }, {
    "filename": "/data/textures/skidmarks.png",
-   "start": 33028294,
-   "end": 33037995
+   "start": 33028260,
+   "end": 33037961
   }, {
    "filename": "/data/karts/tux/tuxicon.png",
-   "start": 33037995,
-   "end": 33047639
+   "start": 33037961,
+   "end": 33047605
   }, {
    "filename": "/data/models/stk_mod_nitroLogo.png",
-   "start": 33047639,
-   "end": 33057279
+   "start": 33047605,
+   "end": 33057245
   }, {
    "filename": "/data/tracks/city/building_1.b3d",
-   "start": 33057279,
-   "end": 33066878
+   "start": 33057245,
+   "end": 33066844
   }, {
    "filename": "/data/models/plunger-icon.png",
-   "start": 33066878,
-   "end": 33076409
+   "start": 33066844,
+   "end": 33076375
   }, {
    "filename": "/data/sfx/horn.ogg",
-   "start": 33076409,
-   "end": 33085937,
+   "start": 33076375,
+   "end": 33085903,
    "audio": 1
   }, {
    "filename": "/data/tracks/scotland/scene.xml",
-   "start": 33085937,
-   "end": 33095458
+   "start": 33085903,
+   "end": 33095424
   }, {
    "filename": "/data/tracks/hacienda/quads.xml",
-   "start": 33095458,
-   "end": 33104911
+   "start": 33095424,
+   "end": 33104877
   }, {
    "filename": "/data/tracks/tutorial/quads.xml",
-   "start": 33104911,
-   "end": 33114364
+   "start": 33104877,
+   "end": 33114330
   }, {
    "filename": "/data/tracks/snowtuxpeak/treeMod1_LOD80.b3d",
-   "start": 33114364,
-   "end": 33123787
+   "start": 33114330,
+   "end": 33123753
   }, {
    "filename": "/data/tracks/startrack/moon.jpg",
-   "start": 33123787,
-   "end": 33133210
+   "start": 33123753,
+   "end": 33133176
   }, {
    "filename": "/data/tracks/introcutscene/lanternDirection.png",
-   "start": 33133210,
-   "end": 33142581
+   "start": 33133176,
+   "end": 33142547
   }, {
    "filename": "/data/gui/cup_silver.png",
-   "start": 33142581,
-   "end": 33151935
+   "start": 33142547,
+   "end": 33151901
   }, {
    "filename": "/data/tracks/subsea/LilySmall-subsea.png",
-   "start": 33151935,
-   "end": 33161280
+   "start": 33151901,
+   "end": 33161246
   }, {
    "filename": "/data/tracks/fortmagma/back-text.jpg",
-   "start": 33161280,
-   "end": 33170622
+   "start": 33161246,
+   "end": 33170588
   }, {
    "filename": "/data/tracks/snowtuxpeak/pipe_LOD50.b3d",
-   "start": 33170622,
-   "end": 33179961
+   "start": 33170588,
+   "end": 33179927
   }, {
    "filename": "/data/fonts/rasheeq1.png",
-   "start": 33179961,
-   "end": 33189229
+   "start": 33179927,
+   "end": 33189195
   }, {
    "filename": "/data/karts/hexley/hexleyicon.png",
-   "start": 33189229,
-   "end": 33198477
+   "start": 33189195,
+   "end": 33198443
   }, {
    "filename": "/data/models/easter_egg.b3d",
-   "start": 33198477,
-   "end": 33207719
+   "start": 33198443,
+   "end": 33207685
   }, {
    "filename": "/data/tracks/startrack/lightHaloG.png",
-   "start": 33207719,
-   "end": 33216947
+   "start": 33207685,
+   "end": 33216913
   }, {
    "filename": "/data/gui/random_kart.png",
-   "start": 33216947,
-   "end": 33226164
+   "start": 33216913,
+   "end": 33226130
   }, {
    "filename": "/data/fonts/rasheeq4.png",
-   "start": 33226164,
-   "end": 33235341
+   "start": 33226130,
+   "end": 33235307
   }, {
    "filename": "/data/tracks/zengarden/lantern_light.png",
-   "start": 33235341,
-   "end": 33244498
+   "start": 33235307,
+   "end": 33244464
   }, {
    "filename": "/data/tracks/zengarden/monumentWater2.png",
-   "start": 33244498,
-   "end": 33253640
+   "start": 33244464,
+   "end": 33253606
   }, {
    "filename": "/data/tracks/zengarden/torii_LOD75.b3d",
-   "start": 33253640,
-   "end": 33262782
+   "start": 33253606,
+   "end": 33262748
   }, {
    "filename": "/data/tracks/xr591/marsroad_blue.jpg",
-   "start": 33262782,
-   "end": 33271870
+   "start": 33262748,
+   "end": 33271836
   }, {
    "filename": "/data/tracks/farm/silo.b3d",
-   "start": 33271870,
-   "end": 33280931
+   "start": 33271836,
+   "end": 33280897
   }, {
    "filename": "/data/sfx/jump.ogg",
-   "start": 33280931,
-   "end": 33289983,
+   "start": 33280897,
+   "end": 33289949,
    "audio": 1
   }, {
    "filename": "/data/tracks/scotland/Window5.png",
-   "start": 33289983,
-   "end": 33299033
+   "start": 33289949,
+   "end": 33298999
   }, {
    "filename": "/data/karts/emule/wheel-front-left.b3d",
-   "start": 33299033,
-   "end": 33308073
+   "start": 33298999,
+   "end": 33308039
   }, {
    "filename": "/data/karts/emule/wheel-front-right.b3d",
-   "start": 33308073,
-   "end": 33317113
+   "start": 33308039,
+   "end": 33317079
   }, {
    "filename": "/data/karts/emule/wheel-rear-left.b3d",
-   "start": 33317113,
-   "end": 33326152
+   "start": 33317079,
+   "end": 33326118
   }, {
    "filename": "/data/karts/emule/wheel-rear-right.b3d",
-   "start": 33326152,
-   "end": 33335191
+   "start": 33326118,
+   "end": 33335157
   }, {
    "filename": "/data/gui/help2.stkgui",
-   "start": 33335191,
-   "end": 33344221
+   "start": 33335157,
+   "end": 33344187
   }, {
    "filename": "/data/gui/soccer_ball_blue.png",
-   "start": 33344221,
-   "end": 33353250
+   "start": 33344187,
+   "end": 33353216
   }, {
    "filename": "/data/tracks/startrack/bzzt2.ogg",
-   "start": 33353250,
-   "end": 33362262,
+   "start": 33353216,
+   "end": 33362228,
    "audio": 1
   }, {
    "filename": "/data/tracks/scotland/DoorOld.png",
-   "start": 33362262,
-   "end": 33371250
+   "start": 33362228,
+   "end": 33371216
   }, {
    "filename": "/data/tracks/minigolf/Icosphere.b3d",
-   "start": 33371250,
-   "end": 33380106
+   "start": 33371216,
+   "end": 33380072
   }, {
    "filename": "/data/gui/soccer_ball_red.png",
-   "start": 33380106,
-   "end": 33388951
+   "start": 33380072,
+   "end": 33388917
   }, {
    "filename": "/data/tracks/subsea/eggs-subsea.png",
-   "start": 33388951,
-   "end": 33397787
+   "start": 33388917,
+   "end": 33397753
   }, {
    "filename": "/data/karts/emule/emule_shadow.png",
-   "start": 33397787,
-   "end": 33406589
+   "start": 33397753,
+   "end": 33406555
   }, {
    "filename": "/data/models/anchor-attach-icon.png",
-   "start": 33406589,
-   "end": 33415329
+   "start": 33406555,
+   "end": 33415295
   }, {
    "filename": "/data/models/anchor-icon.png",
-   "start": 33415329,
-   "end": 33424027
+   "start": 33415295,
+   "end": 33423993
   }, {
    "filename": "/data/tracks/fortmagma/lavaspike.002.b3d",
-   "start": 33424027,
-   "end": 33432714
+   "start": 33423993,
+   "end": 33432680
   }, {
    "filename": "/data/models/gplose_door.b3d",
-   "start": 33432714,
-   "end": 33441398
+   "start": 33432680,
+   "end": 33441364
   }, {
    "filename": "/data/gui/gamepad_off.png",
-   "start": 33441398,
-   "end": 33450003
+   "start": 33441364,
+   "end": 33449969
   }, {
    "filename": "/data/tracks/overworld/quads.xml",
-   "start": 33450003,
-   "end": 33458601
+   "start": 33449969,
+   "end": 33458567
   }, {
    "filename": "/data/tracks/scotland/water1.b3d",
-   "start": 33458601,
-   "end": 33467177
+   "start": 33458567,
+   "end": 33467143
   }, {
    "filename": "/data/textures/deprecated/metalgrid.png",
-   "start": 33467177,
-   "end": 33475630
+   "start": 33467143,
+   "end": 33475596
   }, {
    "filename": "/data/gui/gamepad.png",
-   "start": 33475630,
-   "end": 33484030
+   "start": 33475596,
+   "end": 33483996
   }, {
    "filename": "/data/karts/sara/sara-shadow.png",
-   "start": 33484030,
-   "end": 33492426
+   "start": 33483996,
+   "end": 33492392
   }, {
    "filename": "/data/gui/options_players.png",
-   "start": 33492426,
-   "end": 33500760
+   "start": 33492392,
+   "end": 33500726
   }, {
    "filename": "/data/models/bowling.png",
-   "start": 33500760,
-   "end": 33509056
+   "start": 33500726,
+   "end": 33509022
   }, {
    "filename": "/data/models/gift-box-low.b3d",
-   "start": 33509056,
-   "end": 33517279
+   "start": 33509022,
+   "end": 33517245
   }, {
    "filename": "/data/tracks/minigolf/scene.xml",
-   "start": 33517279,
-   "end": 33525497
+   "start": 33517245,
+   "end": 33525463
   }, {
    "filename": "/data/gui/help3.stkgui",
-   "start": 33525497,
-   "end": 33533709
+   "start": 33525463,
+   "end": 33533675
   }, {
    "filename": "/data/fonts/rasheeq3.png",
-   "start": 33533709,
-   "end": 33541901
+   "start": 33533675,
+   "end": 33541867
   }, {
    "filename": "/data/sfx/crash.ogg",
-   "start": 33541901,
-   "end": 33550062,
+   "start": 33541867,
+   "end": 33550028,
    "audio": 1
   }, {
    "filename": "/data/tracks/xr591/jupiter.jpg",
-   "start": 33550062,
-   "end": 33558200
+   "start": 33550028,
+   "end": 33558166
   }, {
    "filename": "/data/textures/deprecated/bananawrap.png",
-   "start": 33558200,
-   "end": 33566324
+   "start": 33558166,
+   "end": 33566290
   }, {
    "filename": "/data/tracks/mansion/Circle.027.b3d",
-   "start": 33566324,
-   "end": 33574448
+   "start": 33566290,
+   "end": 33574414
   }, {
    "filename": "/data/textures/deprecated/flames.png",
-   "start": 33574448,
-   "end": 33582564
+   "start": 33574414,
+   "end": 33582530
   }, {
    "filename": "/data/tracks/overworld/water.b3d",
-   "start": 33582564,
-   "end": 33590676
+   "start": 33582530,
+   "end": 33590642
   }, {
    "filename": "/data/gui/track_random.png",
-   "start": 33590676,
-   "end": 33598777
+   "start": 33590642,
+   "end": 33598743
   }, {
    "filename": "/data/tracks/scotland/WindowOld.png",
-   "start": 33598777,
-   "end": 33606876
+   "start": 33598743,
+   "end": 33606842
   }, {
    "filename": "/data/sfx/bzzt.ogg",
-   "start": 33606876,
-   "end": 33614963,
+   "start": 33606842,
+   "end": 33614929,
    "audio": 1
   }, {
    "filename": "/data/karts/gnu/gnuicon.png",
-   "start": 33614963,
-   "end": 33623024
+   "start": 33614929,
+   "end": 33622990
   }, {
    "filename": "/data/tracks/introcutscene/tree1.b3d",
-   "start": 33623024,
-   "end": 33631025
+   "start": 33622990,
+   "end": 33630991
   }, {
    "filename": "/data/tracks/introcutscene/tree2.b3d",
-   "start": 33631025,
-   "end": 33639026
+   "start": 33630991,
+   "end": 33638992
   }, {
    "filename": "/data/tracks/introcutscene/tree3.b3d",
-   "start": 33639026,
-   "end": 33647027
+   "start": 33638992,
+   "end": 33646993
   }, {
    "filename": "/data/tracks/introcutscene/tree4.b3d",
-   "start": 33647027,
-   "end": 33655028
+   "start": 33646993,
+   "end": 33654994
   }, {
    "filename": "/data/tracks/overworld/pinetreeDetailed.b3d",
-   "start": 33655028,
-   "end": 33663029
+   "start": 33654994,
+   "end": 33662995
   }, {
    "filename": "/data/tracks/scotland/pinetree.b3d",
-   "start": 33663029,
-   "end": 33671030
+   "start": 33662995,
+   "end": 33670996
   }, {
    "filename": "/data/tracks/zengarden/pineTree1_LOD90.b3d",
-   "start": 33671030,
-   "end": 33679031
+   "start": 33670996,
+   "end": 33678997
   }, {
    "filename": "/data/tracks/zengarden/fern_LOD30.b3d",
-   "start": 33679031,
-   "end": 33687027
+   "start": 33678997,
+   "end": 33686993
   }, {
    "filename": "/data/tracks/zengarden/grassCaves.b3d",
-   "start": 33687027,
-   "end": 33695018
+   "start": 33686993,
+   "end": 33694984
   }, {
    "filename": "/data/tracks/farm/leaf.png",
-   "start": 33695018,
-   "end": 33702999
+   "start": 33694984,
+   "end": 33702965
   }, {
    "filename": "/data/tracks/mansion/swamp.png",
-   "start": 33702999,
-   "end": 33710934
+   "start": 33702965,
+   "end": 33710900
   }, {
    "filename": "/data/tracks/subsea/snowyrock2brick-subsea.jpg",
-   "start": 33710934,
-   "end": 33718863
+   "start": 33710900,
+   "end": 33718829
   }, {
    "filename": "/data/sfx/plunger.ogg",
-   "start": 33718863,
-   "end": 33726787,
+   "start": 33718829,
+   "end": 33726753,
    "audio": 1
   }, {
    "filename": "/data/tracks/hacienda/scene.xml",
-   "start": 33726787,
-   "end": 33734704
+   "start": 33726753,
+   "end": 33734670
   }, {
    "filename": "/data/tracks/xr591/road_dirt_red.jpg",
-   "start": 33734704,
-   "end": 33742613
+   "start": 33734670,
+   "end": 33742579
   }, {
    "filename": "/data/karts/adiumy/adiumyicon.png",
-   "start": 33742613,
-   "end": 33750514
+   "start": 33742579,
+   "end": 33750480
   }, {
    "filename": "/data/models/nitrotank-big-low.b3d",
-   "start": 33750514,
-   "end": 33758391
+   "start": 33750480,
+   "end": 33758357
   }, {
    "filename": "/data/karts/konqi/konqiV1-name.png",
-   "start": 33758391,
-   "end": 33766246
+   "start": 33758357,
+   "end": 33766212
   }, {
    "filename": "/data/tracks/mansion/quads.xml",
-   "start": 33766246,
-   "end": 33774071
+   "start": 33766212,
+   "end": 33774037
   }, {
    "filename": "/data/gui/main_race.png",
-   "start": 33774071,
-   "end": 33781820
+   "start": 33774037,
+   "end": 33781786
   }, {
    "filename": "/data/tracks/startrack/pipe1c.jpg",
-   "start": 33781820,
-   "end": 33789556
+   "start": 33781786,
+   "end": 33789522
   }, {
    "filename": "/data/gui/restart.png",
-   "start": 33789556,
-   "end": 33797286
+   "start": 33789522,
+   "end": 33797252
   }, {
    "filename": "/data/tracks/xr591/scene.xml",
-   "start": 33797286,
-   "end": 33804996
+   "start": 33797252,
+   "end": 33804962
   }, {
    "filename": "/data/gui/options_audio.png",
-   "start": 33804996,
-   "end": 33812698
+   "start": 33804962,
+   "end": 33812664
   }, {
    "filename": "/data/karts/konqi/konqi_icon.png",
-   "start": 33812698,
-   "end": 33820386
+   "start": 33812664,
+   "end": 33820352
   }, {
    "filename": "/data/sfx/portal.ogg",
-   "start": 33820386,
-   "end": 33828063,
+   "start": 33820352,
+   "end": 33828029,
    "audio": 1
   }, {
    "filename": "/data/tracks/scotland/Window4.png",
-   "start": 33828063,
-   "end": 33835730
+   "start": 33828029,
+   "end": 33835696
   }, {
    "filename": "/data/sfx/grab_collectable.ogg",
-   "start": 33835730,
-   "end": 33843311,
+   "start": 33835696,
+   "end": 33843277,
    "audio": 1
   }, {
    "filename": "/data/sfx/anvil.ogg",
-   "start": 33843311,
-   "end": 33850846,
+   "start": 33843277,
+   "end": 33850812,
    "audio": 1
   }, {
    "filename": "/data/tracks/overworld/Mushroom 7 side.png",
-   "start": 33850846,
-   "end": 33858372
+   "start": 33850812,
+   "end": 33858338
   }, {
    "filename": "/data/gui/skins/peach/glasstab.png",
-   "start": 33858372,
-   "end": 33865892
+   "start": 33858338,
+   "end": 33865858
   }, {
    "filename": "/data/tracks/scotland/POD_Pillar.png",
-   "start": 33865892,
-   "end": 33873404
+   "start": 33865858,
+   "end": 33873370
   }, {
    "filename": "/data/sfx/License.txt",
-   "start": 33873404,
-   "end": 33880828
+   "start": 33873370,
+   "end": 33880794
   }, {
    "filename": "/data/tracks/scotland/NessyDarkGreen.png",
-   "start": 33880828,
-   "end": 33888221
+   "start": 33880794,
+   "end": 33888187
   }, {
    "filename": "/data/textures/ants.png",
-   "start": 33888221,
-   "end": 33895611
+   "start": 33888187,
+   "end": 33895577
   }, {
    "filename": "/data/tracks/snowtuxpeak/quads.xml",
-   "start": 33895611,
-   "end": 33902970
+   "start": 33895577,
+   "end": 33902936
   }, {
    "filename": "/data/tracks/overworld/wood_planks6.png",
-   "start": 33902970,
-   "end": 33910315
+   "start": 33902936,
+   "end": 33910281
   }, {
    "filename": "/data/tracks/scotland/wood_planks6.png",
-   "start": 33910315,
-   "end": 33917660
+   "start": 33910281,
+   "end": 33917626
   }, {
    "filename": "/data/tracks/fortmagma/quads.xml",
-   "start": 33917660,
-   "end": 33924987
+   "start": 33917626,
+   "end": 33924953
   }, {
    "filename": "/data/sfx/ball_bounce.ogg",
-   "start": 33924987,
-   "end": 33932234,
+   "start": 33924953,
+   "end": 33932200,
    "audio": 1
   }, {
    "filename": "/data/tracks/xr591/marsroad_blue2.jpg",
-   "start": 33932234,
-   "end": 33939473
+   "start": 33932200,
+   "end": 33939439
   }, {
    "filename": "/data/karts/nolok/nolokicon.png",
-   "start": 33939473,
-   "end": 33946709
+   "start": 33939439,
+   "end": 33946675
   }, {
    "filename": "/data/models/bonusblock2.b3d",
-   "start": 33946709,
-   "end": 33953942
+   "start": 33946675,
+   "end": 33953908
   }, {
    "filename": "/data/tracks/farm/barn_window.jpg",
-   "start": 33953942,
-   "end": 33961105
+   "start": 33953908,
+   "end": 33961071
   }, {
    "filename": "/data/tracks/zengarden/quads.xml",
-   "start": 33961105,
-   "end": 33968208
+   "start": 33961071,
+   "end": 33968174
   }, {
    "filename": "/data/tracks/overworld/bubble_techno2.b3d",
-   "start": 33968208,
-   "end": 33975304
+   "start": 33968174,
+   "end": 33975270
   }, {
    "filename": "/data/karts/elephpant/elephpanticon.png",
-   "start": 33975304,
-   "end": 33982347
+   "start": 33975270,
+   "end": 33982313
   }, {
    "filename": "/data/tracks/mines/chrome.png",
-   "start": 33982347,
-   "end": 33989362
+   "start": 33982313,
+   "end": 33989328
   }, {
    "filename": "/data/tracks/overworld/wood_planks7.png",
-   "start": 33989362,
-   "end": 33996337
+   "start": 33989328,
+   "end": 33996303
   }, {
    "filename": "/data/tracks/scotland/wood_planks7.png",
-   "start": 33996337,
-   "end": 34003312
+   "start": 33996303,
+   "end": 34003278
   }, {
    "filename": "/data/sfx/parachute.ogg",
-   "start": 34003312,
-   "end": 34010248,
+   "start": 34003278,
+   "end": 34010214,
    "audio": 1
   }, {
    "filename": "/data/gui/gauge_goal.png",
-   "start": 34010248,
-   "end": 34017152
+   "start": 34010214,
+   "end": 34017118
   }, {
    "filename": "/data/tracks/subsea/sand2water-subsea.jpg",
-   "start": 34017152,
-   "end": 34024050
+   "start": 34017118,
+   "end": 34024016
   }, {
    "filename": "/data/karts/puffy/puffy-shadow.png",
-   "start": 34024050,
-   "end": 34030927
+   "start": 34024016,
+   "end": 34030893
   }, {
    "filename": "/data/sfx/explosion.ogg",
-   "start": 34030927,
-   "end": 34037798,
+   "start": 34030893,
+   "end": 34037764,
    "audio": 1
   }, {
    "filename": "/data/gui/options_video.png",
-   "start": 34037798,
-   "end": 34044642
+   "start": 34037764,
+   "end": 34044608
   }, {
    "filename": "/data/gui/loading.png",
-   "start": 34044642,
-   "end": 34051428
+   "start": 34044608,
+   "end": 34051394
   }, {
    "filename": "/data/gui/help1.stkgui",
-   "start": 34051428,
-   "end": 34058196
+   "start": 34051394,
+   "end": 34058162
   }, {
    "filename": "/data/tracks/fortmagma/postTooth.jpg",
-   "start": 34058196,
-   "end": 34064939
+   "start": 34058162,
+   "end": 34064905
   }, {
    "filename": "/data/tracks/hacienda/Mesh.001.b3d",
-   "start": 34064939,
-   "end": 34071674
+   "start": 34064905,
+   "end": 34071640
   }, {
    "filename": "/data/tracks/tutorial/Mesh.001.b3d",
-   "start": 34071674,
-   "end": 34078409
+   "start": 34071640,
+   "end": 34078375
   }, {
    "filename": "/data/tracks/greenvalley/Flower3F.png",
-   "start": 34078409,
-   "end": 34085127
+   "start": 34078375,
+   "end": 34085093
   }, {
    "filename": "/data/tracks/zengarden/torii_LOD120.b3d",
-   "start": 34085127,
-   "end": 34091837
+   "start": 34085093,
+   "end": 34091803
   }, {
    "filename": "/data/tracks/mansion/Mesh.001.b3d",
-   "start": 34091837,
-   "end": 34098461
+   "start": 34091803,
+   "end": 34098427
   }, {
    "filename": "/data/karts/sara/saraEyes.png",
-   "start": 34098461,
-   "end": 34105060
+   "start": 34098427,
+   "end": 34105026
   }, {
    "filename": "/data/gui/skins/peach/left_arrow_focus.png",
-   "start": 34105060,
-   "end": 34111650
+   "start": 34105026,
+   "end": 34111616
   }, {
    "filename": "/data/textures/materials.xml",
-   "start": 34111650,
-   "end": 34118176
+   "start": 34111616,
+   "end": 34118142
   }, {
    "filename": "/data/tracks/subsea/Transparent-Broken-1-subsea.png",
-   "start": 34118176,
-   "end": 34124693
+   "start": 34118142,
+   "end": 34124659
   }, {
    "filename": "/data/gui/skins/peach/right_arrow_focus.png",
-   "start": 34124693,
-   "end": 34131198
+   "start": 34124659,
+   "end": 34131164
   }, {
    "filename": "/data/tracks/mines/halo_lamp.png",
-   "start": 34131198,
-   "end": 34137660
+   "start": 34131164,
+   "end": 34137626
   }, {
    "filename": "/data/tracks/overworld/wood_planks5.png",
-   "start": 34137660,
-   "end": 34144109
+   "start": 34137626,
+   "end": 34144075
   }, {
    "filename": "/data/tracks/scotland/seabed.png",
-   "start": 34144109,
-   "end": 34150558
+   "start": 34144075,
+   "end": 34150524
   }, {
    "filename": "/data/tracks/scotland/wood_planks5.png",
-   "start": 34150558,
-   "end": 34157007
+   "start": 34150524,
+   "end": 34156973
   }, {
    "filename": "/data/gui/skins/ocean/left_arrow_focus.png",
-   "start": 34157007,
-   "end": 34163450
+   "start": 34156973,
+   "end": 34163416
   }, {
    "filename": "/data/textures/signs.png",
-   "start": 34163450,
-   "end": 34169845
+   "start": 34163416,
+   "end": 34169811
   }, {
    "filename": "/data/tracks/overworld/bubble_solid_sea.b3d",
-   "start": 34169845,
-   "end": 34176238
+   "start": 34169811,
+   "end": 34176204
   }, {
    "filename": "/data/gui/skins/ocean/right_arrow_focus.png",
-   "start": 34176238,
-   "end": 34182589
+   "start": 34176204,
+   "end": 34182555
   }, {
    "filename": "/data/tracks/xr591/marsroad_green.jpg",
-   "start": 34182589,
-   "end": 34188922
+   "start": 34182555,
+   "end": 34188888
   }, {
    "filename": "/data/tracks/mansion/Circle.025.b3d",
-   "start": 34188922,
-   "end": 34195211
+   "start": 34188888,
+   "end": 34195177
   }, {
    "filename": "/data/karts/wilber/wilbericon.png",
-   "start": 34195211,
-   "end": 34201480
+   "start": 34195177,
+   "end": 34201446
   }, {
    "filename": "/data/gui/main_quit.png",
-   "start": 34201480,
-   "end": 34207748
+   "start": 34201446,
+   "end": 34207714
   }, {
    "filename": "/data/textures/License.txt",
-   "start": 34207748,
-   "end": 34213979
+   "start": 34207714,
+   "end": 34213945
   }, {
    "filename": "/data/textures/flaring-star.png",
-   "start": 34213979,
-   "end": 34220204
+   "start": 34213945,
+   "end": 34220170
   }, {
    "filename": "/data/tracks/subsea/dirt_0-subsea.jpg",
-   "start": 34220204,
-   "end": 34226420
+   "start": 34220170,
+   "end": 34226386
   }, {
    "filename": "/data/tracks/greenvalley/License.txt",
-   "start": 34226420,
-   "end": 34232549
+   "start": 34226386,
+   "end": 34232515
   }, {
    "filename": "/data/tracks/subsea/Transparent-Particles-subsea.png",
-   "start": 34232549,
-   "end": 34238656
+   "start": 34232515,
+   "end": 34238622
   }, {
    "filename": "/data/karts/adiumy/wheel-rear-left.b3d",
-   "start": 34238656,
-   "end": 34244758
+   "start": 34238622,
+   "end": 34244724
   }, {
    "filename": "/data/karts/adiumy/wheel-rear-right.b3d",
-   "start": 34244758,
-   "end": 34250860
+   "start": 34244724,
+   "end": 34250826
   }, {
    "filename": "/data/gui/search.png",
-   "start": 34250860,
-   "end": 34256959
+   "start": 34250826,
+   "end": 34256925
   }, {
    "filename": "/data/karts/beastie/beastie-shadow.png",
-   "start": 34256959,
-   "end": 34263031
+   "start": 34256925,
+   "end": 34262997
   }, {
    "filename": "/data/tracks/xr591/venus.jpg",
-   "start": 34263031,
-   "end": 34269061
+   "start": 34262997,
+   "end": 34269027
   }, {
    "filename": "/data/karts/konqi/konqi_kerchief.png",
-   "start": 34269061,
-   "end": 34275084
+   "start": 34269027,
+   "end": 34275050
   }, {
    "filename": "/data/tracks/startrack/trak3_light1b.png",
-   "start": 34275084,
-   "end": 34281006
+   "start": 34275050,
+   "end": 34280972
   }, {
    "filename": "/data/powerup.xml",
-   "start": 34281006,
-   "end": 34286914
+   "start": 34280972,
+   "end": 34286880
   }, {
    "filename": "/data/tracks/olivermath/tv.png",
-   "start": 34286914,
-   "end": 34292809
+   "start": 34286880,
+   "end": 34292775
   }, {
    "filename": "/data/textures/butterfly.png",
-   "start": 34292809,
-   "end": 34298610
+   "start": 34292775,
+   "end": 34298576
   }, {
    "filename": "/data/tracks/fortmagma/roadpart.b3d",
-   "start": 34298610,
-   "end": 34304408
+   "start": 34298576,
+   "end": 34304374
   }, {
    "filename": "/data/tracks/snowtuxpeak/treeMod1_LOD170.b3d",
-   "start": 34304408,
-   "end": 34310187
+   "start": 34304374,
+   "end": 34310153
   }, {
    "filename": "/data/tracks/zengarden/limit_LOD35.b3d",
-   "start": 34310187,
-   "end": 34315927
+   "start": 34310153,
+   "end": 34315893
   }, {
    "filename": "/data/tracks/startrack/trak3_light1a.png",
-   "start": 34315927,
-   "end": 34321651
+   "start": 34315893,
+   "end": 34321617
   }, {
    "filename": "/data/tracks/zengarden/lightHaloY.png",
-   "start": 34321651,
-   "end": 34327373
+   "start": 34321617,
+   "end": 34327339
   }, {
    "filename": "/data/gui/gauge_empty.png",
-   "start": 34327373,
-   "end": 34333077
+   "start": 34327339,
+   "end": 34333043
   }, {
    "filename": "/data/tracks/overworld/bubble_solid.b3d",
-   "start": 34333077,
-   "end": 34338778
+   "start": 34333043,
+   "end": 34338744
   }, {
    "filename": "/data/tracks/overworld/bubble_solid2.b3d",
-   "start": 34338778,
-   "end": 34344479
+   "start": 34338744,
+   "end": 34344445
   }, {
    "filename": "/data/tracks/overworld/bubble_solid_mountain.b3d",
-   "start": 34344479,
-   "end": 34350180
+   "start": 34344445,
+   "end": 34350146
   }, {
    "filename": "/data/tracks/overworld/bubble_solid_techno.b3d",
-   "start": 34350180,
-   "end": 34355881
+   "start": 34350146,
+   "end": 34355847
   }, {
    "filename": "/data/tracks/overworld/bubble_solid_house.b3d",
-   "start": 34355881,
-   "end": 34361578
+   "start": 34355847,
+   "end": 34361544
   }, {
    "filename": "/data/tracks/mansion/bugsSwamp.b3d",
-   "start": 34361578,
-   "end": 34367267
+   "start": 34361544,
+   "end": 34367233
   }, {
    "filename": "/data/tracks/overworld/fern_LOD30.b3d",
-   "start": 34367267,
-   "end": 34372955
+   "start": 34367233,
+   "end": 34372921
   }, {
    "filename": "/data/tracks/zengarden/Plane.007.b3d",
-   "start": 34372955,
-   "end": 34378642
+   "start": 34372921,
+   "end": 34378608
   }, {
    "filename": "/data/gui/help4.stkgui",
-   "start": 34378642,
-   "end": 34384286
+   "start": 34378608,
+   "end": 34384252
   }, {
    "filename": "/data/tracks/introcutscene/Remote.b3d",
-   "start": 34384286,
-   "end": 34389925
+   "start": 34384252,
+   "end": 34389891
   }, {
    "filename": "/data/sfx/ugh.ogg",
-   "start": 34389925,
-   "end": 34395532,
+   "start": 34389891,
+   "end": 34395498,
    "audio": 1
   }, {
    "filename": "/data/tracks/fortmagma/lavaspike.003.b3d",
-   "start": 34395532,
-   "end": 34401115
+   "start": 34395498,
+   "end": 34401081
   }, {
    "filename": "/data/models/christmas_hat.png",
-   "start": 34401115,
-   "end": 34406659
+   "start": 34401081,
+   "end": 34406625
   }, {
    "filename": "/data/textures/deprecated/tinytux.png",
-   "start": 34406659,
-   "end": 34412172
+   "start": 34406625,
+   "end": 34412138
   }, {
    "filename": "/data/tracks/fortmagma/diamond.b3d",
-   "start": 34412172,
-   "end": 34417671
+   "start": 34412138,
+   "end": 34417637
   }, {
    "filename": "/data/tracks/mines/lantern_LOD50.b3d",
-   "start": 34417671,
-   "end": 34423036
+   "start": 34417637,
+   "end": 34423002
   }, {
    "filename": "/data/models/bubblegum_nolok.jpg",
-   "start": 34423036,
-   "end": 34428346
+   "start": 34423002,
+   "end": 34428312
   }, {
    "filename": "/data/gui/skins/peach/glasstab_focus.png",
-   "start": 34428346,
-   "end": 34433641
+   "start": 34428312,
+   "end": 34433607
   }, {
    "filename": "/data/tracks/fortmagma/lightHaloY.png",
-   "start": 34433641,
-   "end": 34438915
+   "start": 34433607,
+   "end": 34438881
   }, {
    "filename": "/data/sfx/bowling_shoot.ogg",
-   "start": 34438915,
-   "end": 34444180,
+   "start": 34438881,
+   "end": 34444146,
    "audio": 1
   }, {
    "filename": "/data/karts/pidgin/pidginicon.png",
-   "start": 34444180,
-   "end": 34449436
+   "start": 34444146,
+   "end": 34449402
   }, {
    "filename": "/data/tracks/minigolf/vlag.b3d",
-   "start": 34449436,
-   "end": 34454660
+   "start": 34449402,
+   "end": 34454626
   }, {
    "filename": "/data/tracks/startrack/lightHaloY.png",
-   "start": 34454660,
-   "end": 34459884
+   "start": 34454626,
+   "end": 34459850
   }, {
    "filename": "/data/textures/sea.jpg",
-   "start": 34459884,
-   "end": 34465082
+   "start": 34459850,
+   "end": 34465048
   }, {
    "filename": "/data/tracks/lighthouse/sea-bed.jpg",
-   "start": 34465082,
-   "end": 34470280
+   "start": 34465048,
+   "end": 34470246
   }, {
    "filename": "/data/karts/puffy/fog.png",
-   "start": 34470280,
-   "end": 34475475
+   "start": 34470246,
+   "end": 34475441
   }, {
    "filename": "/data/tracks/subsea/License.txt",
-   "start": 34475475,
-   "end": 34480620
+   "start": 34475441,
+   "end": 34480586
   }, {
    "filename": "/data/gui/skins/ocean/left_arrow.png",
-   "start": 34480620,
-   "end": 34485732
+   "start": 34480586,
+   "end": 34485698
   }, {
    "filename": "/data/gui/skins/peach/left_arrow.png",
-   "start": 34485732,
-   "end": 34490844
+   "start": 34485698,
+   "end": 34490810
   }, {
    "filename": "/data/gui/skins/peach/glasstab_down.png",
-   "start": 34490844,
-   "end": 34495949
+   "start": 34490810,
+   "end": 34495915
   }, {
    "filename": "/data/tracks/xr591/mars_spider.jpg",
-   "start": 34495949,
-   "end": 34501029
+   "start": 34495915,
+   "end": 34500995
   }, {
    "filename": "/data/tracks/xr591/marsrobot6.jpg",
-   "start": 34501029,
-   "end": 34506109
+   "start": 34500995,
+   "end": 34506075
   }, {
    "filename": "/data/tracks/overworld/materials.xml",
-   "start": 34506109,
-   "end": 34511132
+   "start": 34506075,
+   "end": 34511098
   }, {
    "filename": "/data/sfx/wee.ogg",
-   "start": 34511132,
-   "end": 34516154,
+   "start": 34511098,
+   "end": 34516120,
    "audio": 1
   }, {
    "filename": "/data/gui/skins/ocean/right_arrow.png",
-   "start": 34516154,
-   "end": 34521175
+   "start": 34516120,
+   "end": 34521141
   }, {
    "filename": "/data/gui/skins/peach/right_arrow.png",
-   "start": 34521175,
-   "end": 34526196
+   "start": 34521141,
+   "end": 34526162
   }, {
    "filename": "/data/karts/tux/tuxkartshadow.png",
-   "start": 34526196,
-   "end": 34531181
+   "start": 34526162,
+   "end": 34531147
   }, {
    "filename": "/data/tracks/endcutscene/tuxkartshadow.png",
-   "start": 34531181,
-   "end": 34536166
+   "start": 34531147,
+   "end": 34536132
   }, {
    "filename": "/data/tracks/subsea/wood_planks2-subsea.jpg",
-   "start": 34536166,
-   "end": 34541126
+   "start": 34536132,
+   "end": 34541092
   }, {
    "filename": "/data/tracks/startrack/lightLenFlareR.png",
-   "start": 34541126,
-   "end": 34546077
+   "start": 34541092,
+   "end": 34546043
   }, {
    "filename": "/data/tracks/scotland/Phoque_Plane.png",
-   "start": 34546077,
-   "end": 34550978
+   "start": 34546043,
+   "end": 34550944
   }, {
    "filename": "/data/karts/hexley/wheel-front-right.b3d",
-   "start": 34550978,
-   "end": 34555853
+   "start": 34550944,
+   "end": 34555819
   }, {
    "filename": "/data/karts/wilber/wheel-front-left.b3d",
-   "start": 34555853,
-   "end": 34560728
+   "start": 34555819,
+   "end": 34560694
   }, {
    "filename": "/data/karts/wilber/wheel-front-right.b3d",
-   "start": 34560728,
-   "end": 34565603
+   "start": 34560694,
+   "end": 34565569
   }, {
    "filename": "/data/karts/hexley/wheel-rear-left.b3d",
-   "start": 34565603,
-   "end": 34570477
+   "start": 34565569,
+   "end": 34570443
   }, {
    "filename": "/data/karts/hexley/wheel-rear-right.b3d",
-   "start": 34570477,
-   "end": 34575351
+   "start": 34570443,
+   "end": 34575317
   }, {
    "filename": "/data/karts/wilber/wheel-rear-right.b3d",
-   "start": 34575351,
-   "end": 34580225
+   "start": 34575317,
+   "end": 34580191
   }, {
    "filename": "/data/karts/hexley/wheel-front-left.b3d",
-   "start": 34580225,
-   "end": 34585096
+   "start": 34580191,
+   "end": 34585062
   }, {
    "filename": "/data/karts/wilber/wheel-rear-left.b3d",
-   "start": 34585096,
-   "end": 34589966
+   "start": 34585062,
+   "end": 34589932
   }, {
    "filename": "/data/gui/keyboard.png",
-   "start": 34589966,
-   "end": 34594778
+   "start": 34589932,
+   "end": 34594744
   }, {
    "filename": "/data/tracks/subsea/water_dark-subsea.jpg",
-   "start": 34594778,
-   "end": 34599582
+   "start": 34594744,
+   "end": 34599548
   }, {
    "filename": "/data/tracks/overworld/bubble_solid_saucer.b3d",
-   "start": 34599582,
-   "end": 34604371
+   "start": 34599548,
+   "end": 34604337
   }, {
    "filename": "/data/tracks/lighthouse/lightHaloY.png",
-   "start": 34604371,
-   "end": 34609159
+   "start": 34604337,
+   "end": 34609125
   }, {
    "filename": "/data/tracks/mansion/lightHaloY.png",
-   "start": 34609159,
-   "end": 34613947
+   "start": 34609125,
+   "end": 34613913
   }, {
    "filename": "/data/tracks/mines/lightHaloY.png",
-   "start": 34613947,
-   "end": 34618735
+   "start": 34613913,
+   "end": 34618701
   }, {
    "filename": "/data/tracks/lighthouse/death_grass_chunk_hight.b3d",
-   "start": 34618735,
-   "end": 34623496
+   "start": 34618701,
+   "end": 34623462
   }, {
    "filename": "/data/tracks/startrack/lightHaloB.png",
-   "start": 34623496,
-   "end": 34628250
+   "start": 34623462,
+   "end": 34628216
   }, {
    "filename": "/data/tracks/lighthouse/grass_chunk_hight.b3d",
-   "start": 34628250,
-   "end": 34633001
+   "start": 34628216,
+   "end": 34632967
   }, {
    "filename": "/data/karts/konqi/konqiV1 shadow.png",
-   "start": 34633001,
-   "end": 34637680
+   "start": 34632967,
+   "end": 34637646
   }, {
    "filename": "/data/gui/skins/peach/glasscheckbox_checked_focus.png",
-   "start": 34637680,
-   "end": 34642332
+   "start": 34637646,
+   "end": 34642298
   }, {
    "filename": "/data/gui/skins/peach/glasscheckbox.png",
-   "start": 34642332,
-   "end": 34646965
+   "start": 34642298,
+   "end": 34646931
   }, {
    "filename": "/data/tracks/xr591/marsrobot3.jpg",
-   "start": 34646965,
-   "end": 34651551
+   "start": 34646931,
+   "end": 34651517
   }, {
    "filename": "/data/tracks/scotland/water2.b3d",
-   "start": 34651551,
-   "end": 34656135
+   "start": 34651517,
+   "end": 34656101
   }, {
    "filename": "/data/tracks/subsea/organic-subsea.jpg",
-   "start": 34656135,
-   "end": 34660707
+   "start": 34656101,
+   "end": 34660673
   }, {
    "filename": "/data/tracks/snowmountain/scene.xml",
-   "start": 34660707,
-   "end": 34665220
+   "start": 34660673,
+   "end": 34665186
   }, {
    "filename": "/data/tracks/xr591/lightBeam.b3d",
-   "start": 34665220,
-   "end": 34669724
+   "start": 34665186,
+   "end": 34669690
   }, {
    "filename": "/data/gui/skins/peach/glasscheckbox_focus.png",
-   "start": 34669724,
-   "end": 34674198
+   "start": 34669690,
+   "end": 34674164
   }, {
    "filename": "/data/gui/skins/peach/textbubble2.png",
-   "start": 34674198,
-   "end": 34678672
+   "start": 34674164,
+   "end": 34678638
   }, {
    "filename": "/data/gui/nitro.png",
-   "start": 34678672,
-   "end": 34683132
+   "start": 34678638,
+   "end": 34683098
   }, {
    "filename": "/data/gui/skins/peach/textbubble.png",
-   "start": 34683132,
-   "end": 34687572
+   "start": 34683098,
+   "end": 34687538
   }, {
    "filename": "/data/fonts/comix.png",
-   "start": 34687572,
-   "end": 34691991
+   "start": 34687538,
+   "end": 34691957
   }, {
    "filename": "/data/tracks/zengarden/haloStoneLantern.png",
-   "start": 34691991,
-   "end": 34696386
+   "start": 34691957,
+   "end": 34696352
   }, {
    "filename": "/data/tracks/snowmountain/door.png",
-   "start": 34696386,
-   "end": 34700773
+   "start": 34696352,
+   "end": 34700739
   }, {
    "filename": "/data/tracks/scotland/Door4.png",
-   "start": 34700773,
-   "end": 34705146
+   "start": 34700739,
+   "end": 34705112
   }, {
    "filename": "/data/tracks/olivermath/lunchbox2.png",
-   "start": 34705146,
-   "end": 34709512
+   "start": 34705112,
+   "end": 34709478
   }, {
    "filename": "/data/gui/gui_lock.png",
-   "start": 34709512,
-   "end": 34713862
+   "start": 34709478,
+   "end": 34713828
   }, {
    "filename": "/data/tracks/olivermath/lunchbox.png",
-   "start": 34713862,
-   "end": 34718187
+   "start": 34713828,
+   "end": 34718153
   }, {
    "filename": "/data/textures/chrome.png",
-   "start": 34718187,
-   "end": 34722493
+   "start": 34718153,
+   "end": 34722459
   }, {
    "filename": "/data/tracks/city/grass.b3d",
-   "start": 34722493,
-   "end": 34726768
+   "start": 34722459,
+   "end": 34726734
   }, {
    "filename": "/data/tracks/xr591/marsrobot4.jpg",
-   "start": 34726768,
-   "end": 34731037
+   "start": 34726734,
+   "end": 34731003
   }, {
    "filename": "/data/tracks/mansion/metal_barrier.b3d",
-   "start": 34731037,
-   "end": 34735303
+   "start": 34731003,
+   "end": 34735269
   }, {
    "filename": "/data/tracks/overworld/bubble_solid_sphere.b3d",
-   "start": 34735303,
-   "end": 34739565
+   "start": 34735269,
+   "end": 34739531
   }, {
    "filename": "/data/tracks/subsea/chain-subsea.png",
-   "start": 34739565,
-   "end": 34743808
+   "start": 34739531,
+   "end": 34743774
   }, {
    "filename": "/data/karts/beagle/beagle_shadow.png",
-   "start": 34743808,
-   "end": 34748037
+   "start": 34743774,
+   "end": 34748003
   }, {
    "filename": "/data/gui/skins/ocean/glasstab_down.png",
-   "start": 34748037,
-   "end": 34752254
+   "start": 34748003,
+   "end": 34752220
   }, {
    "filename": "/data/gui/skins/ocean/glasstab_focus.png",
-   "start": 34752254,
-   "end": 34756471
+   "start": 34752220,
+   "end": 34756437
   }, {
    "filename": "/data/tracks/soccer_field/racetrack_red.png",
-   "start": 34756471,
-   "end": 34760660
+   "start": 34756437,
+   "end": 34760626
   }, {
    "filename": "/data/tracks/stadium/racetrack_red.png",
-   "start": 34760660,
-   "end": 34764849
+   "start": 34760626,
+   "end": 34764815
   }, {
    "filename": "/data/sfx/sfx.xml",
-   "start": 34764849,
-   "end": 34769037
+   "start": 34764815,
+   "end": 34769003
   }, {
    "filename": "/data/gui/main_help.png",
-   "start": 34769037,
-   "end": 34773208
+   "start": 34769003,
+   "end": 34773174
   }, {
    "filename": "/data/textures/generickartshadow.png",
-   "start": 34773208,
-   "end": 34777375
+   "start": 34773174,
+   "end": 34777341
   }, {
    "filename": "/data/tracks/subsea/Rubis-subsea.png",
-   "start": 34777375,
-   "end": 34781519
+   "start": 34777341,
+   "end": 34781485
   }, {
    "filename": "/data/tracks/startrack/terminal_text.png",
-   "start": 34781519,
-   "end": 34785642
+   "start": 34781485,
+   "end": 34785608
   }, {
    "filename": "/data/tracks/xr591/marswindow2.jpg",
-   "start": 34785642,
-   "end": 34789765
+   "start": 34785608,
+   "end": 34789731
   }, {
    "filename": "/data/tracks/snowmountain/windowshutters.png",
-   "start": 34789765,
-   "end": 34793887
+   "start": 34789731,
+   "end": 34793853
   }, {
    "filename": "/data/tracks/zengarden/fern_LOD60.b3d",
-   "start": 34793887,
-   "end": 34797995
+   "start": 34793853,
+   "end": 34797961
   }, {
    "filename": "/data/tracks/snowmountain/eyes.jpg",
-   "start": 34797995,
-   "end": 34802088
+   "start": 34797961,
+   "end": 34802054
   }, {
    "filename": "/data/tracks/snowtuxpeak/eyes.jpg",
-   "start": 34802088,
-   "end": 34806181
+   "start": 34802054,
+   "end": 34806147
   }, {
    "filename": "/data/gui/options_video.stkgui",
-   "start": 34806181,
-   "end": 34810272
+   "start": 34806147,
+   "end": 34810238
   }, {
    "filename": "/data/karts/sara/Skin2.png",
-   "start": 34810272,
-   "end": 34814355
+   "start": 34810238,
+   "end": 34814321
   }, {
    "filename": "/data/tracks/islandtrack/scene.xml",
-   "start": 34814355,
-   "end": 34818405
+   "start": 34814321,
+   "end": 34818371
   }, {
    "filename": "/data/tracks/jungle/scene.xml",
-   "start": 34818405,
-   "end": 34822423
+   "start": 34818371,
+   "end": 34822389
   }, {
    "filename": "/data/tracks/subsea/Rubis.b3d",
-   "start": 34822423,
-   "end": 34826396
+   "start": 34822389,
+   "end": 34826362
   }, {
    "filename": "/data/tracks/mines/lightHaloR.png",
-   "start": 34826396,
-   "end": 34830351
+   "start": 34826362,
+   "end": 34830317
   }, {
    "filename": "/data/tracks/sandtrack/scene.xml",
-   "start": 34830351,
-   "end": 34834293
+   "start": 34830317,
+   "end": 34834259
   }, {
    "filename": "/data/tracks/xr591/marsroad_red.jpg",
-   "start": 34834293,
-   "end": 34838233
+   "start": 34834259,
+   "end": 34838199
   }, {
    "filename": "/data/gui/main_options.png",
-   "start": 34838233,
-   "end": 34842166
+   "start": 34838199,
+   "end": 34842132
   }, {
    "filename": "/data/tracks/mines/lightHaloG.png",
-   "start": 34842166,
-   "end": 34846061
+   "start": 34842132,
+   "end": 34846027
   }, {
    "filename": "/data/tracks/zengarden/water_light2.png",
-   "start": 34846061,
-   "end": 34849945
+   "start": 34846027,
+   "end": 34849911
   }, {
    "filename": "/data/tracks/lighthouse/fishing_net.b3d",
-   "start": 34849945,
-   "end": 34853813
+   "start": 34849911,
+   "end": 34853779
   }, {
    "filename": "/data/po/extract_strings_from_XML.py",
-   "start": 34853813,
-   "end": 34857659
+   "start": 34853779,
+   "end": 34857625
   }, {
    "filename": "/data/tracks/snowtuxpeak/pillard_LOD180.b3d",
-   "start": 34857659,
-   "end": 34861447
+   "start": 34857625,
+   "end": 34861413
   }, {
    "filename": "/data/tracks/xr591/marswindow3.jpg",
-   "start": 34861447,
-   "end": 34865225
+   "start": 34861413,
+   "end": 34865191
   }, {
    "filename": "/data/tracks/olivermath/quads.xml",
-   "start": 34865225,
-   "end": 34868994
+   "start": 34865191,
+   "end": 34868960
   }, {
    "filename": "/data/tracks/zengarden/limit_LOD90.b3d",
-   "start": 34868994,
-   "end": 34872758
+   "start": 34868960,
+   "end": 34872724
   }, {
    "filename": "/data/tracks/snowmountain/window2.png",
-   "start": 34872758,
-   "end": 34876520
+   "start": 34872724,
+   "end": 34876486
   }, {
    "filename": "/data/gui/back.png",
-   "start": 34876520,
-   "end": 34880250
+   "start": 34876486,
+   "end": 34880216
   }, {
    "filename": "/data/gui/challenge.png",
-   "start": 34880250,
-   "end": 34883968
+   "start": 34880216,
+   "end": 34883934
   }, {
    "filename": "/data/tracks/xr591/marswindow1.jpg",
-   "start": 34883968,
-   "end": 34887680
+   "start": 34883934,
+   "end": 34887646
   }, {
    "filename": "/data/tracks/subsea/Varan-peau-1-subsea.jpg",
-   "start": 34887680,
-   "end": 34891391
+   "start": 34887646,
+   "end": 34891357
   }, {
    "filename": "/data/tracks/introcutscene2/door.b3d",
-   "start": 34891391,
-   "end": 34895074
+   "start": 34891357,
+   "end": 34895040
   }, {
    "filename": "/data/gui/hourglass.png",
-   "start": 34895074,
-   "end": 34898740
+   "start": 34895040,
+   "end": 34898706
   }, {
    "filename": "/data/tracks/hacienda/pot.b3d",
-   "start": 34898740,
-   "end": 34902393
+   "start": 34898706,
+   "end": 34902359
   }, {
    "filename": "/data/tracks/hacienda/InvisibleWalls.b3d",
-   "start": 34902393,
-   "end": 34906041
+   "start": 34902359,
+   "end": 34906007
   }, {
    "filename": "/data/karts/suzanne/shadow.png",
-   "start": 34906041,
-   "end": 34909675
+   "start": 34906007,
+   "end": 34909641
   }, {
    "filename": "/data/tracks/mines/lamp2.b3d",
-   "start": 34909675,
-   "end": 34913285
+   "start": 34909641,
+   "end": 34913251
   }, {
    "filename": "/data/tracks/snowtuxpeak/wpill_LOD50.b3d",
-   "start": 34913285,
-   "end": 34916888
+   "start": 34913251,
+   "end": 34916854
   }, {
    "filename": "/data/tracks/subsea/Transparent-door-subsea.png",
-   "start": 34916888,
-   "end": 34920483
+   "start": 34916854,
+   "end": 34920449
   }, {
    "filename": "/data/tracks/subsea/Transparent-subsea.png",
-   "start": 34920483,
-   "end": 34924078
+   "start": 34920449,
+   "end": 34924044
   }, {
    "filename": "/data/tracks/startrack/terminal_graphic.png",
-   "start": 34924078,
-   "end": 34927670
+   "start": 34924044,
+   "end": 34927636
   }, {
    "filename": "/data/tracks/mansion/water_light2.png",
-   "start": 34927670,
-   "end": 34931246
+   "start": 34927636,
+   "end": 34931212
   }, {
    "filename": "/data/gui/skins/peach/scrollbar_btn_down.png",
-   "start": 34931246,
-   "end": 34934767
+   "start": 34931212,
+   "end": 34934733
   }, {
    "filename": "/data/tracks/zengarden/materials.xml",
-   "start": 34934767,
-   "end": 34938269
+   "start": 34934733,
+   "end": 34938235
   }, {
    "filename": "/data/gui/skins/peach/glasscheckbox_checked.png",
-   "start": 34938269,
-   "end": 34941765
+   "start": 34938235,
+   "end": 34941731
   }, {
    "filename": "/data/karts/xfcemouse/shadow.png",
-   "start": 34941765,
-   "end": 34945249
+   "start": 34941731,
+   "end": 34945215
   }, {
    "filename": "/data/gui/skins/peach/scrollbar_thumb.png",
-   "start": 34945249,
-   "end": 34948707
+   "start": 34945215,
+   "end": 34948673
   }, {
    "filename": "/data/tracks/greenvalley/ArctinumMinus.b3d",
-   "start": 34948707,
-   "end": 34952149
+   "start": 34948673,
+   "end": 34952115
   }, {
    "filename": "/data/gui/soccer_player_red.png",
-   "start": 34952149,
-   "end": 34955513
+   "start": 34952115,
+   "end": 34955479
   }, {
    "filename": "/data/tracks/zengarden/pineTree1_LOD500.b3d",
-   "start": 34955513,
-   "end": 34958860
+   "start": 34955479,
+   "end": 34958826
   }, {
    "filename": "/data/gui/skins/ocean/glasscheckbox_checked_focus.png",
-   "start": 34958860,
-   "end": 34962188
+   "start": 34958826,
+   "end": 34962154
   }, {
    "filename": "/data/karts/nolok/AAARH.png",
-   "start": 34962188,
-   "end": 34965513
+   "start": 34962154,
+   "end": 34965479
   }, {
    "filename": "/data/gui/soccer_player_blue.png",
-   "start": 34965513,
-   "end": 34968822
+   "start": 34965479,
+   "end": 34968788
   }, {
    "filename": "/data/karts/pidgin/pidginshadow.png",
-   "start": 34968822,
-   "end": 34972120
+   "start": 34968788,
+   "end": 34972086
   }, {
    "filename": "/data/gui/options_audio.stkgui",
-   "start": 34972120,
-   "end": 34975407
+   "start": 34972086,
+   "end": 34975373
   }, {
    "filename": "/data/textures/deprecated/pebbles.png",
-   "start": 34975407,
-   "end": 34978666
+   "start": 34975373,
+   "end": 34978632
   }, {
    "filename": "/data/tracks/zengarden/blueFireflies.b3d",
-   "start": 34978666,
-   "end": 34981925
+   "start": 34978632,
+   "end": 34981891
   }, {
    "filename": "/data/tracks/subsea/Varan-gueule-subsea.jpg",
-   "start": 34981925,
-   "end": 34985173
+   "start": 34981891,
+   "end": 34985139
   }, {
    "filename": "/data/gui/skins/ocean/glasstab.png",
-   "start": 34985173,
-   "end": 34988406
+   "start": 34985139,
+   "end": 34988372
   }, {
    "filename": "/data/tracks/islandtrack/turn_sharp_24med.png",
-   "start": 34988406,
-   "end": 34991611
+   "start": 34988372,
+   "end": 34991577
   }, {
    "filename": "/data/tracks/mines/warning_sign.b3d",
-   "start": 34991611,
-   "end": 34994807
+   "start": 34991577,
+   "end": 34994773
   }, {
    "filename": "/data/tracks/mines/warning_sign2.b3d",
-   "start": 34994807,
-   "end": 34998003
+   "start": 34994773,
+   "end": 34997969
   }, {
    "filename": "/data/tracks/subsea/Phoque_Plane-subsea.jpg",
-   "start": 34998003,
-   "end": 35001192
+   "start": 34997969,
+   "end": 35001158
   }, {
    "filename": "/data/textures/snowflake.png",
-   "start": 35001192,
-   "end": 35004302
+   "start": 35001158,
+   "end": 35004268
   }, {
    "filename": "/data/tracks/fortmagma/xx-45.jpg",
-   "start": 35004302,
-   "end": 35007404
+   "start": 35004268,
+   "end": 35007370
   }, {
    "filename": "/data/karts/nolok/nolokshadow.png",
-   "start": 35007404,
-   "end": 35010450
+   "start": 35007370,
+   "end": 35010416
   }, {
    "filename": "/data/models/License.txt",
-   "start": 35010450,
-   "end": 35013489
+   "start": 35010416,
+   "end": 35013455
   }, {
    "filename": "/data/gui/skins/ocean/scrollbar_btn_down.png",
-   "start": 35013489,
-   "end": 35016524
+   "start": 35013455,
+   "end": 35016490
   }, {
    "filename": "/data/shaders/motion_blur.frag",
-   "start": 35016524,
-   "end": 35019495
+   "start": 35016490,
+   "end": 35019461
   }, {
    "filename": "/data/gui/skins/ocean/textbubble.png",
-   "start": 35019495,
-   "end": 35022451
+   "start": 35019461,
+   "end": 35022417
   }, {
    "filename": "/data/tracks/overworld/Light.b3d",
-   "start": 35022451,
-   "end": 35025397
+   "start": 35022417,
+   "end": 35025363
   }, {
    "filename": "/data/gui/track_info_dialog.stkgui",
-   "start": 35025397,
-   "end": 35028342
+   "start": 35025363,
+   "end": 35028308
   }, {
    "filename": "/data/gui/skins/ocean/glasscheckbox_focus.png",
-   "start": 35028342,
-   "end": 35031269
+   "start": 35028308,
+   "end": 35031235
   }, {
    "filename": "/data/gui/skins/ocean/textbubble2.png",
-   "start": 35031269,
-   "end": 35034196
+   "start": 35031235,
+   "end": 35034162
   }, {
    "filename": "/data/tracks/xr591/curious.png",
-   "start": 35034196,
-   "end": 35037090
+   "start": 35034162,
+   "end": 35037056
   }, {
    "filename": "/data/gui/skins/ocean/glasscheckbox_checked.png",
-   "start": 35037090,
-   "end": 35039928
+   "start": 35037056,
+   "end": 35039894
   }, {
    "filename": "/data/gui/skins/ocean/list_sort_down.png",
-   "start": 35039928,
-   "end": 35042754
+   "start": 35039894,
+   "end": 35042720
   }, {
    "filename": "/data/gui/skins/peach/list_sort_down.png",
-   "start": 35042754,
-   "end": 35045580
+   "start": 35042720,
+   "end": 35045546
   }, {
    "filename": "/data/tracks/lighthouse/death_grass_chunk_low.b3d",
-   "start": 35045580,
-   "end": 35048397
+   "start": 35045546,
+   "end": 35048363
   }, {
    "filename": "/data/tracks/introcutscene/leaves5.b3d",
-   "start": 35048397,
-   "end": 35051210
+   "start": 35048363,
+   "end": 35051176
   }, {
    "filename": "/data/gui/main.stkgui",
-   "start": 35051210,
-   "end": 35054021
+   "start": 35051176,
+   "end": 35053987
   }, {
    "filename": "/data/tracks/lighthouse/grass_chunk_low.b3d",
-   "start": 35054021,
-   "end": 35056832
+   "start": 35053987,
+   "end": 35056798
   }, {
    "filename": "/data/tracks/snowmountain/balloon.png",
-   "start": 35056832,
-   "end": 35059639
+   "start": 35056798,
+   "end": 35059605
   }, {
    "filename": "/data/tracks/greenvalley/materials.xml",
-   "start": 35059639,
-   "end": 35062424
+   "start": 35059605,
+   "end": 35062390
   }, {
    "filename": "/data/tracks/xr591/eyes.jpg",
-   "start": 35062424,
-   "end": 35065202
+   "start": 35062390,
+   "end": 35065168
   }, {
    "filename": "/data/karts/adiumy/adiumyshadow.png",
-   "start": 35065202,
-   "end": 35067969
+   "start": 35065168,
+   "end": 35067935
   }, {
    "filename": "/data/textures/skid-particle2.png",
-   "start": 35067969,
-   "end": 35070712
+   "start": 35067935,
+   "end": 35070678
   }, {
    "filename": "/data/tracks/overworld/licence2.txt",
-   "start": 35070712,
-   "end": 35073420
+   "start": 35070678,
+   "end": 35073386
   }, {
    "filename": "/data/tracks/xr591/saturn.jpg",
-   "start": 35073420,
-   "end": 35076127
+   "start": 35073386,
+   "end": 35076093
   }, {
    "filename": "/data/tracks/xr591/License.txt",
-   "start": 35076127,
-   "end": 35078829
+   "start": 35076093,
+   "end": 35078795
   }, {
    "filename": "/data/tracks/subsea/metall003-new-subsea.jpg",
-   "start": 35078829,
-   "end": 35081508
+   "start": 35078795,
+   "end": 35081474
   }, {
    "filename": "/data/tracks/fortmagma/xx-18.jpg",
-   "start": 35081508,
-   "end": 35084174
+   "start": 35081474,
+   "end": 35084140
   }, {
    "filename": "/data/tracks/hacienda/wire.png",
-   "start": 35084174,
-   "end": 35086839
+   "start": 35084140,
+   "end": 35086805
   }, {
    "filename": "/data/tracks/tutorial/wire.png",
-   "start": 35086839,
-   "end": 35089504
+   "start": 35086805,
+   "end": 35089470
   }, {
    "filename": "/data/gui/skins/ocean/list_sort_up.png",
-   "start": 35089504,
-   "end": 35092164
+   "start": 35089470,
+   "end": 35092130
   }, {
    "filename": "/data/gui/skins/ocean/scrollbar_btn.png",
-   "start": 35092164,
-   "end": 35094824
+   "start": 35092130,
+   "end": 35094790
   }, {
    "filename": "/data/gui/skins/peach/list_sort_up.png",
-   "start": 35094824,
-   "end": 35097484
+   "start": 35094790,
+   "end": 35097450
   }, {
    "filename": "/data/gui/skins/peach/scrollbar_btn.png",
-   "start": 35097484,
-   "end": 35100144
+   "start": 35097450,
+   "end": 35100110
   }, {
    "filename": "/data/tracks/hacienda/materials.xml",
-   "start": 35100144,
-   "end": 35102795
+   "start": 35100110,
+   "end": 35102761
   }, {
    "filename": "/data/tracks/snowtuxpeak/pipe_LOD170.b3d",
-   "start": 35102795,
-   "end": 35105446
+   "start": 35102761,
+   "end": 35105412
   }, {
    "filename": "/data/tracks/xr591/love.png",
-   "start": 35105446,
-   "end": 35108086
+   "start": 35105412,
+   "end": 35108052
   }, {
    "filename": "/data/gui/skins/peach/glasssgauge_fill.png",
-   "start": 35108086,
-   "end": 35110705
+   "start": 35108052,
+   "end": 35110671
   }, {
    "filename": "/data/tracks/subsea/tex-subsea.jpg",
-   "start": 35110705,
-   "end": 35113278
+   "start": 35110671,
+   "end": 35113244
   }, {
    "filename": "/data/tracks/subsea/materials.xml",
-   "start": 35113278,
-   "end": 35115841
+   "start": 35113244,
+   "end": 35115807
   }, {
    "filename": "/data/gui/options_ui.stkgui",
-   "start": 35115841,
-   "end": 35118403
+   "start": 35115807,
+   "end": 35118369
   }, {
    "filename": "/data/gui/notes.png",
-   "start": 35118403,
-   "end": 35120962
+   "start": 35118369,
+   "end": 35120928
   }, {
    "filename": "/data/models/wood_podium.b3d",
-   "start": 35120962,
-   "end": 35123517
+   "start": 35120928,
+   "end": 35123483
   }, {
    "filename": "/data/karts/hexley/hexley2shadow.png",
-   "start": 35123517,
-   "end": 35126065
+   "start": 35123483,
+   "end": 35126031
   }, {
    "filename": "/data/tracks/tutorial/materials.xml",
-   "start": 35126065,
-   "end": 35128609
+   "start": 35126031,
+   "end": 35128575
   }, {
    "filename": "/data/gui/icons-frame.png",
-   "start": 35128609,
-   "end": 35131131
+   "start": 35128575,
+   "end": 35131097
   }, {
    "filename": "/data/karts/gnu/gnushadow.png",
-   "start": 35131131,
-   "end": 35133645
+   "start": 35131097,
+   "end": 35133611
   }, {
    "filename": "/data/gui/main_about.png",
-   "start": 35133645,
-   "end": 35136147
+   "start": 35133611,
+   "end": 35136113
   }, {
    "filename": "/data/gui/skins/ocean/glass_section.png",
-   "start": 35136147,
-   "end": 35138647
+   "start": 35136113,
+   "end": 35138613
   }, {
    "filename": "/data/gui/skins/peach/glass_section.png",
-   "start": 35138647,
-   "end": 35141147
+   "start": 35138613,
+   "end": 35141113
   }, {
    "filename": "/data/gui/top_bar.png",
-   "start": 35141147,
-   "end": 35143644
+   "start": 35141113,
+   "end": 35143610
   }, {
    "filename": "/data/tracks/introcutscene/leaves6.b3d",
-   "start": 35143644,
-   "end": 35146133
+   "start": 35143610,
+   "end": 35146099
   }, {
    "filename": "/data/tracks/introcutscene/leaves7.b3d",
-   "start": 35146133,
-   "end": 35148622
+   "start": 35146099,
+   "end": 35148588
   }, {
    "filename": "/data/gui/skins/ocean/glasscheckbox.png",
-   "start": 35148622,
-   "end": 35151105
+   "start": 35148588,
+   "end": 35151071
   }, {
    "filename": "/data/tracks/startrack/brushedbarrel.jpg",
-   "start": 35151105,
-   "end": 35153588
+   "start": 35151071,
+   "end": 35153554
   }, {
    "filename": "/data/tracks/startrack/License.txt",
-   "start": 35153588,
-   "end": 35156025
+   "start": 35153554,
+   "end": 35155991
   }, {
    "filename": "/data/shaders/spheremap.frag",
-   "start": 35156025,
-   "end": 35158453
+   "start": 35155991,
+   "end": 35158419
   }, {
    "filename": "/data/textures/skid-particle1.png",
-   "start": 35158453,
-   "end": 35160854
+   "start": 35158419,
+   "end": 35160820
   }, {
    "filename": "/data/shaders/skinning.vert",
-   "start": 35160854,
-   "end": 35163225
+   "start": 35160820,
+   "end": 35163191
   }, {
    "filename": "/data/tracks/scotland/License.txt",
-   "start": 35163225,
-   "end": 35165584
+   "start": 35163191,
+   "end": 35165550
   }, {
    "filename": "/data/textures/deprecated/skyscraper3a.png",
-   "start": 35165584,
-   "end": 35167939
+   "start": 35165550,
+   "end": 35167905
   }, {
    "filename": "/data/karts/wilber/wilbershadow.png",
-   "start": 35167939,
-   "end": 35170247
+   "start": 35167905,
+   "end": 35170213
   }, {
    "filename": "/data/gui/custom_video_settings.stkgui",
-   "start": 35170247,
-   "end": 35172544
+   "start": 35170213,
+   "end": 35172510
   }, {
    "filename": "/data/gui/skins/ocean/scrollbar_thumb.png",
-   "start": 35172544,
-   "end": 35174803
+   "start": 35172510,
+   "end": 35174769
   }, {
    "filename": "/data/tracks/xr591/marsrobot5.jpg",
-   "start": 35174803,
-   "end": 35177049
+   "start": 35174769,
+   "end": 35177015
   }, {
    "filename": "/data/tracks/xr591/marssnail.jpg",
-   "start": 35177049,
-   "end": 35179287
+   "start": 35177015,
+   "end": 35179253
   }, {
    "filename": "/data/gui/options_device.stkgui",
-   "start": 35179287,
-   "end": 35181508
+   "start": 35179253,
+   "end": 35181474
   }, {
    "filename": "/data/tracks/greenvalley/sheep_LOD10000.b3d",
-   "start": 35181508,
-   "end": 35183705
+   "start": 35181474,
+   "end": 35183671
   }, {
    "filename": "/data/tracks/xr591/acid_lake_bottom.jpg",
-   "start": 35183705,
-   "end": 35185901
+   "start": 35183671,
+   "end": 35185867
   }, {
    "filename": "/data/tracks/fortmagma/xx-70.jpg",
-   "start": 35185901,
-   "end": 35188093
+   "start": 35185867,
+   "end": 35188059
   }, {
    "filename": "/data/tracks/introcutscene/light.b3d",
-   "start": 35188093,
-   "end": 35190282
+   "start": 35188059,
+   "end": 35190248
   }, {
    "filename": "/data/tracks/introcutscene/leaves4.b3d",
-   "start": 35190282,
-   "end": 35192447
+   "start": 35190248,
+   "end": 35192413
   }, {
    "filename": "/data/tracks/introcutscene/leaves8.b3d",
-   "start": 35192447,
-   "end": 35194612
+   "start": 35192413,
+   "end": 35194578
   }, {
    "filename": "/data/karts/License.txt",
-   "start": 35194612,
-   "end": 35196741
+   "start": 35194578,
+   "end": 35196707
   }, {
    "filename": "/data/tracks/lighthouse/materials.xml",
-   "start": 35196741,
-   "end": 35198870
+   "start": 35196707,
+   "end": 35198836
   }, {
    "filename": "/data/textures/round_shadow.png",
-   "start": 35198870,
-   "end": 35200995
+   "start": 35198836,
+   "end": 35200961
   }, {
    "filename": "/data/gui/addons_screen.stkgui",
-   "start": 35200995,
-   "end": 35203116
+   "start": 35200961,
+   "end": 35203082
   }, {
    "filename": "/data/tracks/subsea/pigeon-3-subsea.jpg",
-   "start": 35203116,
-   "end": 35205237
+   "start": 35203082,
+   "end": 35205203
   }, {
    "filename": "/data/tracks/mansion/BezierCurve.002.b3d",
-   "start": 35205237,
-   "end": 35207345
+   "start": 35205203,
+   "end": 35207311
   }, {
    "filename": "/data/shaders/water_fog.frag",
-   "start": 35207345,
-   "end": 35209438
+   "start": 35207311,
+   "end": 35209404
   }, {
    "filename": "/data/gui/options_players.stkgui",
-   "start": 35209438,
-   "end": 35211530
+   "start": 35209404,
+   "end": 35211496
   }, {
    "filename": "/data/gui/skins/peach/select.png",
-   "start": 35211530,
-   "end": 35213620
+   "start": 35211496,
+   "end": 35213586
   }, {
    "filename": "/data/gui/skins/peach/table_header_down.png",
-   "start": 35213620,
-   "end": 35215710
+   "start": 35213586,
+   "end": 35215676
   }, {
    "filename": "/data/tracks/xr591/erde.jpg",
-   "start": 35215710,
-   "end": 35217763
+   "start": 35215676,
+   "end": 35217729
   }, {
    "filename": "/data/tracks/zengarden/fern_LOD100.b3d",
-   "start": 35217763,
-   "end": 35219807
+   "start": 35217729,
+   "end": 35219773
   }, {
    "filename": "/data/karts/emule/emule_icon32.png",
-   "start": 35219807,
-   "end": 35221828
+   "start": 35219773,
+   "end": 35221794
   }, {
    "filename": "/data/tracks/zengarden/License.txt",
-   "start": 35221828,
-   "end": 35223841
+   "start": 35221794,
+   "end": 35223807
   }, {
    "filename": "/data/karts/elephpant/elephpantshadow.png",
-   "start": 35223841,
-   "end": 35225838
+   "start": 35223807,
+   "end": 35225804
   }, {
    "filename": "/data/tracks/greenvalley/ClethraAlnifolia.b3d",
-   "start": 35225838,
-   "end": 35227825
+   "start": 35225804,
+   "end": 35227791
   }, {
    "filename": "/data/gui/addons_loading.stkgui",
-   "start": 35227825,
-   "end": 35229805
+   "start": 35227791,
+   "end": 35229771
   }, {
    "filename": "/data/tracks/cave/scene.xml",
-   "start": 35229805,
-   "end": 35231783
+   "start": 35229771,
+   "end": 35231749
   }, {
    "filename": "/data/tracks/fortmagma/Rubis-subsea.png",
-   "start": 35231783,
-   "end": 35233752
+   "start": 35231749,
+   "end": 35233718
   }, {
    "filename": "/data/gui/skins/ocean/glasssgauge_fill.png",
-   "start": 35233752,
-   "end": 35235700
+   "start": 35233718,
+   "end": 35235666
   }, {
    "filename": "/data/tracks/mines/materials.xml",
-   "start": 35235700,
-   "end": 35237633
+   "start": 35235666,
+   "end": 35237599
   }, {
    "filename": "/data/gui/racesetup.stkgui",
-   "start": 35237633,
-   "end": 35239544
+   "start": 35237599,
+   "end": 35239510
   }, {
    "filename": "/data/tracks/fortmagma/Plane.038.b3d",
-   "start": 35239544,
-   "end": 35241437
+   "start": 35239510,
+   "end": 35241403
   }, {
    "filename": "/data/tracks/mansion/materials.xml",
-   "start": 35241437,
-   "end": 35243330
+   "start": 35241403,
+   "end": 35243296
   }, {
    "filename": "/data/tracks/subsea/carapace-subsea.jpg",
-   "start": 35243330,
-   "end": 35245213
+   "start": 35243296,
+   "end": 35245179
   }, {
    "filename": "/data/tracks/startrack/glassWindows.png",
-   "start": 35245213,
-   "end": 35247085
+   "start": 35245179,
+   "end": 35247051
   }, {
    "filename": "/data/tracks/olivermath/scene.xml",
-   "start": 35247085,
-   "end": 35248953
+   "start": 35247051,
+   "end": 35248919
   }, {
    "filename": "/data/tracks/greenvalley/BushFlower.png",
-   "start": 35248953,
-   "end": 35250811
+   "start": 35248919,
+   "end": 35250777
   }, {
    "filename": "/data/tracks/jungle/materials.xml",
-   "start": 35250811,
-   "end": 35252661
+   "start": 35250777,
+   "end": 35252627
   }, {
    "filename": "/data/supertuxkart_32.png",
-   "start": 35252661,
-   "end": 35254502
+   "start": 35252627,
+   "end": 35254468
   }, {
    "filename": "/data/tracks/introcutscene/leaves2.b3d",
-   "start": 35254502,
-   "end": 35256343
+   "start": 35254468,
+   "end": 35256309
   }, {
    "filename": "/data/shaders/splatting.frag",
-   "start": 35256343,
-   "end": 35258183
+   "start": 35256309,
+   "end": 35258149
   }, {
    "filename": "/data/music/License.txt",
-   "start": 35258183,
-   "end": 35259993
+   "start": 35258149,
+   "end": 35259959
   }, {
    "filename": "/data/gui/race_paused_dialog.stkgui",
-   "start": 35259993,
-   "end": 35261765
+   "start": 35259959,
+   "end": 35261731
   }, {
    "filename": "/data/gui/options_input.stkgui",
-   "start": 35261765,
-   "end": 35263530
+   "start": 35261731,
+   "end": 35263496
   }, {
    "filename": "/data/tracks/greenvalley/TyphaLatifolia.b3d",
-   "start": 35263530,
-   "end": 35265270
+   "start": 35263496,
+   "end": 35265236
   }, {
    "filename": "/data/tracks/minigolf/windmill_arm2.b3d",
-   "start": 35265270,
-   "end": 35267006
+   "start": 35265236,
+   "end": 35266972
   }, {
    "filename": "/data/tracks/soccer_field/scene.xml",
-   "start": 35267006,
-   "end": 35268742
+   "start": 35266972,
+   "end": 35268708
   }, {
    "filename": "/data/tracks/startrack/materials.xml",
-   "start": 35268742,
-   "end": 35270471
+   "start": 35268708,
+   "end": 35270437
   }, {
    "filename": "/data/shaders/spheremap.vert",
-   "start": 35270471,
-   "end": 35272190
+   "start": 35270437,
+   "end": 35272156
   }, {
    "filename": "/data/shaders/water.frag",
-   "start": 35272190,
-   "end": 35273903
+   "start": 35272156,
+   "end": 35273869
   }, {
    "filename": "/data/fonts/BigDigitFont.xml",
-   "start": 35273903,
-   "end": 35275599
+   "start": 35273869,
+   "end": 35275565
   }, {
    "filename": "/data/tracks/snowtuxpeak/wpill_LOD150.b3d",
-   "start": 35275599,
-   "end": 35277294
+   "start": 35275565,
+   "end": 35277260
   }, {
    "filename": "/data/gui/dropdown.png",
-   "start": 35277294,
-   "end": 35278969
+   "start": 35277260,
+   "end": 35278935
   }, {
    "filename": "/data/karts/suzanne/icon32.png",
-   "start": 35278969,
-   "end": 35280625
+   "start": 35278935,
+   "end": 35280591
   }, {
    "filename": "/data/tracks/farm/License.txt",
-   "start": 35280625,
-   "end": 35282280
+   "start": 35280591,
+   "end": 35282246
   }, {
    "filename": "/data/gui/soccer_ball_empty.png",
-   "start": 35282280,
-   "end": 35283922
+   "start": 35282246,
+   "end": 35283888
   }, {
    "filename": "/data/gui/skins/ocean/tooltip.png",
-   "start": 35283922,
-   "end": 35285562
+   "start": 35283888,
+   "end": 35285528
   }, {
    "filename": "/data/gui/skins/peach/tooltip.png",
-   "start": 35285562,
-   "end": 35287202
+   "start": 35285528,
+   "end": 35287168
   }, {
    "filename": "/data/models/materials.xml",
-   "start": 35287202,
-   "end": 35288838
+   "start": 35287168,
+   "end": 35288804
   }, {
    "filename": "/data/shaders/grass.frag",
-   "start": 35288838,
-   "end": 35290471
+   "start": 35288804,
+   "end": 35290437
   }, {
    "filename": "/data/tracks/mines/floatingObject.b3d",
-   "start": 35290471,
-   "end": 35292089
+   "start": 35290437,
+   "end": 35292055
   }, {
    "filename": "/data/karts/xfcemouse/xfce_icon32.png",
-   "start": 35292089,
-   "end": 35293702
+   "start": 35292055,
+   "end": 35293668
   }, {
    "filename": "/data/karts/beastie/License.txt",
-   "start": 35293702,
-   "end": 35295303
+   "start": 35293668,
+   "end": 35295269
   }, {
    "filename": "/data/gui/select_challenge.stkgui",
-   "start": 35295303,
-   "end": 35296899
+   "start": 35295269,
+   "end": 35296865
   }, {
    "filename": "/data/tracks/xr591/mars_lava2.jpg",
-   "start": 35296899,
-   "end": 35298463
+   "start": 35296865,
+   "end": 35298429
   }, {
    "filename": "/data/tracks/introcutscene/materials.xml",
-   "start": 35298463,
-   "end": 35300023
+   "start": 35298429,
+   "end": 35299989
   }, {
    "filename": "/data/karts/wilber/eye.png",
-   "start": 35300023,
-   "end": 35301580
+   "start": 35299989,
+   "end": 35301546
   }, {
    "filename": "/data/karts/sara/kart.xml",
-   "start": 35301580,
-   "end": 35303112
+   "start": 35301546,
+   "end": 35303078
   }, {
    "filename": "/data/tracks/hacienda/License.txt",
-   "start": 35303112,
-   "end": 35304642
+   "start": 35303078,
+   "end": 35304608
   }, {
    "filename": "/data/tracks/lighthouse/lightWindows.b3d",
-   "start": 35304642,
-   "end": 35306169
+   "start": 35304608,
+   "end": 35306135
   }, {
    "filename": "/data/tracks/snowtuxpeak/crystal.b3d",
-   "start": 35306169,
-   "end": 35307688
+   "start": 35306135,
+   "end": 35307654
   }, {
    "filename": "/data/tracks/snowtuxpeak/crystal_LOD20.b3d",
-   "start": 35307688,
-   "end": 35309207
+   "start": 35307654,
+   "end": 35309173
   }, {
    "filename": "/data/tracks/introcutscene/leaves12.b3d",
-   "start": 35309207,
-   "end": 35310724
+   "start": 35309173,
+   "end": 35310690
   }, {
    "filename": "/data/tracks/lighthouse/vineUnderCave.b3d",
-   "start": 35310724,
-   "end": 35312241
+   "start": 35310690,
+   "end": 35312207
   }, {
    "filename": "/data/tracks/xr591/mars.jpg",
-   "start": 35312241,
-   "end": 35313752
+   "start": 35312207,
+   "end": 35313718
   }, {
    "filename": "/data/tracks/fortmagma/License.txt",
-   "start": 35313752,
-   "end": 35315262
+   "start": 35313718,
+   "end": 35315228
   }, {
    "filename": "/data/textures/deprecated/wood.jpg",
-   "start": 35315262,
-   "end": 35316758
+   "start": 35315228,
+   "end": 35316724
   }, {
    "filename": "/data/tracks/fortmagma/materials.xml",
-   "start": 35316758,
-   "end": 35318253
+   "start": 35316724,
+   "end": 35318219
   }, {
    "filename": "/data/karts/emule/kart.xml",
-   "start": 35318253,
-   "end": 35319746
+   "start": 35318219,
+   "end": 35319712
   }, {
    "filename": "/data/textures/deprecated/materials.xml",
-   "start": 35319746,
-   "end": 35321239
+   "start": 35319712,
+   "end": 35321205
   }, {
    "filename": "/data/po/gen-mo.sh",
-   "start": 35321239,
-   "end": 35322720
+   "start": 35321205,
+   "end": 35322686
   }, {
    "filename": "/data/gui/soccer_setup.stkgui",
-   "start": 35322720,
-   "end": 35324200
+   "start": 35322686,
+   "end": 35324166
   }, {
    "filename": "/data/tracks/battleisland/scene.xml",
-   "start": 35324200,
-   "end": 35325669
+   "start": 35324166,
+   "end": 35325635
   }, {
    "filename": "/data/karts/beastie/kart.xml",
-   "start": 35325669,
-   "end": 35327135
+   "start": 35325635,
+   "end": 35327101
   }, {
    "filename": "/data/karts/beagle/kart.xml",
-   "start": 35327135,
-   "end": 35328590
+   "start": 35327101,
+   "end": 35328556
   }, {
    "filename": "/data/tracks/xr591/materials.xml",
-   "start": 35328590,
-   "end": 35330041
+   "start": 35328556,
+   "end": 35330007
   }, {
    "filename": "/data/karts/konqi/kart.xml",
-   "start": 35330041,
-   "end": 35331490
+   "start": 35330007,
+   "end": 35331456
   }, {
    "filename": "/data/karts/suzanne/kart.xml",
-   "start": 35331490,
-   "end": 35332933
+   "start": 35331456,
+   "end": 35332899
   }, {
    "filename": "/data/tracks/battleisland/Water.b3d",
-   "start": 35332933,
-   "end": 35334375
+   "start": 35332899,
+   "end": 35334341
   }, {
    "filename": "/data/tracks/xr591/mars_lava3.jpg",
-   "start": 35334375,
-   "end": 35335815
+   "start": 35334341,
+   "end": 35335781
   }, {
    "filename": "/data/tracks/hacienda/Plane.002.b3d",
-   "start": 35335815,
-   "end": 35337249
+   "start": 35335781,
+   "end": 35337215
   }, {
    "filename": "/data/tracks/hacienda/Plane.049.b3d",
-   "start": 35337249,
-   "end": 35338683
+   "start": 35337215,
+   "end": 35338649
   }, {
    "filename": "/data/tracks/hacienda/Plane.050.b3d",
-   "start": 35338683,
-   "end": 35340117
+   "start": 35338649,
+   "end": 35340083
   }, {
    "filename": "/data/tracks/tutorial/Plane.002.b3d",
-   "start": 35340117,
-   "end": 35341551
+   "start": 35340083,
+   "end": 35341517
   }, {
    "filename": "/data/tracks/tutorial/Plane.049.b3d",
-   "start": 35341551,
-   "end": 35342985
+   "start": 35341517,
+   "end": 35342951
   }, {
    "filename": "/data/tracks/tutorial/Plane.050.b3d",
-   "start": 35342985,
-   "end": 35344419
+   "start": 35342951,
+   "end": 35344385
   }, {
    "filename": "/data/tracks/startrack/rotating.b3d",
-   "start": 35344419,
-   "end": 35345852
+   "start": 35344385,
+   "end": 35345818
   }, {
    "filename": "/data/gui/overworld_dialog.stkgui",
-   "start": 35345852,
-   "end": 35347276
+   "start": 35345818,
+   "end": 35347242
   }, {
    "filename": "/data/shaders/water_fog.vert",
-   "start": 35347276,
-   "end": 35348696
+   "start": 35347242,
+   "end": 35348662
   }, {
    "filename": "/data/karts/adiumy/kart.xml",
-   "start": 35348696,
-   "end": 35350111
+   "start": 35348662,
+   "end": 35350077
   }, {
    "filename": "/data/karts/nolok/kart.xml",
-   "start": 35350111,
-   "end": 35351524
+   "start": 35350077,
+   "end": 35351490
   }, {
    "filename": "/data/tracks/hacienda/easter_eggs.xml",
-   "start": 35351524,
-   "end": 35352937
+   "start": 35351490,
+   "end": 35352903
   }, {
    "filename": "/data/karts/tux/kart.xml",
-   "start": 35352937,
-   "end": 35354340
+   "start": 35352903,
+   "end": 35354306
   }, {
    "filename": "/data/tracks/subsea/wood_planks7-subsea.jpg",
-   "start": 35354340,
-   "end": 35355739
+   "start": 35354306,
+   "end": 35355705
   }, {
    "filename": "/data/shaders/gum_shield.vert",
-   "start": 35355739,
-   "end": 35357132
+   "start": 35355705,
+   "end": 35357098
   }, {
    "filename": "/data/tracks/mansion/easter_eggs.xml",
-   "start": 35357132,
-   "end": 35358522
+   "start": 35357098,
+   "end": 35358488
   }, {
    "filename": "/data/shaders/lightbeam.frag",
-   "start": 35358522,
-   "end": 35359911
+   "start": 35358488,
+   "end": 35359877
   }, {
    "filename": "/data/gui/skins/ocean/glass_square_focused3.png",
-   "start": 35359911,
-   "end": 35361298
+   "start": 35359877,
+   "end": 35361264
   }, {
    "filename": "/data/gui/skins/peach/glass_square_focused.png",
-   "start": 35361298,
-   "end": 35362685
+   "start": 35361264,
+   "end": 35362651
   }, {
    "filename": "/data/tracks/greenvalley/MyasotisScorpioides.b3d",
-   "start": 35362685,
-   "end": 35364070
+   "start": 35362651,
+   "end": 35364036
   }, {
    "filename": "/data/gui/story_mode_new.stkgui",
-   "start": 35364070,
-   "end": 35365441
+   "start": 35364036,
+   "end": 35365407
   }, {
    "filename": "/data/po/update_pot.sh",
-   "start": 35365441,
-   "end": 35366801
+   "start": 35365407,
+   "end": 35366767
   }, {
    "filename": "/data/gui/skins/ocean/glass_rsection.png",
-   "start": 35366801,
-   "end": 35368155
+   "start": 35366767,
+   "end": 35368121
   }, {
    "filename": "/data/gui/skins/peach/glass_rsection.png",
-   "start": 35368155,
-   "end": 35369509
+   "start": 35368121,
+   "end": 35369475
   }, {
    "filename": "/data/tracks/greenvalley/Eupatorium.b3d",
-   "start": 35369509,
-   "end": 35370861
+   "start": 35369475,
+   "end": 35370827
   }, {
    "filename": "/data/gui/skins/ocean/scrollbar_bg.png",
-   "start": 35370861,
-   "end": 35372198
+   "start": 35370827,
+   "end": 35372164
   }, {
    "filename": "/data/gui/skins/peach/scrollbar_bg.png",
-   "start": 35372198,
-   "end": 35373535
+   "start": 35372164,
+   "end": 35373501
   }, {
    "filename": "/data/tracks/zengarden/detailJapan.png",
-   "start": 35373535,
-   "end": 35374871
+   "start": 35373501,
+   "end": 35374837
   }, {
    "filename": "/data/tracks/olivermath/easter_eggs.xml",
-   "start": 35374871,
-   "end": 35376206
+   "start": 35374837,
+   "end": 35376172
   }, {
    "filename": "/data/tracks/endcutscene/CellShadow.b3d",
-   "start": 35376206,
-   "end": 35377531
+   "start": 35376172,
+   "end": 35377497
   }, {
    "filename": "/data/shaders/normalmap.vert",
-   "start": 35377531,
-   "end": 35378840
+   "start": 35377497,
+   "end": 35378806
   }, {
    "filename": "/data/tracks/farm/materials.xml",
-   "start": 35378840,
-   "end": 35380144
+   "start": 35378806,
+   "end": 35380110
   }, {
    "filename": "/data/shaders/water.vert",
-   "start": 35380144,
-   "end": 35381447
+   "start": 35380110,
+   "end": 35381413
   }, {
    "filename": "/data/gfx/rain-ground.xml",
-   "start": 35381447,
-   "end": 35382740
+   "start": 35381413,
+   "end": 35382706
   }, {
    "filename": "/data/tracks/fortmagma/Plane.039.b3d",
-   "start": 35382740,
-   "end": 35384025
+   "start": 35382706,
+   "end": 35383991
   }, {
    "filename": "/data/shaders/gum_shield.frag",
-   "start": 35384025,
-   "end": 35385306
+   "start": 35383991,
+   "end": 35385272
   }, {
    "filename": "/data/tracks/stadium/scene.xml",
-   "start": 35385306,
-   "end": 35386578
+   "start": 35385272,
+   "end": 35386544
   }, {
    "filename": "/data/tracks/scotland/zipper_collect.png",
-   "start": 35386578,
-   "end": 35387846
+   "start": 35386544,
+   "end": 35387812
   }, {
    "filename": "/data/tracks/minigolf/materials.xml",
-   "start": 35387846,
-   "end": 35389110
+   "start": 35387812,
+   "end": 35389076
   }, {
    "filename": "/data/shaders/bubble.vert",
-   "start": 35389110,
-   "end": 35390369
+   "start": 35389076,
+   "end": 35390335
   }, {
    "filename": "/data/karts/xfcemouse/kart.xml",
-   "start": 35390369,
-   "end": 35391626
+   "start": 35390335,
+   "end": 35391592
   }, {
    "filename": "/data/karts/wilber/kart.xml",
-   "start": 35391626,
-   "end": 35392880
+   "start": 35391592,
+   "end": 35392846
   }, {
    "filename": "/data/karts/pidgin/kart.xml",
-   "start": 35392880,
-   "end": 35394133
+   "start": 35392846,
+   "end": 35394099
   }, {
    "filename": "/data/tracks/mines/phys_box_tnt.b3d",
-   "start": 35394133,
-   "end": 35395367
+   "start": 35394099,
+   "end": 35395333
   }, {
    "filename": "/data/tracks/city/materials.xml",
-   "start": 35395367,
-   "end": 35396600
+   "start": 35395333,
+   "end": 35396566
   }, {
    "filename": "/data/shaders/lightbeam.vert",
-   "start": 35396600,
-   "end": 35397821
+   "start": 35396566,
+   "end": 35397787
   }, {
    "filename": "/data/gfx/rain.xml",
-   "start": 35397821,
-   "end": 35399034
+   "start": 35397787,
+   "end": 35399e3
   }, {
    "filename": "/data/shaders/grass.vert",
-   "start": 35399034,
-   "end": 35400245
+   "start": 35399e3,
+   "end": 35400211
   }, {
    "filename": "/data/shaders/splatting.vert",
-   "start": 35400245,
-   "end": 35401449
+   "start": 35400211,
+   "end": 35401415
   }, {
    "filename": "/data/karts/elephpant/kart.xml",
-   "start": 35401449,
-   "end": 35402649
+   "start": 35401415,
+   "end": 35402615
   }, {
    "filename": "/data/tracks/introcutscene/leaves1.b3d",
-   "start": 35402649,
-   "end": 35403842
+   "start": 35402615,
+   "end": 35403808
   }, {
    "filename": "/data/tracks/introcutscene/leaves14.b3d",
-   "start": 35403842,
-   "end": 35405035
+   "start": 35403808,
+   "end": 35405001
   }, {
    "filename": "/data/tracks/introcutscene/leaves3.b3d",
-   "start": 35405035,
-   "end": 35406228
+   "start": 35405001,
+   "end": 35406194
   }, {
    "filename": "/data/gui/race_result.stkgui",
-   "start": 35406228,
-   "end": 35407413
+   "start": 35406194,
+   "end": 35407379
   }, {
    "filename": "/data/gui/tracks.stkgui",
-   "start": 35407413,
-   "end": 35408593
+   "start": 35407379,
+   "end": 35408559
   }, {
    "filename": "/data/karts/puffy/kart.xml",
-   "start": 35408593,
-   "end": 35409761
+   "start": 35408559,
+   "end": 35409727
   }, {
    "filename": "/data/karts/gnu/kart.xml",
-   "start": 35409761,
-   "end": 35410923
+   "start": 35409727,
+   "end": 35410889
   }, {
    "filename": "/data/karts/hexley/kart.xml",
-   "start": 35410923,
-   "end": 35412066
+   "start": 35410889,
+   "end": 35412032
   }, {
    "filename": "/data/gui/License.txt",
-   "start": 35412066,
-   "end": 35413208
+   "start": 35412032,
+   "end": 35413174
   }, {
    "filename": "/data/tracks/tutorial/WoodenBox.b3d",
-   "start": 35413208,
-   "end": 35414345
+   "start": 35413174,
+   "end": 35414311
   }, {
    "filename": "/data/tracks/startrack/Box.b3d",
-   "start": 35414345,
-   "end": 35415480
+   "start": 35414311,
+   "end": 35415446
   }, {
    "filename": "/data/tracks/mines/phys_box.b3d",
-   "start": 35415480,
-   "end": 35416614
+   "start": 35415446,
+   "end": 35416580
   }, {
    "filename": "/data/tracks/mines/phys_box_dark.b3d",
-   "start": 35416614,
-   "end": 35417748
+   "start": 35416580,
+   "end": 35417714
   }, {
    "filename": "/data/gui/skins/ocean/glass_square_focused.png",
-   "start": 35417748,
-   "end": 35418879
+   "start": 35417714,
+   "end": 35418845
   }, {
    "filename": "/data/gui/skins/peach/glass_square_focused2.png",
-   "start": 35418879,
-   "end": 35420010
+   "start": 35418845,
+   "end": 35419976
   }, {
    "filename": "/data/tracks/introcutscene/pineVeryLow.b3d",
-   "start": 35420010,
-   "end": 35421139
+   "start": 35419976,
+   "end": 35421105
   }, {
    "filename": "/data/tracks/introcutscene2/pineVeryLow.b3d",
-   "start": 35421139,
-   "end": 35422268
+   "start": 35421105,
+   "end": 35422234
   }, {
    "filename": "/data/tracks/zengarden/pineVeryLow.b3d",
-   "start": 35422268,
-   "end": 35423397
+   "start": 35422234,
+   "end": 35423363
   }, {
    "filename": "/data/tracks/city/crate.b3d",
-   "start": 35423397,
-   "end": 35424524
+   "start": 35423363,
+   "end": 35424490
   }, {
    "filename": "/data/tracks/zengarden/easter_eggs.xml",
-   "start": 35424524,
-   "end": 35425647
+   "start": 35424490,
+   "end": 35425613
   }, {
    "filename": "/data/tracks/introcutscene/license.txt",
-   "start": 35425647,
-   "end": 35426754
+   "start": 35425613,
+   "end": 35426720
   }, {
    "filename": "/data/tracks/jungle/skybox5.jpg",
-   "start": 35426754,
-   "end": 35427856
+   "start": 35426720,
+   "end": 35427822
   }, {
    "filename": "/data/tracks/mansion/Circle.012.b3d",
-   "start": 35427856,
-   "end": 35428936
+   "start": 35427822,
+   "end": 35428902
   }, {
    "filename": "/data/tracks/mansion/Circle.013.b3d",
-   "start": 35428936,
-   "end": 35430016
+   "start": 35428902,
+   "end": 35429982
   }, {
    "filename": "/data/tracks/mansion/Circle.016.b3d",
-   "start": 35430016,
-   "end": 35431096
+   "start": 35429982,
+   "end": 35431062
   }, {
    "filename": "/data/tracks/mansion/Circle.019.b3d",
-   "start": 35431096,
-   "end": 35432176
+   "start": 35431062,
+   "end": 35432142
   }, {
    "filename": "/data/tracks/mansion/Circle.020.b3d",
-   "start": 35432176,
-   "end": 35433256
+   "start": 35432142,
+   "end": 35433222
   }, {
    "filename": "/data/optimize_data.sh",
-   "start": 35433256,
-   "end": 35434309
+   "start": 35433222,
+   "end": 35434275
   }, {
    "filename": "/data/tracks/scotland/materials.xml",
-   "start": 35434309,
-   "end": 35435357
+   "start": 35434275,
+   "end": 35435323
   }, {
    "filename": "/data/gui/skins/ocean/glass_square_focused4.png",
-   "start": 35435357,
-   "end": 35436390
+   "start": 35435323,
+   "end": 35436356
   }, {
    "filename": "/data/gui/skins/peach/glass_square_focused3.png",
-   "start": 35436390,
-   "end": 35437423
+   "start": 35436356,
+   "end": 35437389
   }, {
    "filename": "/data/tracks/scotland/Flag_of_Scotland.png",
-   "start": 35437423,
-   "end": 35438456
+   "start": 35437389,
+   "end": 35438422
   }, {
    "filename": "/data/tracks/snowtuxpeak/materials.xml",
-   "start": 35438456,
-   "end": 35439475
+   "start": 35438422,
+   "end": 35439441
   }, {
    "filename": "/data/shaders/bubble.frag",
-   "start": 35439475,
-   "end": 35440479
+   "start": 35439441,
+   "end": 35440445
   }, {
    "filename": "/data/gfx/skid1.xml",
-   "start": 35440479,
-   "end": 35441476
+   "start": 35440445,
+   "end": 35441442
   }, {
    "filename": "/data/gfx/skid2.xml",
-   "start": 35441476,
-   "end": 35442472
+   "start": 35441442,
+   "end": 35442438
   }, {
    "filename": "/data/tracks/hacienda/mars_eye.png",
-   "start": 35442472,
-   "end": 35443467
+   "start": 35442438,
+   "end": 35443433
   }, {
    "filename": "/data/gui/skins/ocean/select.png",
-   "start": 35443467,
-   "end": 35444457
+   "start": 35443433,
+   "end": 35444423
   }, {
    "filename": "/data/gui/skins/ocean/table_header_down.png",
-   "start": 35444457,
-   "end": 35445447
+   "start": 35444423,
+   "end": 35445413
   }, {
    "filename": "/data/tracks/minigolf/sand.xml",
-   "start": 35445447,
-   "end": 35446432
+   "start": 35445413,
+   "end": 35446398
   }, {
    "filename": "/data/tracks/hacienda/mini_pillar.b3d",
-   "start": 35446432,
-   "end": 35447413
+   "start": 35446398,
+   "end": 35447379
   }, {
    "filename": "/data/tracks/xr591/marsrobot2.jpg",
-   "start": 35447413,
-   "end": 35448394
+   "start": 35447379,
+   "end": 35448360
   }, {
    "filename": "/data/tracks/mansion/Plane.029.b3d",
-   "start": 35448394,
-   "end": 35449369
+   "start": 35448360,
+   "end": 35449335
   }, {
    "filename": "/data/tracks/mansion/Plane.030.b3d",
-   "start": 35449369,
-   "end": 35450344
+   "start": 35449335,
+   "end": 35450310
   }, {
    "filename": "/data/tracks/mansion/clounds.b3d",
-   "start": 35450344,
-   "end": 35451315
+   "start": 35450310,
+   "end": 35451281
   }, {
    "filename": "/data/shaders/motion_blur.vert",
-   "start": 35451315,
-   "end": 35452273
+   "start": 35451281,
+   "end": 35452239
   }, {
    "filename": "/data/gui/karts.stkgui",
-   "start": 35452273,
-   "end": 35453229
+   "start": 35452239,
+   "end": 35453195
   }, {
    "filename": "/data/shaders/normalmap.frag",
-   "start": 35453229,
-   "end": 35454180
+   "start": 35453195,
+   "end": 35454146
   }, {
    "filename": "/data/gui/arenas.stkgui",
-   "start": 35454180,
-   "end": 35455125
+   "start": 35454146,
+   "end": 35455091
   }, {
    "filename": "/data/gui/skins/ocean/glass_square_focused2.png",
-   "start": 35455125,
-   "end": 35456060
+   "start": 35455091,
+   "end": 35456026
   }, {
    "filename": "/data/gui/skins/peach/glass_square_focused4.png",
-   "start": 35456060,
-   "end": 35456995
+   "start": 35456026,
+   "end": 35456961
   }, {
    "filename": "/data/gfx/splash.xml",
-   "start": 35456995,
-   "end": 35457925
+   "start": 35456961,
+   "end": 35457891
   }, {
    "filename": "/data/tracks/islandtrack/materials.xml",
-   "start": 35457925,
-   "end": 35458853
+   "start": 35457891,
+   "end": 35458819
   }, {
    "filename": "/data/gfx/swampDriving.xml",
-   "start": 35458853,
-   "end": 35459779
+   "start": 35458819,
+   "end": 35459745
   }, {
    "filename": "/data/tracks/subsea/chrome-subsea.jpg",
-   "start": 35459779,
-   "end": 35460703
+   "start": 35459745,
+   "end": 35460669
   }, {
    "filename": "/data/tracks/xr591/mars_eye.png",
-   "start": 35460703,
-   "end": 35461624
+   "start": 35460669,
+   "end": 35461590
   }, {
    "filename": "/data/gfx/nitro.xml",
-   "start": 35461624,
-   "end": 35462544
+   "start": 35461590,
+   "end": 35462510
   }, {
    "filename": "/data/tracks/subsea/Window-boat-subsea.jpg",
-   "start": 35462544,
-   "end": 35463456
+   "start": 35462510,
+   "end": 35463422
   }, {
    "filename": "/data/tracks/Makefile.am",
-   "start": 35463456,
-   "end": 35464364
+   "start": 35463422,
+   "end": 35464330
   }, {
    "filename": "/data/tracks/xr591/acid_splash.xml",
-   "start": 35464364,
-   "end": 35465263
+   "start": 35464330,
+   "end": 35465229
   }, {
    "filename": "/data/gfx/explosion.xml",
-   "start": 35465263,
-   "end": 35466157
+   "start": 35465229,
+   "end": 35466123
   }, {
    "filename": "/data/gfx/explosion_bomb.xml",
-   "start": 35466157,
-   "end": 35467051
+   "start": 35466123,
+   "end": 35467017
   }, {
    "filename": "/data/gfx/explosion_cake.xml",
-   "start": 35467051,
-   "end": 35467945
+   "start": 35467017,
+   "end": 35467911
   }, {
    "filename": "/data/gfx/jump_explosion.xml",
-   "start": 35467945,
-   "end": 35468836
+   "start": 35467911,
+   "end": 35468802
   }, {
    "filename": "/data/tracks/greenvalley/waterfall_right.xml",
-   "start": 35468836,
-   "end": 35469705
+   "start": 35468802,
+   "end": 35469671
   }, {
    "filename": "/data/tracks/introcutscene/leaves10.b3d",
-   "start": 35469705,
-   "end": 35470574
+   "start": 35469671,
+   "end": 35470540
   }, {
    "filename": "/data/tracks/introcutscene/leaves13.b3d",
-   "start": 35470574,
-   "end": 35471443
+   "start": 35470540,
+   "end": 35471409
   }, {
    "filename": "/data/tracks/lighthouse/buoy_halo.b3d",
-   "start": 35471443,
-   "end": 35472311
+   "start": 35471409,
+   "end": 35472277
   }, {
    "filename": "/data/gfx/zipper_fire.xml",
-   "start": 35472311,
-   "end": 35473178
+   "start": 35472277,
+   "end": 35473144
   }, {
    "filename": "/data/gfx/snow.xml",
-   "start": 35473178,
-   "end": 35474042
+   "start": 35473144,
+   "end": 35474008
   }, {
    "filename": "/data/tracks/zengarden/catailVeg_LOD50.b3d",
-   "start": 35474042,
-   "end": 35474905
+   "start": 35474008,
+   "end": 35474871
   }, {
    "filename": "/data/models/warning.b3d",
-   "start": 35474905,
-   "end": 35475766
+   "start": 35474871,
+   "end": 35475732
   }, {
    "filename": "/data/tracks/subsea/waterparticles0-subsea.xml",
-   "start": 35475766,
-   "end": 35476619
+   "start": 35475732,
+   "end": 35476585
   }, {
    "filename": "/data/Makefile.am",
-   "start": 35476619,
-   "end": 35477469
+   "start": 35476585,
+   "end": 35477435
   }, {
    "filename": "/data/gfx/sparks.xml",
-   "start": 35477469,
-   "end": 35478318
+   "start": 35477435,
+   "end": 35478284
   }, {
    "filename": "/data/SuperTuxKart-Info.plist",
-   "start": 35478318,
-   "end": 35479161
+   "start": 35478284,
+   "end": 35479127
   }, {
    "filename": "/data/gui/story_mode_lobby.stkgui",
-   "start": 35479161,
-   "end": 35480003
+   "start": 35479127,
+   "end": 35479969
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.002.b3d",
-   "start": 35480003,
-   "end": 35480844
+   "start": 35479969,
+   "end": 35480810
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.005.b3d",
-   "start": 35480844,
-   "end": 35481685
+   "start": 35480810,
+   "end": 35481651
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.007.b3d",
-   "start": 35481685,
-   "end": 35482526
+   "start": 35481651,
+   "end": 35482492
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.008.b3d",
-   "start": 35482526,
-   "end": 35483367
+   "start": 35482492,
+   "end": 35483333
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.009.b3d",
-   "start": 35483367,
-   "end": 35484208
+   "start": 35483333,
+   "end": 35484174
   }, {
    "filename": "/data/gfx/nitro-smoke.xml",
-   "start": 35484208,
-   "end": 35485045
+   "start": 35484174,
+   "end": 35485011
   }, {
    "filename": "/data/karts/hexley/hexley_eye.png",
-   "start": 35485045,
-   "end": 35485879
+   "start": 35485011,
+   "end": 35485845
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.001.b3d",
-   "start": 35485879,
-   "end": 35486713
+   "start": 35485845,
+   "end": 35486679
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.003.b3d",
-   "start": 35486713,
-   "end": 35487547
+   "start": 35486679,
+   "end": 35487513
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.004.b3d",
-   "start": 35487547,
-   "end": 35488381
+   "start": 35487513,
+   "end": 35488347
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.006.b3d",
-   "start": 35488381,
-   "end": 35489215
+   "start": 35488347,
+   "end": 35489181
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.007.b3d",
-   "start": 35489215,
-   "end": 35490049
+   "start": 35489181,
+   "end": 35490015
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.011.b3d",
-   "start": 35490049,
-   "end": 35490883
+   "start": 35490015,
+   "end": 35490849
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.014.b3d",
-   "start": 35490883,
-   "end": 35491717
+   "start": 35490849,
+   "end": 35491683
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.018.b3d",
-   "start": 35491717,
-   "end": 35492551
+   "start": 35491683,
+   "end": 35492517
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.020.b3d",
-   "start": 35492551,
-   "end": 35493385
+   "start": 35492517,
+   "end": 35493351
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.023.b3d",
-   "start": 35493385,
-   "end": 35494219
+   "start": 35493351,
+   "end": 35494185
   }, {
    "filename": "/data/tracks/minigolf/testblok.b3d",
-   "start": 35494219,
-   "end": 35495052
+   "start": 35494185,
+   "end": 35495018
   }, {
    "filename": "/data/tracks/startrack/graph.xml",
-   "start": 35495052,
-   "end": 35495884
+   "start": 35495018,
+   "end": 35495850
   }, {
    "filename": "/data/tracks/fortmagma/Plane.012.b3d",
-   "start": 35495884,
-   "end": 35496714
+   "start": 35495850,
+   "end": 35496680
   }, {
    "filename": "/data/tracks/fortmagma/Plane.043.b3d",
-   "start": 35496714,
-   "end": 35497544
+   "start": 35496680,
+   "end": 35497510
   }, {
    "filename": "/data/tracks/fortmagma/Plane.047.b3d",
-   "start": 35497544,
-   "end": 35498374
+   "start": 35497510,
+   "end": 35498340
   }, {
    "filename": "/data/tracks/hacienda/arrow2.b3d",
-   "start": 35498374,
-   "end": 35499204
+   "start": 35498340,
+   "end": 35499170
   }, {
    "filename": "/data/tracks/snowtuxpeak/PanelDisplay.b3d",
-   "start": 35499204,
-   "end": 35500034
+   "start": 35499170,
+   "end": 355e5
   }, {
    "filename": "/data/tracks/tutorial/arrow2.b3d",
-   "start": 35500034,
-   "end": 35500864
+   "start": 355e5,
+   "end": 35500830
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.006.b3d",
-   "start": 35500864,
-   "end": 35501691
+   "start": 35500830,
+   "end": 35501657
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.008.b3d",
-   "start": 35501691,
-   "end": 35502518
+   "start": 35501657,
+   "end": 35502484
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.012.b3d",
-   "start": 35502518,
-   "end": 35503345
+   "start": 35502484,
+   "end": 35503311
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.013.b3d",
-   "start": 35503345,
-   "end": 35504172
+   "start": 35503311,
+   "end": 35504138
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.017.b3d",
-   "start": 35504172,
-   "end": 35504999
+   "start": 35504138,
+   "end": 35504965
   }, {
    "filename": "/data/tracks/snowtuxpeak/Plane.024.b3d",
-   "start": 35504999,
-   "end": 35505826
+   "start": 35504965,
+   "end": 35505792
   }, {
    "filename": "/data/tracks/mansion/Plane.018.b3d",
-   "start": 35505826,
-   "end": 35506652
+   "start": 35505792,
+   "end": 35506618
   }, {
    "filename": "/data/tracks/mansion/Circle.010.b3d",
-   "start": 35506652,
-   "end": 35507476
+   "start": 35506618,
+   "end": 35507442
   }, {
    "filename": "/data/tracks/mansion/Circle.011.b3d",
-   "start": 35507476,
-   "end": 35508300
+   "start": 35507442,
+   "end": 35508266
   }, {
    "filename": "/data/tracks/mansion/Circle.014.b3d",
-   "start": 35508300,
-   "end": 35509124
+   "start": 35508266,
+   "end": 35509090
   }, {
    "filename": "/data/tracks/mansion/Circle.015.b3d",
-   "start": 35509124,
-   "end": 35509948
+   "start": 35509090,
+   "end": 35509914
   }, {
    "filename": "/data/tracks/mansion/Circle.017.b3d",
-   "start": 35509948,
-   "end": 35510772
+   "start": 35509914,
+   "end": 35510738
   }, {
    "filename": "/data/tracks/mansion/Circle.018.b3d",
-   "start": 35510772,
-   "end": 35511596
+   "start": 35510738,
+   "end": 35511562
   }, {
    "filename": "/data/tracks/fortmagma/Plane.011.b3d",
-   "start": 35511596,
-   "end": 35512419
+   "start": 35511562,
+   "end": 35512385
   }, {
    "filename": "/data/tracks/fortmagma/Plane.044.b3d",
-   "start": 35512419,
-   "end": 35513242
+   "start": 35512385,
+   "end": 35513208
   }, {
    "filename": "/data/tracks/fortmagma/Plane.048.b3d",
-   "start": 35513242,
-   "end": 35514065
+   "start": 35513208,
+   "end": 35514031
   }, {
    "filename": "/data/tracks/hacienda/arrow.b3d",
-   "start": 35514065,
-   "end": 35514888
+   "start": 35514031,
+   "end": 35514854
   }, {
    "filename": "/data/tracks/hacienda/boost_arrows.b3d",
-   "start": 35514888,
-   "end": 35515711
+   "start": 35514854,
+   "end": 35515677
   }, {
    "filename": "/data/tracks/minigolf/fol1.b3d",
-   "start": 35515711,
-   "end": 35516534
+   "start": 35515677,
+   "end": 35516500
   }, {
    "filename": "/data/tracks/minigolf/fol2.b3d",
-   "start": 35516534,
-   "end": 35517357
+   "start": 35516500,
+   "end": 35517323
   }, {
    "filename": "/data/tracks/tutorial/arrow.b3d",
-   "start": 35517357,
-   "end": 35518180
+   "start": 35517323,
+   "end": 35518146
   }, {
    "filename": "/data/tracks/zengarden/sun_physical.b3d",
-   "start": 35518180,
-   "end": 35519e3
+   "start": 35518146,
+   "end": 35518966
   }, {
    "filename": "/data/tracks/greenvalley/waterfall_left.xml",
-   "start": 35519e3,
-   "end": 35519817
+   "start": 35518966,
+   "end": 35519783
   }, {
    "filename": "/data/gfx/smoke_short_burst.xml",
-   "start": 35519817,
-   "end": 35520629
+   "start": 35519783,
+   "end": 35520595
   }, {
    "filename": "/data/models/referee.xml",
-   "start": 35520629,
-   "end": 35521431
+   "start": 35520595,
+   "end": 35521397
   }, {
    "filename": "/data/gfx/smoke_red.xml",
-   "start": 35521431,
-   "end": 35522221
+   "start": 35521397,
+   "end": 35522187
   }, {
    "filename": "/data/gfx/smoke_yellow.xml",
-   "start": 35522221,
-   "end": 35523010
+   "start": 35522187,
+   "end": 35522976
   }, {
    "filename": "/data/gfx/smoke_brown.xml",
-   "start": 35523010,
-   "end": 35523797
+   "start": 35522976,
+   "end": 35523763
   }, {
    "filename": "/data/gfx/black_smoke.xml",
-   "start": 35523797,
-   "end": 35524583
+   "start": 35523763,
+   "end": 35524549
   }, {
    "filename": "/data/gui/skins/ocean/table_header.png",
-   "start": 35524583,
-   "end": 35525367
+   "start": 35524549,
+   "end": 35525333
   }, {
    "filename": "/data/gui/skins/peach/table_header.png",
-   "start": 35525367,
-   "end": 35526151
+   "start": 35525333,
+   "end": 35526117
   }, {
    "filename": "/data/tracks/subsea/fuite1.xml",
-   "start": 35526151,
-   "end": 35526934
+   "start": 35526117,
+   "end": 35526900
   }, {
    "filename": "/data/gfx/smoke.xml",
-   "start": 35526934,
-   "end": 35527716
+   "start": 35526900,
+   "end": 35527682
   }, {
    "filename": "/data/tracks/subsea/fuite.xml",
-   "start": 35527716,
-   "end": 35528497
+   "start": 35527682,
+   "end": 35528463
   }, {
    "filename": "/data/tracks/subsea/fuite0.xml",
-   "start": 35528497,
-   "end": 35529277
+   "start": 35528463,
+   "end": 35529243
   }, {
    "filename": "/data/tracks/startrack/window_dor.b3d",
-   "start": 35529277,
-   "end": 35530056
+   "start": 35529243,
+   "end": 35530022
   }, {
    "filename": "/data/tracks/subsea/waterparticles-subsea.png",
-   "start": 35530056,
-   "end": 35530834
+   "start": 35530022,
+   "end": 35530800
   }, {
    "filename": "/data/tracks/startrack/window_doors.b3d",
-   "start": 35530834,
-   "end": 35531609
+   "start": 35530800,
+   "end": 35531575
   }, {
    "filename": "/data/tracks/overworld/graph.xml",
-   "start": 35531609,
-   "end": 35532375
+   "start": 35531575,
+   "end": 35532341
   }, {
    "filename": "/data/tracks/snowtuxpeak/crystal_LOD70.b3d",
-   "start": 35532375,
-   "end": 35533134
+   "start": 35532341,
+   "end": 35533100
   }, {
    "filename": "/data/items.xml",
-   "start": 35533134,
-   "end": 35533883
+   "start": 35533100,
+   "end": 35533849
   }, {
    "filename": "/data/tracks/hacienda/light.png",
-   "start": 35533883,
-   "end": 35534618
+   "start": 35533849,
+   "end": 35534584
   }, {
    "filename": "/data/tracks/tutorial/light.png",
-   "start": 35534618,
-   "end": 35535353
+   "start": 35534584,
+   "end": 35535319
   }, {
    "filename": "/data/tracks/soccer_field/goal.png",
-   "start": 35535353,
-   "end": 35536077
+   "start": 35535319,
+   "end": 35536043
   }, {
    "filename": "/data/karts/Makefile.am",
-   "start": 35536077,
-   "end": 35536800
+   "start": 35536043,
+   "end": 35536766
   }, {
    "filename": "/data/tracks/startrack/lightmap_space.png",
-   "start": 35536800,
-   "end": 35537523
+   "start": 35536766,
+   "end": 35537489
   }, {
    "filename": "/data/gui/challenges.stkgui",
-   "start": 35537523,
-   "end": 35538228
+   "start": 35537489,
+   "end": 35538194
   }, {
    "filename": "/data/gfx/waterfall.xml",
-   "start": 35538228,
-   "end": 35538930
+   "start": 35538194,
+   "end": 35538896
   }, {
    "filename": "/data/karts/elephpant/auge.png",
-   "start": 35538930,
-   "end": 35539631
+   "start": 35538896,
+   "end": 35539597
   }, {
    "filename": "/data/challenges/fortmagma.challenge",
-   "start": 35539631,
-   "end": 35540325
+   "start": 35539597,
+   "end": 35540291
   }, {
    "filename": "/data/karts/xfcemouse/License.txt",
-   "start": 35540325,
-   "end": 35541015
+   "start": 35540291,
+   "end": 35540981
   }, {
    "filename": "/data/gfx/fire.xml",
-   "start": 35541015,
-   "end": 35541704
+   "start": 35540981,
+   "end": 35541670
   }, {
    "filename": "/data/tracks/greenvalley/RudbeckiaHirta.b3d",
-   "start": 35541704,
-   "end": 35542388
+   "start": 35541670,
+   "end": 35542354
   }, {
    "filename": "/data/tracks/mansion/Plane.008.b3d",
-   "start": 35542388,
-   "end": 35543062
+   "start": 35542354,
+   "end": 35543028
   }, {
    "filename": "/data/tracks/mansion/Plane.009.b3d",
-   "start": 35543062,
-   "end": 35543736
+   "start": 35543028,
+   "end": 35543702
   }, {
    "filename": "/data/tracks/mansion/Plane.014.b3d",
-   "start": 35543736,
-   "end": 35544410
+   "start": 35543702,
+   "end": 35544376
   }, {
    "filename": "/data/tracks/mansion/Plane.015.b3d",
-   "start": 35544410,
-   "end": 35545084
+   "start": 35544376,
+   "end": 35545050
   }, {
    "filename": "/data/tracks/mansion/Plane.016.b3d",
-   "start": 35545084,
-   "end": 35545758
+   "start": 35545050,
+   "end": 35545724
   }, {
    "filename": "/data/tracks/mansion/Plane.017.b3d",
-   "start": 35545758,
-   "end": 35546432
+   "start": 35545724,
+   "end": 35546398
   }, {
    "filename": "/data/tracks/mansion/Plane.019.b3d",
-   "start": 35546432,
-   "end": 35547106
+   "start": 35546398,
+   "end": 35547072
   }, {
    "filename": "/data/tracks/mansion/Plane.020.b3d",
-   "start": 35547106,
-   "end": 35547780
+   "start": 35547072,
+   "end": 35547746
   }, {
    "filename": "/data/tracks/mansion/Plane.026.b3d",
-   "start": 35547780,
-   "end": 35548454
+   "start": 35547746,
+   "end": 35548420
   }, {
    "filename": "/data/tracks/mansion/Plane.027.b3d",
-   "start": 35548454,
-   "end": 35549128
+   "start": 35548420,
+   "end": 35549094
   }, {
    "filename": "/data/tracks/mansion/Plane.028.b3d",
-   "start": 35549128,
-   "end": 35549802
+   "start": 35549094,
+   "end": 35549768
   }, {
    "filename": "/data/tracks/zengarden/waterLily.b3d",
-   "start": 35549802,
-   "end": 35550476
+   "start": 35549768,
+   "end": 35550442
   }, {
    "filename": "/data/tracks/xr591/curious.b3d",
-   "start": 35550476,
-   "end": 35551148
+   "start": 35550442,
+   "end": 35551114
   }, {
    "filename": "/data/tracks/introcutscene/catailVeg_LOD50.b3d",
-   "start": 35551148,
-   "end": 35551819
+   "start": 35551114,
+   "end": 35551785
   }, {
    "filename": "/data/tracks/xr591/love.b3d",
-   "start": 35551819,
-   "end": 35552488
+   "start": 35551785,
+   "end": 35552454
   }, {
    "filename": "/data/tracks/greenvalley/OsmundaCinnamoneaS.005.b3d",
-   "start": 35552488,
-   "end": 35553148
+   "start": 35552454,
+   "end": 35553114
   }, {
    "filename": "/data/karts/konqi/License.txt",
-   "start": 35553148,
-   "end": 35553803
+   "start": 35553114,
+   "end": 35553769
   }, {
    "filename": "/data/tracks/sandtrack/License.txt",
-   "start": 35553803,
-   "end": 35554451
+   "start": 35553769,
+   "end": 35554417
   }, {
    "filename": "/data/gui/tutorial.stkgui",
-   "start": 35554451,
-   "end": 35555089
+   "start": 35554417,
+   "end": 35555055
   }, {
    "filename": "/data/gui/enter_player_name_dialog.stkgui",
-   "start": 35555089,
-   "end": 35555720
+   "start": 35555055,
+   "end": 35555686
   }, {
    "filename": "/data/gui/confirm_resolution_dialog.stkgui",
-   "start": 35555720,
-   "end": 35556350
+   "start": 35555686,
+   "end": 35556316
   }, {
    "filename": "/data/tracks/introcutscene2/materials.xml",
-   "start": 35556350,
-   "end": 35556953
+   "start": 35556316,
+   "end": 35556919
   }, {
    "filename": "/data/karts/emule/license.txt",
-   "start": 35556953,
-   "end": 35557549
+   "start": 35556919,
+   "end": 35557515
   }, {
    "filename": "/data/tracks/battleisland/materials.xml",
-   "start": 35557549,
-   "end": 35558132
+   "start": 35557515,
+   "end": 35558098
   }, {
    "filename": "/data/tracks/subsea/graph.xml",
-   "start": 35558132,
-   "end": 35558702
+   "start": 35558098,
+   "end": 35558668
   }, {
    "filename": "/data/tracks/city/graph.xml",
-   "start": 35558702,
-   "end": 35559266
+   "start": 35558668,
+   "end": 35559232
   }, {
    "filename": "/data/tracks/greenvalley/graph.xml",
-   "start": 35559266,
-   "end": 35559826
+   "start": 35559232,
+   "end": 35559792
   }, {
    "filename": "/data/tracks/minigolf/graph.xml",
-   "start": 35559826,
-   "end": 35560386
+   "start": 35559792,
+   "end": 35560352
   }, {
    "filename": "/data/tracks/mines/Music_license.rtf",
-   "start": 35560386,
-   "end": 35560944
+   "start": 35560352,
+   "end": 35560910
   }, {
    "filename": "/data/tracks/snowmountain/License.txt",
-   "start": 35560944,
-   "end": 35561493
+   "start": 35560910,
+   "end": 35561459
   }, {
    "filename": "/data/gui/Makefile.am",
-   "start": 35561493,
-   "end": 35562038
+   "start": 35561459,
+   "end": 35562004
   }, {
    "filename": "/data/tracks/mansion/bugslight.png",
-   "start": 35562038,
-   "end": 35562581
+   "start": 35562004,
+   "end": 35562547
   }, {
    "filename": "/data/tracks/greenvalley/tree_model_4_faces.b3d",
-   "start": 35562581,
-   "end": 35563119
+   "start": 35562547,
+   "end": 35563085
   }, {
    "filename": "/data/tracks/overworld/pineVeryLow.b3d",
-   "start": 35563119,
-   "end": 35563653
+   "start": 35563085,
+   "end": 35563619
   }, {
    "filename": "/data/tracks/hacienda/Plane.018.b3d",
-   "start": 35563653,
-   "end": 35564186
+   "start": 35563619,
+   "end": 35564152
   }, {
    "filename": "/data/tracks/hacienda/Plane.019.b3d",
-   "start": 35564186,
-   "end": 35564719
+   "start": 35564152,
+   "end": 35564685
   }, {
    "filename": "/data/tracks/tutorial/Plane.018.b3d",
-   "start": 35564719,
-   "end": 35565252
+   "start": 35564685,
+   "end": 35565218
   }, {
    "filename": "/data/tracks/tutorial/Plane.019.b3d",
-   "start": 35565252,
-   "end": 35565785
+   "start": 35565218,
+   "end": 35565751
   }, {
    "filename": "/data/tracks/greenvalley/WaterPlant1.lod.low.b3d",
-   "start": 35565785,
-   "end": 35566314
+   "start": 35565751,
+   "end": 35566280
   }, {
    "filename": "/data/models/zipper.b3d",
-   "start": 35566314,
-   "end": 35566842
+   "start": 35566280,
+   "end": 35566808
   }, {
    "filename": "/data/tracks/zengarden/sakuraLow_LOD100.b3d",
-   "start": 35566842,
-   "end": 35567368
+   "start": 35566808,
+   "end": 35567334
   }, {
    "filename": "/data/gui/materials.xml",
-   "start": 35567368,
-   "end": 35567893
+   "start": 35567334,
+   "end": 35567859
   }, {
    "filename": "/data/tracks/overworld/littleTree.b3d",
-   "start": 35567893,
-   "end": 35568418
+   "start": 35567859,
+   "end": 35568384
   }, {
    "filename": "/data/tracks/overworld/pineLow_LOD100.b3d",
-   "start": 35568418,
-   "end": 35568943
+   "start": 35568384,
+   "end": 35568909
   }, {
    "filename": "/data/tracks/hacienda/Plane.009.b3d",
-   "start": 35568943,
-   "end": 35569466
+   "start": 35568909,
+   "end": 35569432
   }, {
    "filename": "/data/tracks/hacienda/Plane.010.b3d",
-   "start": 35569466,
-   "end": 35569989
+   "start": 35569432,
+   "end": 35569955
   }, {
    "filename": "/data/tracks/mansion/basicfence.b3d",
-   "start": 35569989,
-   "end": 35570512
+   "start": 35569955,
+   "end": 35570478
   }, {
    "filename": "/data/tracks/tutorial/Plane.009.b3d",
-   "start": 35570512,
-   "end": 35571035
+   "start": 35570478,
+   "end": 35571001
   }, {
    "filename": "/data/tracks/tutorial/Plane.010.b3d",
-   "start": 35571035,
-   "end": 35571558
+   "start": 35571001,
+   "end": 35571524
   }, {
    "filename": "/data/tracks/zengarden/bugslight.png",
-   "start": 35571558,
-   "end": 35572081
+   "start": 35571524,
+   "end": 35572047
   }, {
    "filename": "/data/tracks/mansion/dead_branch.b3d",
-   "start": 35572081,
-   "end": 35572603
+   "start": 35572047,
+   "end": 35572569
   }, {
    "filename": "/data/tracks/mansion/dead_tree_low.b3d",
-   "start": 35572603,
-   "end": 35573125
+   "start": 35572569,
+   "end": 35573091
   }, {
    "filename": "/data/tracks/snowtuxpeak/treelow1.b3d",
-   "start": 35573125,
-   "end": 35573646
+   "start": 35573091,
+   "end": 35573612
   }, {
    "filename": "/data/tracks/zengarden/pineLow_LOD100.b3d",
-   "start": 35573646,
-   "end": 35574167
+   "start": 35573612,
+   "end": 35574133
   }, {
    "filename": "/data/tracks/hacienda/Plane.043.b3d",
-   "start": 35574167,
-   "end": 35574686
+   "start": 35574133,
+   "end": 35574652
   }, {
    "filename": "/data/tracks/hacienda/Plane.044.b3d",
-   "start": 35574686,
-   "end": 35575205
+   "start": 35574652,
+   "end": 35575171
   }, {
    "filename": "/data/tracks/hacienda/Plane.045.b3d",
-   "start": 35575205,
-   "end": 35575724
+   "start": 35575171,
+   "end": 35575690
   }, {
    "filename": "/data/tracks/hacienda/Plane.046.b3d",
-   "start": 35575724,
-   "end": 35576243
+   "start": 35575690,
+   "end": 35576209
   }, {
    "filename": "/data/tracks/hacienda/Plane.047.b3d",
-   "start": 35576243,
-   "end": 35576762
+   "start": 35576209,
+   "end": 35576728
   }, {
    "filename": "/data/tracks/tutorial/Plane.043.b3d",
-   "start": 35576762,
-   "end": 35577281
+   "start": 35576728,
+   "end": 35577247
   }, {
    "filename": "/data/tracks/tutorial/Plane.044.b3d",
-   "start": 35577281,
-   "end": 35577800
+   "start": 35577247,
+   "end": 35577766
   }, {
    "filename": "/data/tracks/tutorial/Plane.045.b3d",
-   "start": 35577800,
-   "end": 35578319
+   "start": 35577766,
+   "end": 35578285
   }, {
    "filename": "/data/tracks/tutorial/Plane.046.b3d",
-   "start": 35578319,
-   "end": 35578838
+   "start": 35578285,
+   "end": 35578804
   }, {
    "filename": "/data/tracks/tutorial/Plane.047.b3d",
-   "start": 35578838,
-   "end": 35579357
+   "start": 35578804,
+   "end": 35579323
   }, {
    "filename": "/data/tracks/mansion/Plane.003.b3d",
-   "start": 35579357,
-   "end": 35579874
+   "start": 35579323,
+   "end": 35579840
   }, {
    "filename": "/data/tracks/snowtuxpeak/crystal_LOD170.b3d",
-   "start": 35579874,
-   "end": 35580391
+   "start": 35579840,
+   "end": 35580357
   }, {
    "filename": "/data/gui/credits.stkgui",
-   "start": 35580391,
-   "end": 35580905
+   "start": 35580357,
+   "end": 35580871
   }, {
    "filename": "/data/run_me.sh",
-   "start": 35580905,
-   "end": 35581414
+   "start": 35580871,
+   "end": 35581380
   }, {
    "filename": "/data/tracks/jungle/License.txt",
-   "start": 35581414,
-   "end": 35581920
+   "start": 35581380,
+   "end": 35581886
   }, {
    "filename": "/data/gui/confirm_dialog.stkgui",
-   "start": 35581920,
-   "end": 35582418
+   "start": 35581886,
+   "end": 35582384
   }, {
    "filename": "/data/tracks/soccer_field/track.xml",
-   "start": 35582418,
-   "end": 35582915
+   "start": 35582384,
+   "end": 35582881
   }, {
    "filename": "/data/tracks/endcutscene/License.txt",
-   "start": 35582915,
-   "end": 35583404
+   "start": 35582881,
+   "end": 35583370
   }, {
    "filename": "/data/challenges/olivermath.challenge",
-   "start": 35583404,
-   "end": 35583883
+   "start": 35583370,
+   "end": 35583849
   }, {
    "filename": "/data/supertuxkart_desktop.template",
-   "start": 35583883,
-   "end": 35584362
+   "start": 35583849,
+   "end": 35584328
   }, {
    "filename": "/data/challenges/sandtrack.challenge",
-   "start": 35584362,
-   "end": 35584839
+   "start": 35584328,
+   "end": 35584805
   }, {
    "filename": "/data/challenges/xr591.challenge",
-   "start": 35584839,
-   "end": 35585316
+   "start": 35584805,
+   "end": 35585282
   }, {
    "filename": "/data/tracks/endcutscene/materials.xml",
-   "start": 35585316,
-   "end": 35585788
+   "start": 35585282,
+   "end": 35585754
   }, {
    "filename": "/data/gui/press_a_key_dialog.stkgui",
-   "start": 35585788,
-   "end": 35586257
+   "start": 35585754,
+   "end": 35586223
   }, {
    "filename": "/data/tracks/mansion/License.txt",
-   "start": 35586257,
-   "end": 35586725
+   "start": 35586223,
+   "end": 35586691
   }, {
    "filename": "/data/challenges/lighthouse.challenge",
-   "start": 35586725,
-   "end": 35587183
+   "start": 35586691,
+   "end": 35587149
   }, {
    "filename": "/data/challenges/snowpeak.challenge",
-   "start": 35587183,
-   "end": 35587640
+   "start": 35587149,
+   "end": 35587606
   }, {
    "filename": "/data/challenges/gp1.challenge",
-   "start": 35587640,
-   "end": 35588096
+   "start": 35587606,
+   "end": 35588062
   }, {
    "filename": "/data/challenges/gp2.challenge",
-   "start": 35588096,
-   "end": 35588552
+   "start": 35588062,
+   "end": 35588518
   }, {
    "filename": "/data/challenges/gp3.challenge",
-   "start": 35588552,
-   "end": 35589008
+   "start": 35588518,
+   "end": 35588974
   }, {
    "filename": "/data/challenges/startrack.challenge",
-   "start": 35589008,
-   "end": 35589463
+   "start": 35588974,
+   "end": 35589429
   }, {
    "filename": "/data/challenges/hacienda.challenge",
-   "start": 35589463,
-   "end": 35589917
+   "start": 35589429,
+   "end": 35589883
   }, {
    "filename": "/data/challenges/scotland.challenge",
-   "start": 35589917,
-   "end": 35590370
+   "start": 35589883,
+   "end": 35590336
   }, {
    "filename": "/data/challenges/jungle.challenge",
-   "start": 35590370,
-   "end": 35590822
+   "start": 35590336,
+   "end": 35590788
   }, {
    "filename": "/data/challenges/gp4.challenge",
-   "start": 35590822,
-   "end": 35591273
+   "start": 35590788,
+   "end": 35591239
   }, {
    "filename": "/data/challenges/islandtrack.challenge",
-   "start": 35591273,
-   "end": 35591724
+   "start": 35591239,
+   "end": 35591690
   }, {
    "filename": "/data/challenges/subsea.challenge",
-   "start": 35591724,
-   "end": 35592175
+   "start": 35591690,
+   "end": 35592141
   }, {
    "filename": "/data/challenges/tuxtollway.challenge",
-   "start": 35592175,
-   "end": 35592625
+   "start": 35592141,
+   "end": 35592591
   }, {
    "filename": "/data/tracks/overworld/track.xml",
-   "start": 35592625,
-   "end": 35593075
+   "start": 35592591,
+   "end": 35593041
   }, {
    "filename": "/data/challenges/farm.challenge",
-   "start": 35593075,
-   "end": 35593524
+   "start": 35593041,
+   "end": 35593490
   }, {
    "filename": "/data/challenges/minigolf.challenge",
-   "start": 35593524,
-   "end": 35593972
+   "start": 35593490,
+   "end": 35593938
   }, {
    "filename": "/data/challenges/zengarden.challenge",
-   "start": 35593972,
-   "end": 35594420
+   "start": 35593938,
+   "end": 35594386
   }, {
    "filename": "/data/challenges/snowmountain.challenge",
-   "start": 35594420,
-   "end": 35594865
+   "start": 35594386,
+   "end": 35594831
   }, {
    "filename": "/data/tracks/snowmountain/materials.xml",
-   "start": 35594865,
-   "end": 35595310
+   "start": 35594831,
+   "end": 35595276
   }, {
    "filename": "/data/challenges/city.challenge",
-   "start": 35595310,
-   "end": 35595753
+   "start": 35595276,
+   "end": 35595719
   }, {
    "filename": "/data/challenges/mansion.challenge",
-   "start": 35595753,
-   "end": 35596193
+   "start": 35595719,
+   "end": 35596159
   }, {
    "filename": "/data/challenges/mines.challenge",
-   "start": 35596193,
-   "end": 35596633
+   "start": 35596159,
+   "end": 35596599
   }, {
    "filename": "/data/tracks/xr591/graph.xml",
-   "start": 35596633,
-   "end": 35597073
+   "start": 35596599,
+   "end": 35597039
   }, {
    "filename": "/data/tracks/sandtrack/graph.xml",
-   "start": 35597073,
-   "end": 35597512
+   "start": 35597039,
+   "end": 35597478
   }, {
    "filename": "/data/tracks/jungle/graph.xml",
-   "start": 35597512,
-   "end": 35597945
+   "start": 35597478,
+   "end": 35597911
   }, {
    "filename": "/data/tracks/olivermath/graph.xml",
-   "start": 35597945,
-   "end": 35598376
+   "start": 35597911,
+   "end": 35598342
   }, {
    "filename": "/data/tracks/fortmagma/graph.xml",
-   "start": 35598376,
-   "end": 35598803
+   "start": 35598342,
+   "end": 35598769
   }, {
    "filename": "/data/tracks/hacienda/mars_nose.jpg",
-   "start": 35598803,
-   "end": 35599230
+   "start": 35598769,
+   "end": 35599196
   }, {
    "filename": "/data/tracks/jungle/track.xml",
-   "start": 35599230,
-   "end": 35599657
+   "start": 35599196,
+   "end": 35599623
   }, {
    "filename": "/data/tracks/xr591/mars_nose.jpg",
-   "start": 35599657,
-   "end": 35600084
+   "start": 35599623,
+   "end": 35600050
   }, {
    "filename": "/data/tracks/tutorial/track.xml",
-   "start": 35600084,
-   "end": 35600505
+   "start": 35600050,
+   "end": 35600471
   }, {
    "filename": "/data/tracks/battleisland/track.xml",
-   "start": 35600505,
-   "end": 35600924
+   "start": 35600471,
+   "end": 35600890
   }, {
    "filename": "/data/tracks/introcutscene2/track.xml",
-   "start": 35600924,
-   "end": 35601343
+   "start": 35600890,
+   "end": 35601309
   }, {
    "filename": "/data/tracks/snowtuxpeak/track.xml",
-   "start": 35601343,
-   "end": 35601761
+   "start": 35601309,
+   "end": 35601727
   }, {
    "filename": "/data/tracks/xr591/marsrobot1.jpg",
-   "start": 35601761,
-   "end": 35602176
+   "start": 35601727,
+   "end": 35602142
   }, {
    "filename": "/data/tracks/introcutscene/fence_pagoda.png",
-   "start": 35602176,
-   "end": 35602588
+   "start": 35602142,
+   "end": 35602554
   }, {
    "filename": "/data/tracks/zengarden/fence_pagoda.png",
-   "start": 35602588,
-   "end": 35603e3
+   "start": 35602554,
+   "end": 35602966
   }, {
    "filename": "/data/tracks/sandtrack/materials.xml",
-   "start": 35603e3,
-   "end": 35603407
+   "start": 35602966,
+   "end": 35603373
   }, {
    "filename": "/data/tracks/farm/track.xml",
-   "start": 35603407,
-   "end": 35603813
+   "start": 35603373,
+   "end": 35603779
   }, {
    "filename": "/data/tracks/lighthouse/track.xml",
-   "start": 35603813,
-   "end": 35604217
+   "start": 35603779,
+   "end": 35604183
   }, {
    "filename": "/data/tracks/sandtrack/track.xml",
-   "start": 35604217,
-   "end": 35604621
+   "start": 35604183,
+   "end": 35604587
   }, {
    "filename": "/data/tracks/xr591/track.xml",
-   "start": 35604621,
-   "end": 35605025
+   "start": 35604587,
+   "end": 35604991
   }, {
    "filename": "/data/tracks/mines/track.xml",
-   "start": 35605025,
-   "end": 35605428
+   "start": 35604991,
+   "end": 35605394
   }, {
    "filename": "/data/tracks/startrack/track.xml",
-   "start": 35605428,
-   "end": 35605830
+   "start": 35605394,
+   "end": 35605796
   }, {
    "filename": "/data/karts/sara/materials.xml",
-   "start": 35605830,
-   "end": 35606229
+   "start": 35605796,
+   "end": 35606195
   }, {
    "filename": "/data/tracks/mansion/track.xml",
-   "start": 35606229,
-   "end": 35606628
+   "start": 35606195,
+   "end": 35606594
   }, {
    "filename": "/data/tracks/olivermath/track.xml",
-   "start": 35606628,
-   "end": 35607026
+   "start": 35606594,
+   "end": 35606992
   }, {
    "filename": "/data/tracks/stadium/track.xml",
-   "start": 35607026,
-   "end": 35607423
+   "start": 35606992,
+   "end": 35607389
   }, {
    "filename": "/data/tracks/hacienda/track.xml",
-   "start": 35607423,
-   "end": 35607815
+   "start": 35607389,
+   "end": 35607781
   }, {
    "filename": "/data/tracks/introcutscene2/license.txt",
-   "start": 35607815,
-   "end": 35608206
+   "start": 35607781,
+   "end": 35608172
   }, {
    "filename": "/data/tracks/islandtrack/track.xml",
-   "start": 35608206,
-   "end": 35608595
+   "start": 35608172,
+   "end": 35608561
   }, {
    "filename": "/data/tracks/zengarden/track.xml",
-   "start": 35608595,
-   "end": 35608983
+   "start": 35608561,
+   "end": 35608949
   }, {
    "filename": "/data/tracks/city/track.xml",
-   "start": 35608983,
-   "end": 35609369
+   "start": 35608949,
+   "end": 35609335
   }, {
    "filename": "/data/grandprix/3_tothemoonandback.grandprix",
-   "start": 35609369,
-   "end": 35609753
+   "start": 35609335,
+   "end": 35609719
   }, {
    "filename": "/data/tracks/fortmagma/track.xml",
-   "start": 35609753,
-   "end": 35610135
+   "start": 35609719,
+   "end": 35610101
   }, {
    "filename": "/data/tracks/mines/License.txt",
-   "start": 35610135,
-   "end": 35610516
+   "start": 35610101,
+   "end": 35610482
   }, {
    "filename": "/data/karts/nolok/nolok_window.png",
-   "start": 35610516,
-   "end": 35610895
+   "start": 35610482,
+   "end": 35610861
   }, {
    "filename": "/data/tracks/endcutscene/track.xml",
-   "start": 35610895,
-   "end": 35611274
+   "start": 35610861,
+   "end": 35611240
   }, {
    "filename": "/data/tracks/introcutscene/track.xml",
-   "start": 35611274,
-   "end": 35611653
+   "start": 35611240,
+   "end": 35611619
   }, {
    "filename": "/data/tracks/islandtrack/License.txt",
-   "start": 35611653,
-   "end": 35612032
+   "start": 35611619,
+   "end": 35611998
   }, {
    "filename": "/data/tracks/snowmountain/track.xml",
-   "start": 35612032,
-   "end": 35612409
+   "start": 35611998,
+   "end": 35612375
   }, {
    "filename": "/data/tracks/fortmagma/windows.b3d",
-   "start": 35612409,
-   "end": 35612785
+   "start": 35612375,
+   "end": 35612751
   }, {
    "filename": "/data/tracks/greenvalley/grass_tall.b3d",
-   "start": 35612785,
-   "end": 35613160
+   "start": 35612751,
+   "end": 35613126
   }, {
    "filename": "/data/tracks/endcutscene/TuxShadow.b3d",
-   "start": 35613160,
-   "end": 35613534
+   "start": 35613126,
+   "end": 35613500
   }, {
    "filename": "/data/tracks/minigolf/track.xml",
-   "start": 35613534,
-   "end": 35613908
+   "start": 35613500,
+   "end": 35613874
   }, {
    "filename": "/data/tracks/zengarden/sakuraLow_LOD500.b3d",
-   "start": 35613908,
-   "end": 35614282
+   "start": 35613874,
+   "end": 35614248
   }, {
    "filename": "/data/grandprix/2_offthebeatentrack.grandprix",
-   "start": 35614282,
-   "end": 35614655
+   "start": 35614248,
+   "end": 35614621
   }, {
    "filename": "/data/tracks/fortmagma/Plane.034.b3d",
-   "start": 35614655,
-   "end": 35615028
+   "start": 35614621,
+   "end": 35614994
   }, {
    "filename": "/data/tracks/fortmagma/Plane.035.b3d",
-   "start": 35615028,
-   "end": 35615401
+   "start": 35614994,
+   "end": 35615367
   }, {
    "filename": "/data/tracks/fortmagma/Plane.036.b3d",
-   "start": 35615401,
-   "end": 35615774
+   "start": 35615367,
+   "end": 35615740
   }, {
    "filename": "/data/tracks/fortmagma/Plane.037.b3d",
-   "start": 35615774,
-   "end": 35616147
+   "start": 35615740,
+   "end": 35616113
   }, {
    "filename": "/data/tracks/fortmagma/Plane.062.b3d",
-   "start": 35616147,
-   "end": 35616520
+   "start": 35616113,
+   "end": 35616486
   }, {
    "filename": "/data/tracks/startrack/screen_halo.b3d",
-   "start": 35616520,
-   "end": 35616891
+   "start": 35616486,
+   "end": 35616857
   }, {
    "filename": "/data/tracks/scotland/track.xml",
-   "start": 35616891,
-   "end": 35617261
+   "start": 35616857,
+   "end": 35617227
   }, {
    "filename": "/data/grandprix/1_penguinplayground.grandprix",
-   "start": 35617261,
-   "end": 35617630
+   "start": 35617227,
+   "end": 35617596
   }, {
    "filename": "/data/tracks/introcutscene/NolokShadow.b3d",
-   "start": 35617630,
-   "end": 35617999
+   "start": 35617596,
+   "end": 35617965
   }, {
    "filename": "/data/tracks/zengarden/pineLow_LOD500.b3d",
-   "start": 35617999,
-   "end": 35618368
+   "start": 35617965,
+   "end": 35618334
   }, {
    "filename": "/data/grandprix/4_atworldsend.grandprix",
-   "start": 35618368,
-   "end": 35618736
+   "start": 35618334,
+   "end": 35618702
   }, {
    "filename": "/data/tracks/subsea/track.xml",
-   "start": 35618736,
-   "end": 35619103
+   "start": 35618702,
+   "end": 35619069
   }, {
    "filename": "/data/tracks/cave/materials.xml",
-   "start": 35619103,
-   "end": 35619468
+   "start": 35619069,
+   "end": 35619434
   }, {
    "filename": "/data/tracks/hacienda/Plane.021.b3d",
-   "start": 35619468,
-   "end": 35619833
+   "start": 35619434,
+   "end": 35619799
   }, {
    "filename": "/data/tracks/hacienda/Plane.023.b3d",
-   "start": 35619833,
-   "end": 35620198
+   "start": 35619799,
+   "end": 35620164
   }, {
    "filename": "/data/tracks/hacienda/Plane.024.b3d",
-   "start": 35620198,
-   "end": 35620563
+   "start": 35620164,
+   "end": 35620529
   }, {
    "filename": "/data/tracks/hacienda/Plane.025.b3d",
-   "start": 35620563,
-   "end": 35620928
+   "start": 35620529,
+   "end": 35620894
   }, {
    "filename": "/data/tracks/hacienda/Plane.026.b3d",
-   "start": 35620928,
-   "end": 35621293
+   "start": 35620894,
+   "end": 35621259
   }, {
    "filename": "/data/tracks/tutorial/Plane.021.b3d",
-   "start": 35621293,
-   "end": 35621658
+   "start": 35621259,
+   "end": 35621624
   }, {
    "filename": "/data/tracks/tutorial/Plane.023.b3d",
-   "start": 35621658,
-   "end": 35622023
+   "start": 35621624,
+   "end": 35621989
   }, {
    "filename": "/data/tracks/tutorial/Plane.024.b3d",
-   "start": 35622023,
-   "end": 35622388
+   "start": 35621989,
+   "end": 35622354
   }, {
    "filename": "/data/tracks/tutorial/Plane.025.b3d",
-   "start": 35622388,
-   "end": 35622753
+   "start": 35622354,
+   "end": 35622719
   }, {
    "filename": "/data/tracks/tutorial/Plane.026.b3d",
-   "start": 35622753,
-   "end": 35623118
+   "start": 35622719,
+   "end": 35623084
   }, {
    "filename": "/data/tracks/farm/mill.001.b3d",
-   "start": 35623118,
-   "end": 35623482
+   "start": 35623084,
+   "end": 35623448
   }, {
    "filename": "/data/tracks/hacienda/mill.001.b3d",
-   "start": 35623482,
-   "end": 35623846
+   "start": 35623448,
+   "end": 35623812
   }, {
    "filename": "/data/tracks/hacienda/mill.002.b3d",
-   "start": 35623846,
-   "end": 35624210
+   "start": 35623812,
+   "end": 35624176
   }, {
    "filename": "/data/tracks/tutorial/mill.001.b3d",
-   "start": 35624210,
-   "end": 35624574
+   "start": 35624176,
+   "end": 35624540
   }, {
    "filename": "/data/tracks/tutorial/mill.002.b3d",
-   "start": 35624574,
-   "end": 35624938
+   "start": 35624540,
+   "end": 35624904
   }, {
    "filename": "/data/tracks/hacienda/mill.b3d",
-   "start": 35624938,
-   "end": 35625298
+   "start": 35624904,
+   "end": 35625264
   }, {
    "filename": "/data/tracks/tutorial/mill.b3d",
-   "start": 35625298,
-   "end": 35625658
+   "start": 35625264,
+   "end": 35625624
   }, {
    "filename": "/data/tracks/greenvalley/track.xml",
-   "start": 35625658,
-   "end": 35626017
+   "start": 35625624,
+   "end": 35625983
   }, {
    "filename": "/data/tracks/olivermath/Line.png",
-   "start": 35626017,
-   "end": 35626373
+   "start": 35625983,
+   "end": 35626339
   }, {
    "filename": "/data/tracks/cave/track.xml",
-   "start": 35626373,
-   "end": 35626728
+   "start": 35626339,
+   "end": 35626694
   }, {
    "filename": "/data/models/Makefile.am",
-   "start": 35626728,
-   "end": 35627076
+   "start": 35626694,
+   "end": 35627042
   }, {
    "filename": "/data/grandprix/basic_drive.tutorial",
-   "start": 35627076,
-   "end": 35627423
+   "start": 35627042,
+   "end": 35627389
   }, {
    "filename": "/data/tracks/olivermath/materials.xml",
-   "start": 35627423,
-   "end": 35627767
+   "start": 35627389,
+   "end": 35627733
   }, {
    "filename": "/data/shaders/check.sh",
-   "start": 35627767,
-   "end": 35628107
+   "start": 35627733,
+   "end": 35628073
   }, {
    "filename": "/data/karts/adiumy/License.txt",
-   "start": 35628107,
-   "end": 35628437
+   "start": 35628073,
+   "end": 35628403
   }, {
    "filename": "/data/music/dance_cleopatra.music",
-   "start": 35628437,
-   "end": 35628763
+   "start": 35628403,
+   "end": 35628729
   }, {
    "filename": "/data/tracks/xr591/laser_bridge_red.png",
-   "start": 35628763,
-   "end": 35629081
+   "start": 35628729,
+   "end": 35629047
   }, {
    "filename": "/data/music/demonhill.music",
-   "start": 35629081,
-   "end": 35629396
+   "start": 35629047,
+   "end": 35629362
   }, {
    "filename": "/data/gui/tutorial_message_dialog.stkgui",
-   "start": 35629396,
-   "end": 35629710
+   "start": 35629362,
+   "end": 35629676
   }, {
    "filename": "/data/tracks/olivermath/shine.png",
-   "start": 35629710,
-   "end": 35630022
+   "start": 35629676,
+   "end": 35629988
   }, {
    "filename": "/data/tracks/farm/graph.xml",
-   "start": 35630022,
-   "end": 35630332
+   "start": 35629988,
+   "end": 35630298
   }, {
    "filename": "/data/tracks/hacienda/graph.xml",
-   "start": 35630332,
-   "end": 35630642
+   "start": 35630298,
+   "end": 35630608
   }, {
    "filename": "/data/tracks/islandtrack/graph.xml",
-   "start": 35630642,
-   "end": 35630952
+   "start": 35630608,
+   "end": 35630918
   }, {
    "filename": "/data/tracks/lighthouse/graph.xml",
-   "start": 35630952,
-   "end": 35631262
+   "start": 35630918,
+   "end": 35631228
   }, {
    "filename": "/data/tracks/mines/graph.xml",
-   "start": 35631262,
-   "end": 35631572
+   "start": 35631228,
+   "end": 35631538
   }, {
    "filename": "/data/tracks/scotland/graph.xml",
-   "start": 35631572,
-   "end": 35631882
+   "start": 35631538,
+   "end": 35631848
   }, {
    "filename": "/data/tracks/snowmountain/graph.xml",
-   "start": 35631882,
-   "end": 35632192
+   "start": 35631848,
+   "end": 35632158
   }, {
    "filename": "/data/tracks/tutorial/graph.xml",
-   "start": 35632192,
-   "end": 35632502
+   "start": 35632158,
+   "end": 35632468
   }, {
    "filename": "/data/tracks/greenvalley/sheep_black.jpg",
-   "start": 35632502,
-   "end": 35632810
+   "start": 35632468,
+   "end": 35632776
   }, {
    "filename": "/data/tracks/greenvalley/sheep_white.jpg",
-   "start": 35632810,
-   "end": 35633118
+   "start": 35632776,
+   "end": 35633084
   }, {
    "filename": "/data/tracks/mansion/graph.xml",
-   "start": 35633118,
-   "end": 35633426
+   "start": 35633084,
+   "end": 35633392
   }, {
    "filename": "/data/tracks/snowtuxpeak/graph.xml",
-   "start": 35633426,
-   "end": 35633734
+   "start": 35633392,
+   "end": 35633700
   }, {
    "filename": "/data/tracks/zengarden/graph.xml",
-   "start": 35633734,
-   "end": 35634042
+   "start": 35633700,
+   "end": 35634008
   }, {
    "filename": "/data/textures/deprecated/trackborder.png",
-   "start": 35634042,
-   "end": 35634346
+   "start": 35634008,
+   "end": 35634312
   }, {
    "filename": "/data/tracks/xr591/laser_bridge_green.png",
-   "start": 35634346,
-   "end": 35634648
+   "start": 35634312,
+   "end": 35634614
   }, {
    "filename": "/data/tracks/soccer_field/license.txt",
-   "start": 35634648,
-   "end": 35634949
+   "start": 35634614,
+   "end": 35634915
   }, {
    "filename": "/data/gui/skins/ocean/License.txt",
-   "start": 35634949,
-   "end": 35635237
+   "start": 35634915,
+   "end": 35635203
   }, {
    "filename": "/data/gui/skins/peach/License.txt",
-   "start": 35635237,
-   "end": 35635525
+   "start": 35635203,
+   "end": 35635491
   }, {
    "filename": "/data/tracks/soccer_field/materials.xml",
-   "start": 35635525,
-   "end": 35635801
+   "start": 35635491,
+   "end": 35635767
   }, {
    "filename": "/data/grandprix/Makefile.am",
-   "start": 35635801,
-   "end": 35636070
+   "start": 35635767,
+   "end": 35636036
   }, {
    "filename": "/data/karts/puffy/water-P.png",
-   "start": 35636070,
-   "end": 35636339
+   "start": 35636036,
+   "end": 35636305
   }, {
    "filename": "/data/karts/puffy/window.png",
-   "start": 35636339,
-   "end": 35636608
+   "start": 35636305,
+   "end": 35636574
   }, {
    "filename": "/data/models/zipper.png",
-   "start": 35636608,
-   "end": 35636872
+   "start": 35636574,
+   "end": 35636838
   }, {
    "filename": "/data/tracks/greenvalley/invisible.png",
-   "start": 35636872,
-   "end": 35637122
+   "start": 35636838,
+   "end": 35637088
   }, {
    "filename": "/data/sfx/Makefile.am",
-   "start": 35637122,
-   "end": 35637367
+   "start": 35637088,
+   "end": 35637333
   }, {
    "filename": "/data/textures/Makefile.am",
-   "start": 35637367,
-   "end": 35637608
+   "start": 35637333,
+   "end": 35637574
   }, {
    "filename": "/data/gui/feature_unlocked.stkgui",
-   "start": 35637608,
-   "end": 35637845
+   "start": 35637574,
+   "end": 35637811
   }, {
    "filename": "/data/textures/chess.png",
-   "start": 35637845,
-   "end": 35638080
+   "start": 35637811,
+   "end": 35638046
   }, {
    "filename": "/data/karts/adiumy/window.png",
-   "start": 35638080,
-   "end": 35638310
+   "start": 35638046,
+   "end": 35638276
   }, {
    "filename": "/data/karts/sara/window.png",
-   "start": 35638310,
-   "end": 35638540
+   "start": 35638276,
+   "end": 35638506
   }, {
    "filename": "/data/tracks/snowtuxpeak/License.txt",
-   "start": 35638540,
-   "end": 35638767
+   "start": 35638506,
+   "end": 35638733
   }, {
    "filename": "/data/gui/grand_prix_lose.stkgui",
-   "start": 35638767,
-   "end": 35638991
+   "start": 35638733,
+   "end": 35638957
   }, {
    "filename": "/data/gui/grand_prix_win.stkgui",
-   "start": 35638991,
-   "end": 35639215
+   "start": 35638957,
+   "end": 35639181
   }, {
    "filename": "/data/music/Makefile.am",
-   "start": 35639215,
-   "end": 35639437
+   "start": 35639181,
+   "end": 35639403
   }, {
    "filename": "/data/tracks/startrack/reset.png",
-   "start": 35639437,
-   "end": 35639659
+   "start": 35639403,
+   "end": 35639625
   }, {
    "filename": "/data/tracks/battleisland/License.txt",
-   "start": 35639659,
-   "end": 35639873
+   "start": 35639625,
+   "end": 35639839
   }, {
    "filename": "/data/karts/suzanne/License.txt",
-   "start": 35639873,
-   "end": 35640075
+   "start": 35639839,
+   "end": 35640041
   }, {
    "filename": "/data/karts/konqi/materials.xml",
-   "start": 35640075,
-   "end": 35640272
+   "start": 35640041,
+   "end": 35640238
   }, {
    "filename": "/data/tracks/overworld/ufo_window.png",
-   "start": 35640272,
-   "end": 35640466
+   "start": 35640238,
+   "end": 35640432
   }, {
    "filename": "/data/shaders/Makefile.am",
-   "start": 35640466,
-   "end": 35640658
+   "start": 35640432,
+   "end": 35640624
   }, {
    "filename": "/data/tracks/mines/clip.png",
-   "start": 35640658,
-   "end": 35640849
+   "start": 35640624,
+   "end": 35640815
   }, {
    "filename": "/data/fonts/Makefile.am",
-   "start": 35640849,
-   "end": 35641037
+   "start": 35640815,
+   "end": 35641003
   }, {
    "filename": "/data/tracks/introcutscene2/intro2.music",
-   "start": 35641037,
-   "end": 35641225
+   "start": 35641003,
+   "end": 35641191
   }, {
    "filename": "/data/po/Makefile.am",
-   "start": 35641225,
-   "end": 35641410
+   "start": 35641191,
+   "end": 35641376
   }, {
    "filename": "/data/karts/puffy/materials.xml",
-   "start": 35641410,
-   "end": 35641592
+   "start": 35641376,
+   "end": 35641558
   }, {
    "filename": "/data/tracks/overworld/bubble_solid_texture.png",
-   "start": 35641592,
-   "end": 35641766
+   "start": 35641558,
+   "end": 35641732
   }, {
    "filename": "/data/music/SkyVibe-HighFrequency.music",
-   "start": 35641766,
-   "end": 35641939
+   "start": 35641732,
+   "end": 35641905
   }, {
    "filename": "/data/music/TheDeadRocks-GreenSecretFromAmazonia.music",
-   "start": 35641939,
-   "end": 35642108
+   "start": 35641905,
+   "end": 35642074
   }, {
    "filename": "/data/tracks/mines/West.music",
-   "start": 35642108,
-   "end": 35642276
+   "start": 35642074,
+   "end": 35642242
   }, {
    "filename": "/data/tracks/stadium/License.txt",
-   "start": 35642276,
-   "end": 35642443
+   "start": 35642242,
+   "end": 35642409
   }, {
    "filename": "/data/tracks/lighthouse/easter_eggs.xml",
-   "start": 35642443,
-   "end": 35642608
+   "start": 35642409,
+   "end": 35642574
   }, {
    "filename": "/data/tracks/startrack/easter_eggs.xml",
-   "start": 35642608,
-   "end": 35642773
+   "start": 35642574,
+   "end": 35642739
   }, {
    "filename": "/data/tracks/subsea/easter_eggs.xml",
-   "start": 35642773,
-   "end": 35642938
+   "start": 35642739,
+   "end": 35642904
   }, {
    "filename": "/data/tracks/xr591/easter_eggs.xml",
-   "start": 35642938,
-   "end": 35643103
+   "start": 35642904,
+   "end": 35643069
   }, {
    "filename": "/data/tracks/startrack/xeon.music",
-   "start": 35643103,
-   "end": 35643266
+   "start": 35643069,
+   "end": 35643232
   }, {
    "filename": "/data/tracks/soccer_field/soccer_ball.png",
-   "start": 35643266,
-   "end": 35643427
+   "start": 35643232,
+   "end": 35643393
   }, {
    "filename": "/data/tracks/jungle/amazon_jungle.music",
-   "start": 35643427,
-   "end": 35643584
+   "start": 35643393,
+   "end": 35643550
   }, {
    "filename": "/data/karts/adiumy/materials.xml",
-   "start": 35643584,
-   "end": 35643735
+   "start": 35643550,
+   "end": 35643701
   }, {
    "filename": "/data/music/win_theme.music",
-   "start": 35643735,
-   "end": 35643883
+   "start": 35643701,
+   "end": 35643849
   }, {
    "filename": "/data/challenges/Makefile.am",
-   "start": 35643883,
-   "end": 35644029
+   "start": 35643849,
+   "end": 35643995
   }, {
    "filename": "/data/music/overworld.music",
-   "start": 35644029,
-   "end": 35644174
+   "start": 35643995,
+   "end": 35644140
   }, {
    "filename": "/data/tracks/cave/License.txt",
-   "start": 35644174,
-   "end": 35644319
+   "start": 35644140,
+   "end": 35644285
   }, {
    "filename": "/data/music/hacienda.music",
-   "start": 35644319,
-   "end": 35644463
+   "start": 35644285,
+   "end": 35644429
   }, {
    "filename": "/data/models/candy_stripe.png",
-   "start": 35644463,
-   "end": 35644606
+   "start": 35644429,
+   "end": 35644572
   }, {
    "filename": "/data/music/subsea.music",
-   "start": 35644606,
-   "end": 35644749
+   "start": 35644572,
+   "end": 35644715
   }, {
    "filename": "/data/music/TheDeadRocks-EasyJob.music",
-   "start": 35644749,
-   "end": 35644883
+   "start": 35644715,
+   "end": 35644849
   }, {
    "filename": "/data/tracks/city/License.txt",
-   "start": 35644883,
-   "end": 35645016
+   "start": 35644849,
+   "end": 35644982
   }, {
    "filename": "/data/tracks/fortmagma/pix.png",
-   "start": 35645016,
-   "end": 35645149
+   "start": 35644982,
+   "end": 35645115
   }, {
    "filename": "/data/tracks/tutorial/pix.png",
-   "start": 35645149,
-   "end": 35645282
+   "start": 35645115,
+   "end": 35645248
   }, {
    "filename": "/data/tracks/tutorial/pix_2.png",
-   "start": 35645282,
-   "end": 35645415
+   "start": 35645248,
+   "end": 35645381
   }, {
    "filename": "/data/music/Penguin_Party.music",
-   "start": 35645415,
-   "end": 35645547
+   "start": 35645381,
+   "end": 35645513
   }, {
    "filename": "/data/karts/nolok/materials.xml",
-   "start": 35645547,
-   "end": 35645678
+   "start": 35645513,
+   "end": 35645644
   }, {
    "filename": "/data/music/main_theme.music",
-   "start": 35645678,
-   "end": 35645809
+   "start": 35645644,
+   "end": 35645775
   }, {
    "filename": "/data/karts/sara/pix.png",
-   "start": 35645809,
-   "end": 35645939
+   "start": 35645775,
+   "end": 35645905
   }, {
    "filename": "/data/music/Boom_boom_boom.music",
-   "start": 35645939,
-   "end": 35646069
+   "start": 35645905,
+   "end": 35646035
   }, {
    "filename": "/data/tracks/hacienda/pix.png",
-   "start": 35646069,
-   "end": 35646199
+   "start": 35646035,
+   "end": 35646165
   }, {
    "filename": "/data/tracks/hacienda/pix_2.png",
-   "start": 35646199,
-   "end": 35646329
+   "start": 35646165,
+   "end": 35646295
   }, {
    "filename": "/data/tracks/mansion/pix.png",
-   "start": 35646329,
-   "end": 35646459
+   "start": 35646295,
+   "end": 35646425
   }, {
    "filename": "/data/tracks/zengarden/pix.png",
-   "start": 35646459,
-   "end": 35646589
+   "start": 35646425,
+   "end": 35646555
   }, {
    "filename": "/data/tracks/zengarden/pix_nr.png",
-   "start": 35646589,
-   "end": 35646719
+   "start": 35646555,
+   "end": 35646685
   }, {
    "filename": "/data/music/kart_grand_prix.music",
-   "start": 35646719,
-   "end": 35646848
+   "start": 35646685,
+   "end": 35646814
   }, {
    "filename": "/data/music/lava.music",
-   "start": 35646848,
-   "end": 35646977
+   "start": 35646814,
+   "end": 35646943
   }, {
    "filename": "/data/textures/transparence.png",
-   "start": 35646977,
-   "end": 35647105
+   "start": 35646943,
+   "end": 35647071
   }, {
    "filename": "/data/textures/transparence2.png",
-   "start": 35647105,
-   "end": 35647233
+   "start": 35647071,
+   "end": 35647199
   }, {
    "filename": "/data/tracks/xr591/transparence.png",
-   "start": 35647233,
-   "end": 35647361
+   "start": 35647199,
+   "end": 35647327
   }, {
    "filename": "/data/music/race_summary.music",
-   "start": 35647361,
-   "end": 35647488
+   "start": 35647327,
+   "end": 35647454
   }, {
    "filename": "/data/music/OnTheRiver.music",
-   "start": 35647488,
-   "end": 35647612
+   "start": 35647454,
+   "end": 35647578
   }, {
    "filename": "/data/gfx/Makefile.am",
-   "start": 35647612,
-   "end": 35647734
+   "start": 35647578,
+   "end": 35647700
   }, {
    "filename": "/data/music/lose_theme.music",
-   "start": 35647734,
-   "end": 35647855
+   "start": 35647700,
+   "end": 35647821
   }, {
    "filename": "/data/music/garden.music",
-   "start": 35647855,
-   "end": 35647975
+   "start": 35647821,
+   "end": 35647941
   }, {
    "filename": "/data/music/Snowy.music",
-   "start": 35647975,
-   "end": 35648093
+   "start": 35647941,
+   "end": 35648059
   }, {
    "filename": "/data/textures/deprecated/fuzzy.png",
-   "start": 35648093,
-   "end": 35648210
+   "start": 35648059,
+   "end": 35648176
   }, {
    "filename": "/data/music/valley.music",
-   "start": 35648210,
-   "end": 35648323
+   "start": 35648176,
+   "end": 35648289
   }, {
    "filename": "/data/music/Origin.music",
-   "start": 35648323,
-   "end": 35648435
+   "start": 35648289,
+   "end": 35648401
   }, {
    "filename": "/data/tracks/olivermath/License.txt",
-   "start": 35648435,
-   "end": 35648547
+   "start": 35648401,
+   "end": 35648513
   }, {
    "filename": "/data/tracks/stadium/materials.xml",
-   "start": 35648547,
-   "end": 35648657
+   "start": 35648513,
+   "end": 35648623
   }, {
    "filename": "/data/karts/beastie/materials.xml",
-   "start": 35648657,
-   "end": 35648760
+   "start": 35648623,
+   "end": 35648726
   }, {
    "filename": "/data/tracks/mansion/Circle.007.b3d",
-   "start": 35648760,
-   "end": 35648863
+   "start": 35648726,
+   "end": 35648829
   }, {
    "filename": "/data/tracks/mansion/Circle.008.b3d",
-   "start": 35648863,
-   "end": 35648966
+   "start": 35648829,
+   "end": 35648932
   }, {
    "filename": "/data/karts/pidgin/materials.xml",
-   "start": 35648966,
-   "end": 35649068
+   "start": 35648932,
+   "end": 35649034
   }, {
    "filename": "/data/karts/emule/materials.xml",
-   "start": 35649068,
-   "end": 35649167
+   "start": 35649034,
+   "end": 35649133
   }, {
    "filename": "/data/karts/xfcemouse/materials.xml",
-   "start": 35649167,
-   "end": 35649266
+   "start": 35649133,
+   "end": 35649232
   }, {
    "filename": "/data/karts/gnu/materials.xml",
-   "start": 35649266,
-   "end": 35649362
+   "start": 35649232,
+   "end": 35649328
   }, {
    "filename": "/data/karts/beagle/materials.xml",
-   "start": 35649362,
-   "end": 35649457
+   "start": 35649328,
+   "end": 35649423
   }, {
    "filename": "/data/tracks/greenvalley/.directory",
-   "start": 35649457,
-   "end": 35649526
+   "start": 35649423,
+   "end": 35649492
   }, {
    "filename": "/data/tracks/minigolf/license.txt",
-   "start": 35649526,
-   "end": 35649565
+   "start": 35649492,
+   "end": 35649531
   } ],
-  "remote_package_size": 35649565,
-  "package_uuid": "316cd493-a450-4031-8ecf-6e7308f8da23"
+  "remote_package_size": 35649531,
+  "package_uuid": "09b6896c-9a51-42a5-ba4f-15762057adf5"
  });
 })();
 

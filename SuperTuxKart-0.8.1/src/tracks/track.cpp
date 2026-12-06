@@ -344,6 +344,11 @@ void Track::loadTrackInfo()
     root->get("arena",                 &m_is_arena);
     root->get("cutscene",              &m_is_cutscene);
     root->get("groups",                &m_groups);
+    if(Addon::isAddon(m_filename))
+    {
+        m_groups.clear();
+        m_groups.push_back("Add-Ons");
+    }
     root->get("internal",              &m_internal);
     root->get("reverse",               &m_reverse_available);
     root->get("push-back",             &m_enable_push_back);
